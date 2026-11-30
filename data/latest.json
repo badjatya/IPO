@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T09:08+05:30",
+ "generated_at": "2026-11-30T19:08+05:30",
  "date": "2026-11-30",
  "ipos": [
   {
@@ -12,12 +12,12 @@
    "price": 191.0,
    "lot": 78,
    "size_cr": 360.76,
-   "gmp": 3.5,
-   "gmp_pct": 1.83,
-   "gmp_low": 3.5,
+   "gmp": 1.0,
+   "gmp_pct": 0.52,
+   "gmp_low": 1.0,
    "gmp_high": 21.0,
    "pe": 34.29,
-   "gmp_updated": "29-Nov 23:37",
+   "gmp_updated": "30-Nov 15:37",
    "url": "https://www.investorgain.com/gmp/foodlink-fb-ipo/1810/",
    "nse": null,
    "rhp_url": null,
@@ -36,7 +36,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 273,
+     "gain_if_allotted": 78,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -49,7 +49,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 3822,
+     "gain_if_allotted": 1092,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -62,7 +62,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 18564,
+     "gain_if_allotted": 5304,
      "expected_gain": null,
      "return_on_blocked_pct": null
     }
@@ -124,10 +124,14 @@
       {
        "date": "2026-11-29",
        "gmp": 3.5
+      },
+      {
+       "date": "2026-11-30",
+       "gmp": 1.0
       }
      ],
      "direction": "down",
-     "text": "GMP ₹15 → … → ₹7 → ₹4 → ₹3.5 since 23 Nov, falling (peak ₹27)"
+     "text": "GMP ₹15 → … → ₹4 → ₹3.5 → ₹1 since 23 Nov, falling (peak ₹27)"
     },
     "subscription": null
    }
@@ -142,12 +146,12 @@
    "price": 172.0,
    "lot": 87,
    "size_cr": 125.16,
-   "gmp": 30.0,
-   "gmp_pct": 17.44,
+   "gmp": 29.0,
+   "gmp_pct": 16.86,
    "gmp_low": 21.5,
    "gmp_high": 31.0,
    "pe": 17.6,
-   "gmp_updated": "29-Nov 23:37",
+   "gmp_updated": "30-Nov 15:37",
    "url": "https://www.investorgain.com/gmp/matangi-rubber-ipo/2290/",
    "nse": null,
    "rhp_url": null,
@@ -166,7 +170,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 2610,
+     "gain_if_allotted": 2523,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -179,7 +183,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 36540,
+     "gain_if_allotted": 35322,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -192,7 +196,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 174870,
+     "gain_if_allotted": 169041,
      "expected_gain": null,
      "return_on_blocked_pct": null
     }
@@ -254,10 +258,14 @@
       {
        "date": "2026-11-29",
        "gmp": 30.0
+      },
+      {
+       "date": "2026-11-30",
+       "gmp": 29.0
       }
      ],
      "direction": "up",
-     "text": "GMP ₹21.5 → … → ₹27 → ₹31 → ₹30 since 23 Nov, rising"
+     "text": "GMP ₹21.5 → … → ₹31 → ₹30 → ₹29 since 23 Nov, rising"
     },
     "subscription": null
    }
@@ -272,12 +280,12 @@
    "price": 65.0,
    "lot": 225,
    "size_cr": 175.5,
-   "gmp": 19.0,
-   "gmp_pct": 29.23,
-   "gmp_low": 19.0,
+   "gmp": 17.0,
+   "gmp_pct": 26.15,
+   "gmp_low": 17.0,
    "gmp_high": 24.0,
    "pe": 17.33,
-   "gmp_updated": "29-Nov 23:37",
+   "gmp_updated": "30-Nov 15:37",
    "url": "https://www.investorgain.com/gmp/monomark-engineering-ipo/2232/",
    "nse": null,
    "rhp_url": null,
@@ -296,7 +304,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 4275,
+     "gain_if_allotted": 3825,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -309,7 +317,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 59850,
+     "gain_if_allotted": 53550,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -322,7 +330,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 294975,
+     "gain_if_allotted": 263925,
      "expected_gain": null,
      "return_on_blocked_pct": null
     }
@@ -384,10 +392,14 @@
       {
        "date": "2026-11-29",
        "gmp": 19.0
+      },
+      {
+       "date": "2026-11-30",
+       "gmp": 17.0
       }
      ],
      "direction": "down",
-     "text": "GMP ₹23 → … → ₹24 → ₹20 → ₹19 since 23 Nov, falling (peak ₹24)"
+     "text": "GMP ₹23 → … → ₹20 → ₹19 → ₹17 since 23 Nov, falling (peak ₹24)"
     },
     "subscription": null
    }
@@ -407,7 +419,7 @@
    "gmp_low": 1.5,
    "gmp_high": 3.0,
    "pe": 28.39,
-   "gmp_updated": "29-Nov 23:37",
+   "gmp_updated": "30-Nov 15:37",
    "url": "https://www.investorgain.com/gmp/swara-baby-products-ipo/2340/",
    "nse": null,
    "rhp_url": null,
@@ -492,11 +504,92 @@
       {
        "date": "2026-11-29",
        "gmp": 1.5
+      },
+      {
+       "date": "2026-11-30",
+       "gmp": 1.5
       }
      ],
      "direction": "down",
-     "text": "GMP ₹3 → ₹1.5 since 27 Nov, falling"
+     "text": "GMP ₹3 → ₹1.5 → ₹1.5 since 27 Nov, falling"
     },
+    "subscription": null
+   }
+  },
+  {
+   "key": "encube-ethicals",
+   "name": "Encube Ethicals",
+   "open": "2026-12-03",
+   "close": "2026-12-07",
+   "allotment": "2026-12-08",
+   "listing": "2026-12-10",
+   "price": 657.0,
+   "lot": 22,
+   "size_cr": 2830.79,
+   "gmp": 161.0,
+   "gmp_pct": 24.51,
+   "gmp_low": 161.0,
+   "gmp_high": 161.0,
+   "pe": 45.88,
+   "gmp_updated": "30-Nov 15:37",
+   "url": "https://www.investorgain.com/gmp/encube-ethicals-ipo/2365/",
+   "nse": null,
+   "rhp_url": null,
+   "rhp_source": null,
+   "phase": "upcoming",
+   "price_high": 657.0,
+   "subscription": null,
+   "anchor_done": null,
+   "categories": [
+    {
+     "category": "retail",
+     "label": "Retail",
+     "min_lots": 1,
+     "min_shares": 22,
+     "min_amount": 14454,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": 3542,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "snii",
+     "label": "Small HNI (sNII)",
+     "min_lots": 14,
+     "min_shares": 308,
+     "min_amount": 202356,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": 49588,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "bnii",
+     "label": "Big HNI (bNII)",
+     "min_lots": 70,
+     "min_shares": 1540,
+     "min_amount": 1011780,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": 247940,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    }
+   ],
+   "best_category": null,
+   "analysis_file": "analysis/encube-ethicals.md",
+   "needs_analysis": true,
+   "card_file": "analysis/encube-ethicals.json",
+   "needs_card": true,
+   "card": null,
+   "needs_anchor_update": false,
+   "trend": {
+    "gmp": null,
     "subscription": null
    }
   },
@@ -507,24 +600,64 @@
    "close": "2026-12-08",
    "allotment": "2026-12-09",
    "listing": "2026-12-11",
-   "price": null,
-   "lot": null,
-   "size_cr": null,
-   "gmp": null,
-   "gmp_pct": 0.0,
-   "gmp_low": 0.0,
-   "gmp_high": 0.0,
-   "pe": null,
-   "gmp_updated": "29-Nov 5:55",
+   "price": 473.0,
+   "lot": 31,
+   "size_cr": 1112.6,
+   "gmp": 60.0,
+   "gmp_pct": 12.68,
+   "gmp_low": 60.0,
+   "gmp_high": 60.0,
+   "pe": 17.57,
+   "gmp_updated": "30-Nov 15:37",
    "url": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
    "nse": null,
    "rhp_url": null,
    "rhp_source": null,
    "phase": "upcoming",
-   "price_high": null,
+   "price_high": 473.0,
    "subscription": null,
    "anchor_done": null,
-   "categories": [],
+   "categories": [
+    {
+     "category": "retail",
+     "label": "Retail",
+     "min_lots": 1,
+     "min_shares": 31,
+     "min_amount": 14663,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": 1860,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "snii",
+     "label": "Small HNI (sNII)",
+     "min_lots": 14,
+     "min_shares": 434,
+     "min_amount": 205282,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": 26040,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "bnii",
+     "label": "Big HNI (bNII)",
+     "min_lots": 69,
+     "min_shares": 2139,
+     "min_amount": 1011747,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": 128340,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    }
+   ],
    "best_category": null,
    "analysis_file": "analysis/integris-medtech.md",
    "needs_analysis": true,
@@ -557,6 +690,7 @@
  "errors": {
   "nse.current": "URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))",
   "nse.upcoming": "URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))",
-  "sebi.listing": "TimeoutError('The read operation timed out')"
+  "sebi.pdf.encube-ethicals": "<HTTPError 404: 'Not Found'>",
+  "sebi.pdf.swara-baby-products": "<HTTPError 404: 'Not Found'>"
  }
 }

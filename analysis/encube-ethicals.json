@@ -1,0 +1,17 @@
+{
+ "name": "Encube Ethicals",
+ "source": "web",
+ "analysed": "2026-11-30",
+ "verdict": "pending",
+ "verdict_text": "Analysis pending",
+ "summary": "Pharma company with Global Generics, Global CDMO (42% of FY26 revenue) and India Branded Formulations; US is ~65% of revenue. ₹2,830 Cr IPO is a pure offer for sale (no fresh issue), price band ₹625–657.",
+ "financials": "FY26 revenue ~₹1,849 Cr (FY25 ~₹1,345 Cr), PAT ~₹437 Cr (FY25 ~₹250 Cr); H1 FY27 revenue ~₹1,065 Cr, PAT ~₹280 Cr (web figures, RHP not read)",
+ "quota": "not found",
+ "positives": ["Profit up ~75% in FY26; H1 FY27 PAT up ~53%"],
+ "red_flags": ["100% OFS: no money goes to the company", "Operating cash flow flat (~₹300 Cr) while profit rose; ~45.9x FY26 earnings"],
+ "anchor": "Pending — anchor bidding on 2 Dec",
+ "anchor_grade": "pending",
+ "ai_model": "claude-sonnet-5-5",
+ "ai_prompt_version": "1",
+ "ai_written_at": "2026-11-30T13:45:00Z"
+}
