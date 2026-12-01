@@ -1,0 +1,10 @@
+{"date":"2026-12-01","session":"PM",
+ "headline":"Matangi open (GMP ₹34, rising); Integris GMP collapsing ₹60→₹21; Encube 25% GMP but listing-gains only",
+ "ipos":{
+  "matangi-rubber":{"best_category":"Retail","category_note":"Open to 3 Dec; GMP rising ₹21.5 → ₹34 (~20%). No live subscription (NSE blocked) — recheck 3 Dec. Retail preferred; note JK Tyre concentration."},
+  "monomark-engineering":{"category_note":"GMP falling since 24 Nov (peak ₹24, now ₹17) — apply only if you'd hold. Opens 2 Dec."},
+  "integris-medtech":{"category_note":"GMP falling sharply ₹60 → ₹21 since 30 Nov — skip unless it recovers. Opens 4 Dec; analysis pending (no RHP link)."},
+  "tmc-transformers":{"category_note":"RHP now read: ~46x EPS, 97% top-10 customer concentration, negative cash flow. Opens 4 Dec; anchor 3 Dec."},
+  "travelstack-tech":{"category_note":"70% OFS, ~57-61x tax-aided EPS, negative cash flow. Opens 4 Dec; no GMP yet."},
+  "foodlink-f-and-b-holdings":{"verdict":"avoid","verdict_text":"Avoid for listing gains","best_category":null,"category_note":"GMP ₹1.25 (~0.65%). Allotment 1 Dec, listing 3 Dec."}},
+ "notes":["NSE blocked by proxy: no live subscription or anchor data; Matangi subscription unavailable.","TMC and Travelstack analysed from RHPs (SEBI links); Integris is still a web stub (no RHP link)."]}

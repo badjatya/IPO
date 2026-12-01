@@ -1,0 +1,1409 @@
+
+===== THE OFFER =====
+[not found]
+
+===== SUMMARY OF RESTATED FINANCIAL INFORMATION =====
+SUMMARY FINANCIAL INFORMATION
+The following tables set out the summary financial information derived from the Restated Consolidated Financial Information.
+The summary financial information presented below should be read in conjunction with “Restated Consolidated Financial
+Information” and “Management’s Discussion and Analysis of Financial Condition and Results of Operations” on pages 331
+and 385, respectively.
+  [The remainder of this page has intentionally been left blank]
+  90
+  RESTATED CONSOLIDATED STATEMENTS OF ASSETS AND LIABILITIES
+  (All figures in ₹ million unless otherwise stated)
+  Particulars  As at June 30,  As at March  As at March  As at March
+  2026  31, 2026  31, 2025  31, 2024
+Assets
+I.  Non-current assets
+  (a) Property, plant and equipment  825.10  251.92  206.66  124.14
+  (b) Right-of-Use assets  151.32  151.55  159.42  -
+  (c) Intangible assets  0.13  0.14  0.18  0.10
+  (d) Capital work-in-progress  8.28  31.68  -  -
+  (e) Financial assets
+  Other financial assets  18.91  27.25  16.40  12.47
+  (f) Deferred tax assets (net)  16.99  17.60  9.07  5.61
+  (g) Other non-current assets  7.30  157.32  -  1.83
+  Total non-current assets  1,028.03  637.46  391.73  144.15
+II.  Current Assets
+  (a) Inventories  1,165.35  1,003.19  182.40  32.62
+  (b) Financial assets
+  (i) Trade receivables  1,650.43  1,200.57  826.12  543.02
+  (ii) Cash and cash equivalents  52.55  174.96  125.06  212.20
+  (iii) Bank balances other than (ii) above  823.75  766.52  172.64  4.66
+  (c) Current tax assets (net)  20.25  20.93  -  0.01
+  (d) Other current assets  227.69  148.39  23.26  8.56
+  Total current assets  3,940.02  3,314.56  1,329.48  801.07
+Total Assets  4,968.05  3,952.02  1,721.21  945.22
+Equity and Liabilities
+III. Equity
+  (a) Share capital  689.31  0.24  0.24  0.24
+  (b) Share suspense account  -  -  0.00  0.00
+  (c) Other equity  1,536.19  1,788.88  755.86  289.64
+  Total equity  2,225.50  1,789.12  756.10  289.88
+  Liabilities
+  Non-current liabilities
+  (a) Financial liabilities
+  (i) Borrowings  1,186.31  782.20  23.72  13.35
+  (ii) Lease liabilities  161.95  162.26  163.47  -
+  (b) Provisions  5.99  5.23  3.21  2.15
+  Total non-current liabilities  1,354.25  949.69  190.40  15.50
+  Current liabilities
+  (a) Financial liabilities
+  (i) Borrowings  632.97  391.97  183.25  215.27
+  (ii) Lease liabilities  1.21  1.21  1.10  -
+  (iii) Trade payables
+  -  Total outstanding dues of micro enterprises  9.00  40.34  50.01  81.06
+  and small enterprises
+  -  Total outstanding dues of creditors other  382.70  468.53  266.12  125.30
+  than micro enterprises and small enterprises
+  (iv) Other financial liabilities  31.19  11.82  9.36  13.58
+  (b) Other current liabilities  243.25  250.06  192.46  181.74
+  (c) Provisions  51.73  45.96  33.44  22.89
+  (d) Current tax liabilities (net)  36.25  3.32  38.97  -
+  Total current liabilities  1,388.30  1,213.21  774.71  639.84
+  Total liabilities  2,742.55  2,162.90  965.11  655.34
+Total Equity and liabilities  4,968.05  3,952.02  1,721.21  945.22
+  91
+  RESTATED CONSOLIDATED STATEMENT OF PROFIT AND LOSS
+  (All figures in ₹ million unless otherwise stated)
+  Particulars  For the three  Fiscals
+  months period
+  ended on
+  June 30, 2026  2026  2025  2024
+I.  Revenue from operations  1,505.18  4,172.35  2,716.85  2,475.25
+II.  Other income  10.76  24.14  14.72  4.77
+III.  Total Incomes (I+II)  1,515.94  4,196.49  2,731.57  2,480.02
+IV.  Expenses
+  Cost of materials consumed  751.63  2,605.15  1,794.56  1,957.49
+  Changes in inventory of work-in-progress and  84.68  (227.46)  (125.62)  53.47
+  finished goods
+  Employee benefits expense  49.19  184.79  147.83  73.84
+  Finance costs  21.31  48.04  30.89  18.91
+  Depreciation and amortization expense  8.05  25.76  20.68  7.08
+  Other Expenses  143.06  279.34  233.16  166.60
+  Total Expenses (IV)  1,057.92  2,915.62  2,101.50  2,277.39
+V.  Profit before exceptional items tax (III-IV)  458.02  1,280.87  630.07  202.63
+VI.  Exceptional Items  405.44  -  -  -
+VII.  Profit before tax (V-VI)  52.58  1,280.87  630.07  202.63
+VIII.  Tax expense
+  (1)  Current tax expense  115.55  333.41  167.00  52.24
+  (2)  Tax expense of earlier years  -  (1.17)  -  0.32
+  (3)  Deferred tax expense  0.62  (8.49)  (3.38)  (0.92)
+  Total tax expense (VIII)  116.17  323.75  163.62  51.64
+IX.  Profit/ (loss) for the period/ year (VII-VIII)  (63.59)  957.12  466.45  150.99
+X.  Other Comprehensive Income
+  (a)  Items that will not be reclassified to profit
+  or loss
+  (i) Remeasurement of defined benefit  (0.04)  (0.14)  (0.31)  (0.30)
+  obligations
+  (ii) Income tax relating to above items  0.01  0.04  0.08  0.08
+  (b) Items that will be reclassified to profit or  -  -  -  -
+  loss
+  Total other comprehensive income (X)  (0.03)  (0.10)  (0.23)  (0.22)
+XI.  Total Comprehensive Income for the period/  (63.62)  957.02  466.22  150.77
+  year (IX +X)
+XII.  Earnings per share (Face value of ₹ 10 per share)
+  (in ₹)
+  Basic  (0.93)  14.11  6.88  2.23
+  Diluted  (0.93)  14.05  6.88  2.23
+  92
+  RESTATED CONSOLIDATED STATEMENT OF CASH FLOWS
+  (All figures in ₹ million unless otherwise stated)
+  Particulars  For the three  Fiscals
+  months period
+  ended on
+  June 30, 2026  2026  2025  2024
+A.  Cash Flow from Operating Activities
+  Net profit before taxation  52.58  1,280.87  630.07  202.63
+  Adjustments For:
+  Depreciation and amortisation expenses  8.05  25.76  20.68  7.08
+  (Profit) /loss on sale of property, plant and equipment  -  3.92  (1.03)  -
+  Interest income on fixed deposits  (7.86)  (12.62)  (11.38)  (0.98)
+  Interest on working capital and trade finance  15.93  25.38  8.00  5.85
+  arrangements
+  Interest on vehicle loans  0.31  1.88  4.00  3.44
+  Unrealised foreign exchange fluctuation gain (net)  (0.55)  (1.08)  (0.26)  -
+  Interest on lease liability  4.12  15.70  11.84  -
+  Provision for expected credit loss  2.90  0.32  2.53  3.39
+  Loss on fair valuation of Series A compulsory  405.44  -  -  -
+  convertible preference shares
+  Operating Profit Before Working Capital Changes  480.92  1,340.13  664.45  221.41
+  Changes in:
+  (Increase)/Decrease in trade receivables  (452.21)  (373.69)  (285.37)  (353.92)
+  (Increase)/Decrease in inventories  (162.16)  (820.79)  (149.78)  57.99
+  (Increase)/Decrease in financial assets  -  0.10  (0.07)  (11.29)
+  (Increase)/Decrease in current assets  (79.30)  (125.13)  (14.70)  25.23
+  (Increase)/Decrease in non-current assets  (7.16)  -  -  -
+  Increase/(Decrease) in trade payables  (117.17)  192.74  109.77  124.43
+  Increase/(Decrease) in other liabilities and provisions  1.95  77.31  16.37  102.02
+  Working Capital Changes  (816.05)  (1,049.46)  (323.78)  (55.54)
+  Cash Generated From Operations  (335.13)  290.67  340.67  165.87
+  Taxes Paid (Net)  (81.95)  (388.86)  (128.10)  (52.96)
+  Net Cash (used in) / generated from Operating  (417.08)  (98.19)  212.57  112.91
+  Activities
+B.  Cash Flow From Investing Activities
+  Purchase of property, plant and equipment and intangible  (383.30)  (260.27)  (132.13)  (88.61)
+  assets
+  Sale proceeds of property, plant and equipment and  -  1.43  39.13  6.86
+  intangible assets
+  Investment in term deposits (net)  (52.52)  (602.59)  (169.90)  2.94
+  Interest received  11.49  10.38  9.44  0.87
+  Net Cash (used in) / generated from Investing  (424.33)  (851.05)  (253.46)  (77.94)
+  Activities
+C.  Cash Flow From Financing Activities
+  Proceeds from / (repayment of) borrowings (net)  239.67  203.33  (21.65)  85.86
+  Proceeds from issue of compulsory convertible  -  763.87  -  -
+  preference shares
+  Lease liabilities paid  (4.43)  (16.80)  (12.60)  -
+  Interest, commitment and finance charges paid  (16.24)  (27.26)  (12.00)  (9.29)
+  Proceeds from issue of fully-paid equity shares (net)  500.00  76.00  -  -
+  Net Cash (used in) / generated from Financing  719.00  999.14  (46.25)  76.57
+  Activities
+  Net Increase /(decrease) in Cash and Cash Equivalent  (122.41)  49.90  (87.14)  111.54
+  (A+B+C)
+  Cash and Cash Equivalents at Beginning of Period/Year  174.96  125.06  212.20  100.66
+  Cash and Cash Equivalents at the End of Period/Year  52.55  174.96  125.06  212.20
+  93
+
+===== CAPITAL STRUCTURE =====
+CAPITAL STRUCTURE
+The share capital of our Company as at the date of this Red Herring Prospectus, is set forth below:
+  (in ₹, except share data)
+ Sr. No.  Particulars  Aggregate value  Aggregate value at
+  at face value  Issue Price*
+ A.  AUTHORIZED SHARE CAPITAL (1)
+  85,000,000 Equity Shares of face value of ₹ 10 each  850,000,000  -
+  2,000 Preference Shares of face value of ₹ 10 each  20,000  -
+  Total  850,020,000  -
+ B.  ISSUED, SUBSCRIBED AND PAID-UP SHARE CAPITAL AS ON THE DATE OF THIS RED HERRING
+  PROSPECTUS
+  70,858,059 Equity Shares of face value ₹ 10 each  708,580,590  -
+ C.  PRESENT ISSUE
+  Issue of [●] Equity Shares of face value of ₹ 10 each at a price of ₹ [●] per Equity  [●]  [●]
+  Share aggregating up to ₹ 5,500.00 million (2)
+  Which includes:
+  Employee Reservation Portion of up to [●] Equity Shares of face value of ₹10 each  [●]  [●]
+  aggregating up to ₹ 20.00 million (3)
+  Net Issue of up to ₹ [●] Equity Shares of face value of ₹10 each aggregating up to  [●]  [●]
+  [●] million
+ D.  ISSUED, SUBSCRIBED AND PAID-UP SHARE CAPITAL AFTER THE ISSUE*
+  [●] Equity Shares of face value of ₹10 each  [●]  [●]
+ E.  SECURITIES PREMIUM ACCOUNT
+  Before the Issue  2,045,309,647
+  After the Issue  [●]
+*  To be included upon finalization of the Issue Price and subject to finalisation of Basis of Allotment.
+(1)  For details in relation to the changes in the authorized share capital of our Company, see “History and Certain Corporate Matters –
+  Amendments to our Memorandum of Association in the last 10 years” on page 304.
+(2)  The Issue has been authorized by our Board pursuant to a resolution passed at its meeting held on June 25, 2026 and by our
+  Shareholders pursuant to a special resolution passed at their meeting held on June 29, 2026.
+(3)  The Employee Reservation Portion shall not exceed 5% of the post-Issue Equity Share capital of our Company. Eligible Employees
+  bidding in the Employee Reservation Portion must ensure that the maximum Bid Amount does not exceed ₹0.50 million (net of
+  Employee Discount, if any). However, the initial Allotment to an Eligible Employee in the Employee Reservation Portion shall not
+  exceed ₹0.20 million (net of Employee Discount, if any). Only in the event of an under-subscription in the Employee Reservation
+  Portion post the initial Allotment, such unsubscribed portion may be Allotted on a proportionate basis to Eligible Employees Bidding
+  in the Employee Reservation Portion, for a value in excess of ₹0.20 million (net of Employee Discount), subject to the total Allotment
+  to an Eligible Employee not exceeding ₹0.50 million (net of Employee Discount, if any). Further, an Eligible Employee Bidding in the
+  Employee Reservation Portion can also Bid in the Net Issue and such Bids will not be treated as multiple Bids subject to applicable
+  limits. Any unsubscribed portion remaining in the Employee Reservation Portion shall be added to the Net Issue. For further details,
+  see “Issue Structure” and “Issue Procedure” on pages 458 and 462 respectively.
+  109
+Notes to Capital Structure
+1.  Share Capital History of our Company
+a.  History of Equity Share Capital
+  The history of the equity share capital of our Company is set forth below:
+  Date of  Number of Face value Issue price  Nature of  Nature of  Names of allottees along with number of Equity Shares  Cumulative  Cumulative
+  allotment  Equity  per Equity per Equity  consideration  allotment  allotted to each allottee  number of  paid-up
+  Shares  Share (in Share (in ₹)  Equity Shares Equity Share
+  allotted  ₹)  capital (in ₹)
+  February  18,  10,000  10.00  10.00 Cash  Initial subscription Sr No.  Name of allottees  Number of Equity  10,000  100,000
+  2009(1)  to Memorandum of  Shares
+  Association(1)  1.  Andrea  Giorgio  5,000
+  Colombo
+  2.  Shiraz Ali Sacoor  5,000
+  December 23,  100  10.00  10.00 Cash  Further Issue  Sr No.  Name of allottees  Number of Equity  10,100  101,000
+  2009  Shares
+  1.  Venkatasesha Sita Rama  100
+  Venugopal Kalavagunta
+  November 27,  13,559  10.00  2,950.00 Cash  Rights Issue  Sr No.  Name of allottees  Number of Equity  23,659  236,590
+  2021  Shares
+  1.  Hriday  Narayan  R  13,559
+  Shukla
+  September 28,  332  10.00  866,693.00* Other than cash* Preferential Issue  Sr No.  Name of allottees  Number of Equity  23,991  239,910
+  2025  Shares
+  1.  Hriday  Narayan R  170
+  Shukla
+  2.  Sidhinarayan  81
+  Ramashankar Shukla
+  3.  Gaurav R Shukla  81
+  February  24,  106  10.00  746,697.00 Cash  Preferential Issue  Sr No.  Name of allottees  Number of Equity  24,097  240,970
+  2026  Shares
+  1. Dama Ventures#  62
+  2. Sudhakar Garikipati  44
+  110
+  Date of  Number of Face value Issue price  Nature of  Nature of  Names of allottees along with number of Equity Shares  Cumulative  Cumulative
+  allotment  Equity  per Equity per Equity  consideration  allotment  allotted to each allottee  number of  paid-up
+  Shares  Share (in Share (in ₹)  Equity Shares Equity Share
+  allotted  ₹)  capital (in ₹)
+June 06, 2026  68,074,025  10.00  N.A. N.A.  Bonus Issue as on Sr No.  Name of allottees  Number of Equity  68,098,122  680,981,220
+  record date i.e. June  Shares
+  04, 2026 in the ratio  1. Hriday Narayan R  60,350,475
+  of 2,825 Equity  Shukla
+  Shares for every 2.  Venkatasesha Sita Rama  282,500
+  one Equity Share  Venugopal Kalavagunta
+  held)  3.  Sushma Shukla  954,850
+  4.  Darpan Shukla  954,850
+  5.  Anshuman Shukla  954,850
+  6.  Sidhinarayan  2,138,525
+  Ramashankar Shukla
+  7.  Gaurav R Shukla  1,183,675
+  8.  Kanchan Shukla  954,850
+  9.  Dama Ventures#  175,150
+  10.  Sudhakar Garikipati  124,300
+June 25, 2026  833,333  10.00  600.00 Cash  Preferential Issue  Sr No.  Name of allottees  Number of Equity  68,931,455  689,314,550
+  Shares
+  1.  Motilal Oswal Finvest  500,000
+  Limited
+  2.  Frangipani  Capital  333,333
+  Advisors LLP
+October  09,  1,926,604  10.00  N.A. ^ Cash^  Conversion  of Sr No.  Name of allottees  Number of Equity  70,858,059  708,580,590
+2026  Series A CCPS into  Shares
+  Equity Shares  1.  India SME Investments  1,890,817
+  Fund II
+  2.  Adit Harshad Dawda  18,833
+  3.  Kavisha Pankaj Shah  1,884
+  4.  Jagjyot Singh Nanra  1,884
+  5.  Sambhav Ranka  3,767
+  6.  Abhishek Pai  3,767
+  7.  Vaibhav Khairnar  1,884
+  8.  Siddhartha Roy  1,884
+  9.  Navaneetha  Krishnan  1,884
+  Ganesan
+(1) Our Company was incorporated on February 18, 2009. The date of subscription to Memorandum of Association was November 08, 2008.
+* Our Company entered into a share swap agreement dated April 16, 2025 with our Promoter, Sidhinarayan Ramashankar Shukla, Gaurav R Shukla and our Material Subsidiary pursuant to
+  which 332 Equity Shares of our Company of face value of ₹10 each were allotted to our Promoter, Sidhinarayan Ramashankar Shukla and Gaurav R Shukla as consideration for acquiring
+  10,000 equity shares of face value ₹10 each, constituting 100% of its issued, subscribed and paid-up share capital of our Material Subsidiary at a swap ratio of 30:1 (i.e., one Equity Share
+  111
+  of the Company for every 30 equity shares of our Subsidiary, as determined on the basis of a valuation report issued by an independent valuer. For further details, see “History and Certain
+  Corporate Matters – Details regarding material acquisitions or divestments of business/undertakings, mergers, amalgamations or any revaluation of assets, in the last ten years” on page
+  306.
+  #  Held jointly by Saurabh Dharamsibhai Patel and Santdasi Bhupendra Pancholi, in their capacity as partners of Dama Ventures.
+  ^  The cash consideration for such allotment of Equity Shares was paid at the time of allotment of 1,023 Series A CCPS. Accordingly, no consideration was received at the time of such
+  conversion.
+b.  History of Preference Share capital of our Company
+  While our Company does not have any outstanding CCPS as on the date of this Red Herring Prospectus, the history of the outstanding Preference Share capital is set forth in
+  the table below:
+  Date of Number of Face value Issue price per  Nature of  Nature of  Names of allottees along with number of  Cumulative Cumulative paid-
+  allotment/c
+  Preference  per  Preference  consideration  allotment  Preference Shares allotted to each allottee  number of  up Preference
+  onversion  Shares  Preference  Share (in ₹)  Preference Share capital (in ₹)
+  allotted/conv Share (in ₹)  Shares
+  erted
+  February 24,  1,023  10.00  746,697  Cash Preferential  Sr No.  Name of allottees  Number of  1,023  10,230
+  2026  Issue  Preference Shares
+  1.  India SME Investments  1,004
+  Fund II
+  2.  Adit Harshad Dawda  10
+  3.  Kavisha Pankaj Shah  1
+  4.  Jagjyot Singh Nanra  1
+  5.  Sambhav Ranka  2
+  6.  Abhishek Pai  2
+  7.  Vaibhav Khairnar  1
+  8.  Siddhartha Roy  1
+  9.  Navaneetha Krishnan  1
+  Ganesan
+  October 09,  (1,023)  10.00  NA^  Cash^ Conversion of  -  Nil  Nil
+  2026  Series A CCPS
+  into  Equity
+  Shares
+  ^  The cash consideration for such allotment of Equity Shares was paid at the time of allotment of 1,023 CCPS. Accordingly, no consideration was received at the time of such conversion
+  112
+c.  Our Company is in compliance with the Companies Act, 1956 and the Companies Act, 2013, to the extent
+  applicable, with respect to issuance and allotment of Equity Shares and Preference Shares since the date of
+  incorporation of our Company till the date of filing of this Red Herring Prospectus, except in relation to the
+  allotment dated September 28, 2025 for which we have filed a suo-moto adjudication application dated June 27,
+  2026. For further details, see “Risk Factor 40 – Our Company has filed suo-moto adjudication applications for
+  non-compliance with certain provisions under Companies Act, 2013. Consequently, we may be subject to adverse
+  regulatory actions and penalties for any past or future non-compliance, and our business, financial condition and
+  reputation may be adversely affected.” on page 58.
+2.  Secondary Transactions involving our Promoter and members of our Promoter Group
+  Except as disclosed below, there have been no secondary transactions of Equity Shares or Preference Shares of
+  our Company by our Promoter and the members of the Promoter Group:
+  Date of transfer  Number of  Class of  Face value  Transfer  Nature of  Nature  Total
+  of Equity Shares Equity Shares  shares  per Equity  price per  transaction  of  Consideratio
+  transferred transferred Share (₹)  Equity  Consider  n
+  Share (₹)  ation
+  Promoter
+  Hriday Narayan R Shukla
+  April 10, 2018  50 Equity  10.00  152.00  Transfer of Equity Cash  7,600
+  Shares  Shares  from
+  Venkatasesha Sita
+  Rama Venugopal
+  Kalavagunta
+  May 24, 2018  9,950 Equity  10.00  152.00  Transfer of Equity Cash  1,512,400
+  Shares  Shares  from
+  Venkatasesha Sita
+  Rama Venugopal
+  Kalavagunta
+  May 08, 2025  (338) Equity  10.00  NA  Transfer of Equity NA  NA
+  Shares  Shares by way of
+  gift to Sushma
+  Shukla
+  May 08, 2025  (338) Equity  10.00  NA  Transfer of Equity NA  NA
+  Shares  Shares by way of
+  gift to Darpan
+  Shukla
+  May 08, 2025  (338) Equity  10.00  NA  Transfer of Equity NA  NA
+  Shares  Shares by way of
+  gift to Anshuman
+  Shukla
+  May 08, 2025  (676) Equity  10.00  NA  Transfer of Equity NA  NA
+  Shares  Shares by way of
+  gift to Sidhinarayan
+  Ramashankar
+  Shukla
+  May 08, 2025  (338) Equity  10.00  NA  Transfer of Equity NA  NA
+  Shares  Shares by way of
+  gift to Gaurav R
+  Shukla
+  May 08, 2025  (338) Equity  10.00  NA  Transfer of Equity NA  NA
+  Shares  Shares by way of
+  gift to Kanchan
+  Shukla
+  Promoter Group
+  Sushma Shukla
+  May 08, 2025  338 Equity  10.00  NA  Transfer of Equity NA  NA
+  Shares  Shares by way of
+  gift from Hriday
+  Narayan R Shukla
+  Darpan Shukla
+  May 08, 2025  338 Equity  10.00  NA  Transfer of Equity NA  NA
+  Shares  Shares by way of
+  gift from Hriday
+  Narayan R Shukla
+  113
+  Date of transfer  Number of  Class of  Face value  Transfer  Nature of  Nature  Total
+  of Equity Shares Equ [...truncated]
+
+===== OBJECTS OF THE OFFER =====
+OBJECTS OF THE ISSUE
+The Issue comprises of a Fresh Issue of up to [●] Equity Shares of face value of ₹10 each, aggregating up to ₹5,500.00
+million by our Company. For details, see section titled “The Issue” on page 88.
+Net Proceeds
+The details of the proceeds from the Fresh Issue are summarized in the following table:
+  (₹ in million)
+  Particulars  Estimated Amount
+ Gross Proceeds of the Issue(2)  Up to 5,500.00
+ (Less) Issue related expenses (1)  [●]
+ Net Proceeds (1)(2)  [●]
+(1)  To be finalised upon determination of the Issue Price and updated in the Prospectus prior to filing with the RoC. For details on
+  Issue related expenses, see “– Issue Related Expenses” on page 147.
+(2)  Subject to full subscription of the Fresh Issue.
+Our Company proposes to utilize the Net Proceeds towards funding of the following objects:
+1.  Funding capital expenditure towards setting up a greenfield Extra High Voltage (“EHV”) transformer
+  manufacturing facility with an aggregate installed capacity of 78,000 MVA at Halol, Gujarat (“Proposed
+  Facility”);
+2.  Part funding of the incremental working capital requirements of our Company; and
+3.  General corporate purposes.
+(collectively referred to as the “Objects”).
+In addition to the above Objects, our Company expects to achieve the benefits of listing of its Equity Shares on the Stock
+Exchanges including enhancement of our Company’s visibility and brand image, and creation of a public market for our
+Equity Shares in India.
+The main objects and the objects incidental and ancillary to the main objects set out in our Memorandum of Association
+enable us (i) to undertake our existing business activities; and (ii) to undertake the activities proposed to be funded from
+the Net Proceeds.
+Requirement of Funds and Utilization of Net Proceeds
+The Net Proceeds are proposed to be utilized in accordance with the details provided in the following table:
+  (₹ in million)
+  Particulars  Estimated Amount
+ Funding capital expenditure towards setting up the Proposed Facility  2,433.97
+ Part funding of the incremental working capital requirements of our Company  1,659.52
+ General corporate purposes (1)  [●]
+ Net Proceeds (1)  [●]
+(1)
+  To be finalized upon determination of the Issue Price and updated in the Prospectus prior to filing with the RoC. The amount
+  utilized for general corporate purposes shall not exceed 25% of the Gross Proceeds.
+Proposed schedule of implementation and deployment of Net Proceeds
+We propose to deploy the Net Proceeds towards the Objects in accordance with the estimated schedule of implementation
+and deployment of funds as follows:
+  (₹ in million)
+  Particulars  Total  Amount  Estimated balance amount to  Estimated schedule of
+  estimated deployed as  be funded from  deployment of the Net
+  cost  at September  Proceeds
+  30, 2026(2)  Internal  Net Proceeds  Fiscal 2027  Fiscal 2028
+  accruals
+ Funding capital expenditure towards 3,174.00(1)  451.21  288.82  2,433.97  1,258.00  1,175.97
+ setting up the Proposed Facility
+ Part funding of the incremental  1,659.52  -  -  1,659.52  730.17  929.35
+ working capital requirements of our
+ Company
+ General corporate purposes (3)  [●]  -  -  [●]  [●]  [●]
+ Total (3)  [●]  451.21  288.82  [●]  [●]  [●]
+(1) Total estimated cost based on the Project Report (as defined below)
+  127
+(2) As certified by M/s. M P P S & Co, Chartered Accountants, having firm registration number 140400W, pursuant to their certificate
+  dated November 27, 2026 (UDIN: 26139018BDSCVG9087).
+(3) To be finalized upon determination of the Issue Price and updated in the Prospectus prior to filing with the RoC. The amount utilized
+  for general corporate purposes shall not exceed 25% of the Gross Proceeds.
+Note: All figures in decimals have been rounded off to the second decimal and all percentage figures have been rounded off to two
+decimal places. In certain instances, discrepancies in any table between the sums of the amounts listed in the table and totals are due to
+rounding off.
+The above fund requirements, the deployment of funds and the intended use of the Net Proceeds as described herein are
+based on various factors such as our current business plan, management estimates, prevailing market conditions and other
+commercial and technical factors including exchange rate fluctuations and other charges, estimated costs basis valid
+quotations obtained from various third-party vendors and the detailed project report dated November 19, 2026, issued by
+RBSA Advisors LLP (“Project Report”) for Funding the capital expenditure towards setting up a greenfield EHV
+transformer manufacturing facility with an aggregate installed capacity of 78,000 MVA at Halol, Gujarat. However, such
+fund requirements and deployment of funds described herein have not been appraised by any bank or financial institution
+or any other independent agency. For further details, see “Risk Factor 56 – The objects of the Issue for which funds have
+been raised and proposed deployment of the Net Proceeds of ₹[●] million of the Issue have not been appraised by a bank
+or a financial institution. The deployment of funds is entirely at the discretion of our management and as per the details
+mentioned in the section titled “Objects of the Issue”. Any revision in the estimates may require us to reschedule our
+expenditure and may have a bearing on our expected revenues and earnings. Further, if there are any delays or cost
+overruns, our business, financial condition and results of operations may be adversely affected.” on page 73.
+We may have to revise our funding requirements and deployment on account of a variety of factors such as financial and
+market conditions, macro-economic factors, change in government policy, changes in business and strategy, competition,
+and other external factors such as changes in the business environment and interest or exchange rate fluctuations, which
+may not be within the control of our management. Any such change in our plans may entail rescheduling or revising our
+proposed schedule of deployment and funding requirements, including the expenditure for a particular purpose at the
+discretion of our management, subject to compliance with applicable law. For further details, see “Risk Factor 69 – We
+propose to utilise the Net Proceeds towards funding capital expenditure, part funding of our incremental working capital
+requirements and general corporate purposes. Any variation in the utilisation of our Net Proceeds would be subject to
+certain compliance requirements, including prior Shareholders’ approval which may adversely impact our result of
+operations.” on page 78.
+In the event the estimated utilization out of the Net Proceeds is not completely met during the respective periods stated
+above due to factors such as (i) economic and business conditions, (ii) delay in procuring necessary licenses and approvals,
+(iii) the timing of completion of the Issue, (iv) market conditions outside the control of our Company; and (v) any other
+business and commercial considerations, the remaining unutilized portion of the Net Proceeds shall be utilized (in part or
+full) in subsequent periods as may be determined by our Company, in accordance with applicable laws.
+In case of any surplus after utilization of the Net Proceeds towards the aforementioned capital expenditure requirements,
+we may use such surplus towards general corporate purposes, provided that the total amount to be utilized towards general
+corporate purposes does not exceed 25% of the Gross Proceeds in accordance with applicable laws. Further, in case of any
+variations in the actual utilization of funds earmarked towards funding of our proposed Objects as set forth above, then any
+increased fund requirements for a particular Object may be financed by surplus funds available in respect of the other
+Objects for which funds are being raised in this Issue, subject to utilization towards general corporate purposes not
+exceeding 25% of the Gross Proceeds.
+Means of finance
+The fund requirements for the Proposed Facility are proposed to be met from the Net Proceeds and our internal accruals.
+Accordingly, there is no requirement to make firm arrangements of finance through verifiable means towards at least 75%
+of the stated means of finance, excluding the amount to be raised from the Fresh Issue and existing identifiable internal
+accruals, as required under Regulation 7(1)(e) of the SEBI ICDR Regulations. Subject to applicable laws, in case of a
+shortfall in the Net Proceeds or any increase in the actual utilisation of funds earmarked for the objects, our Company may
+explore a range of options including utilizing our internal accruals and/or seeking additional debt from existing and/or other
+lenders.
+Details of the Objects
+1.  Funding capital expenditure towards setting up a greenfield Extra High Voltage (“EHV”) transformer
+  manufacturing facility with an aggregate installed capacity of 78,000 MVA at Halol, Gujarat (“Proposed
+  Facility”)
+  The total annual domestic power transformer market is estimated to reach Rs. 370 - 380 billion in fiscal 2031 from
+  Rs. 177 billion in fiscal 2026, growing at a CAGR of 15.9-16.5% during the period (Source: CRISIL Report). This
+  128
+growth is driven by investments in renewable energy, transmission infrastructure, industrialisation, urbanisation,
+and distributed generation programs (Source: CRISIL Report).
+India is entering a structural shift for power transformers driven simultaneously by rapid electricity demand
+growth, massive renewable integration, transmission expansion under ISTS and state plans, data centre growth,
+railway and metro electrification, manufacturing expansion, mining and metals growth, green hydrogen and
+industrial decarbonisation, urbanisation and distribution strengthening (Source: CRISIL Report). The key point is
+that all these sectors require transformer-intensive infrastructure, especially generator step-up transformers,
+ICT/autotransformers, inverter duty transformers, traction transformers, furnace/rectifier/special transformers,
+distribution and substation transformers. (Source: CRISIL Report)
+The EHV segment is projected to grow at a CAGR of approximately 17-18% between Fiscal 2026 and Fiscal
+2031. EHV transformers are high-value products deployed in critical transmission infrastructure and require
+advanced engineering capabilities, specialised manufacturing and testing infrastructure, stringent qualification
+requirements and long execution cycles. Consequently, the segment is characterised by high entry barriers and a
+limited pool of qualified manufacturers. Further, the manufacturing capacities of established players in the EHV
+segment are largely committed until Fiscal 2029 and Fiscal 2030, reflecting strong demand visibility and limited
+availability of qualified supply. The resulting demand-supply imbalance underscores the supply-constrained
+nature of the segment and highlights the need for incremental manufacturing capacity to support the ongoing
+expansion and modernisation of India’s transmission network. (Source: CRISIL Report)
+Total annual transformer market in renewables sectors is estimated to reach ₹92 - 97 billion in fiscal 2031 from
+₹61 billion in fiscal 2026, growing at a CAGR of 8.5-9.5% during the period. This growth is fueled by inverter-
+duty transformers deployed at the project level particularly in solar, where the large capacity pipeline translates
+into a high volume of LV-to-MV step-up transformers while wind adds steady demand through WTG step-up
+transformers. (Source: CRISIL Report)
+Overall, as renewable and storage deployments rise and evacuation networks deepen, the transformer opportunity
+is expected to expand steadily favoring suppliers with strong design capability, proven performance in inverter-
+duty applications, and adequate testing infrastructure for both MV and EHV classes. (Source: CRISIL Report)
+Going forward, transformer demand is expected to strengthen further as India steps up generation cap [...truncated]
+
+===== BASIS OF OFFER PRICE =====
+[not found]
+
+===== OUR BUSINESS =====
+OUR BUSINESS
+Some of the information in this section, including information with respect to our business plans and strategies, contains
+forward-looking statements that involve risks and uncertainties. You should read “Forward Looking Statements” on page
+20 for a discussion of the risks and uncertainties related to those statements and “Risk Factors”, “Restated Consolidated
+Financial Information” and “Management’s Discussion and Analysis of Financial Condition and Results of Operations”
+on pages 21, 331 and 385, respectively, for a discussion of certain factors that may affect our business, financial condition,
+results of operations or cash flows. Our actual results may differ materially from those expressed in or implied by these
+forward-looking statements.
+Our Company’s financial year commences on April 1 and ends on March 31 of the subsequent year, and references to a
+particular fiscal year are to the 12 months ended March 31 of that particular year. Unless otherwise indicated or the
+context otherwise requires, the financial information included herein is based on or derived from our Restated
+Consolidated Financial Information including in this Red Herring Prospectus. For further details, see “Restated
+Consolidated Financial Information” on page 331. Also see, “Definitions and Abbreviations” on page 1 for certain terms
+used in this section. Unless the context otherwise requires, in this section, references to “the Company” or “our Company”
+refers to TMC Transformers (India) Limited on a standalone basis and references to “we”, “us” or “our” are to TMC
+Transformers (India) Limited and its Material Subsidiary on a consolidated basis.
+We have included certain non-GAAP financial measures and other performance indicators relating to our financial
+performance and business in this section. Such measures and indicators are not standardised terms and hence a direct
+comparison of these measures and indicators between companies may not be possible. See “Certain Conventions,
+Presentation of Financial, Industry and Market Data” on page 17.
+Unless otherwise indicated, industry and market data used in this section has been derived from the report titled “Strategic
+outlook on India’s transformer market” dated November 2026 (the “CRISIL Report”), which was prepared & issued by
+Crisil Intelligence. We commissioned Crisil Intelligence to prepare the CRISIL Report exclusively for the purpose of the
+Issue for the purposes of understanding the industry in which we operate for an agreed fee pursuant to the engagement
+letter dated April 28, 2026. The data included herein includes excerpts from the CRISIL Report and may have been re-
+ordered by us for the purposes of presentation. The CRISIL Report forms part of the material contracts for inspection and
+will be accessible on our Company’s website at www.tmc-india.com. Crisil Intelligence is an independent agency and is
+not a related party of our Company, our Subsidiary, Directors, Promoters, Key Managerial Personnel, Senior Management
+or the Book Running Lead Managers. Unless otherwise indicated, all financial, operational, industry and other related
+information derived from the CRISIL Report and included herein with respect to any particular fiscal or calendar year,
+refers to such information for the relevant fiscal or calendar year. For further details on the CRISIL Report, see “Risk
+Factor 67 - Certain sections in this Red Herring Prospectus contain information from the CRISIL Report, which has been
+commissioned and paid for by us for the purpose of the Issue. Reliance on information from the CRISIL Report for making
+an investment decision in the Issue is subject to inherent risks.” and “Industry Overview” on pages 77 and 173, respectively
+Overview
+We are an established transformer manufacturer in India with capabilities across multiple transformer types and voltage
+classes. We operate an integrated, design-led manufacturing model and offer a comprehensive portfolio comprising oil-
+filled transformers up to 160 Mega Volt-Amp (“MVA”) / 220 kilovolts (“kV”) class, dry-type transformers up to 20
+MVA / 36 kV class, and compact sub-stations up to 3 MVA / 36 kV class designed and manufactured to meet customer-
+specific technical requirements. We are one of the few transformer manufacturers in India with the requisite capabilities
+and certifications to cater to all major high-growth end-user sectors, including railways, renewables, metro, industrials,
+discoms and others (Source: CRISIL Report). We are the only transformer manufacturer in India certified by RDSO for
+all classes of transformers required for 2×25 kV traction substations in India (Source: CRISIL Report). We are also one of
+the only two Indian manufacturers certified by RDSO to manufacture 100 MVA / 220 kV Scott-connected traction
+transformers for deployment in high-voltage rail network electrification by the Indian Railways, and the first and only
+manufacturer approved for 100 MVA / 230 kV Scott-connected traction transformers for these applications (Source:
+CRISIL Report).
+We are one of the fastest growing transformer manufacturing companies from Fiscal 2024 to Fiscal 2026, in terms of
+revenue from operations, growing at a CAGR of 29.83% during the period (Source: CRISIL Report). We had the highest
+gross profit margin in Fiscal 2026 of 43.01% and in Fiscal 2025 of 38.57% amongst all peers, underscoring our strong
+market positioning, execution capabilities, backward integration and cost efficiency (Source: CRISIL Report).
+Our diversified and technically differentiated product portfolio spans both oil-filled and dry-type insulation technologies
+and caters to a wide spectrum of voltage levels and applications, including high voltage power transformers,
+Scott-connected traction transformers, cast resin transformers, auto transformers, furnace transformers, solar power
+multi-winding inverter-duty transformers and distribution transformers. For further details, see “- Our Product Portfolio”
+on page 283. Set forth below is a representative overview of certain of our key product offerings:
+  264
+ S.  Insulation  Key Products by  Maximum  Select Product Image  End-use Sectors
+No.  Type  Application  Rating
+1.  Oil-filled  ➢  Power transformers Up to 160 MVA  Railways,
+  transformer  ➢  Distribution  / 220 kV class  industrial,
+  transformers  renewable energy
+  ➢  Scott-connected  and BESS, private
+  traction transformers  DISCOM
+  ➢  Auto transformers
+  ➢  Furnace
+  transformers
+  ➢  Solar power multi
+  winding  inverter
+  duty transformers
+  ➢  Other high voltage
+  transformers
+2.  Dry-type  ➢  Cast resin dry type Up to 20 MVA /  Private DISCOM,
+  transformer  transformers  36 kV class  industrial,  metro
+  rail,  renewable
+  energy
+3.  Compact sub- ➢  Oil based compact Up to 3 MVA /  Private DISCOM,
+  station  sub-stations  36 kV class  industrial
+  ➢  Dry compact sub-
+  stations
+The following table sets forth our revenue from operations by product category for the periods indicated:
+  (₹ in million, unless stated otherwise)
+  Product categories  For the three months  Fiscal 2026  Fiscal 2025  Fiscal 2024
+  period ended June 30,
+  2026
+  Amount  % of  Amount  % of  Amount  % of  Amount  % of
+  Revenue  Revenue  Revenue  Revenue
+  from  from  from  from
+  Operations  Operations  Operations  Operations
+ Oil-filled transformers  1,335.39  88.72  3,168.99  75.95  1,815.08  66.81  1,596.55  64.50
+ Dry-type transformers  157.51  10.46  821.53  19.69  712.01  26.21  760.03  30.71
+ Compact sub-stations  -  -  113.02  2.71  127.14  4.68  53.98  2.18
+ Others*  12.28  0.82  68.81  1.65  62.62  2.30  64.69  2.61
+ Total  1,505.18  100.00  4,172.35  100.00  2,716.85  100.00  2,475.25  100.00
+*Comprises sale of transformers parts, sale of service and other operating revenue
+The following table sets out our revenue from operations by end-use sector for the period indicated:
+  (₹ in million, unless stated otherwise)
+  End-use Sector  For the three months  Fiscal 2026  Fiscal 2025  Fiscal 2024
+  period ended June 30,
+  2026
+  Amount  % of  Amount  % of  Amount  % of  Amount  % of
+  revenue  Revenue  Revenue  Revenue
+  from  from  from  from
+  operations  Operations  Operations  Operations
+Railways  547.20  36.35 1,760.49  42.19  771.98  28.41  758.84  30.66
+Industrial*  180.94  12.02 1,414.03  33.89  977.46  35.98  1,328.33  53.66
+Renewable energy and  655.69  43.56  501.38  12.02  558.70  20.56  115.57  4.67
+BESS
+  265
+  End-use Sector  For the three months  Fiscal 2026  Fiscal 2025  Fiscal 2024
+  period ended June 30,
+  2026
+  Amount  % of  Amount  % of  Amount  % of  Amount  % of
+  revenue  Revenue  Revenue  Revenue
+  from  from  from  from
+  operations  Operations  Operations  Operations
+ Private DISCOM  80.95  5.38  330.82  7.93  303.88  11.19  156.95  6.34
+ Metro rail  28.48  1.89  96.82  2.32  20.56  0.76  50.87  2.05
+ Others**  11.92  0.79  68.81  1.65  84.27  3.10  64.69  2.61
+ Total  1,505.18  100.00 4,172.35  100.00  2,716.85  100.00  2,475.25  100.00
+*  Comprises steel, oil & gas and data centers
+** Comprises real estate, infrastructure, sale of spare parts, sale of services and other operating revenue
+We serve a diversified customer base across India as well as globally, supplying transformers to various end-use sectors.
+In international markets, we have exported our products to key markets such as the United States of America, Nigeria,
+Saudi Arabia, Mexico, and Australia amongst others during the three months period ended June 30, 2026 and last three
+Fiscals. The following table sets forth our revenue from operations from the domestic and international markets for the
+periods indicated, expressed as a percentage of our total revenue from operations:
+  (₹ in million, unless stated otherwise)
+  Market  For the three months  Fiscal 2026  Fiscal 2025  Fiscal 2024
+  period ended June 30,
+  2026
+  Amount  % of  Amount  % of  Amount  % of  Amount  % of
+  Revenue  Revenue  Revenue  Revenue
+  from  from  from  from
+  Operations  Operations  Operations  Operations
+Domestic  1,504.75  99.97  3,484.24  83.51  2,551.54  93.92  2,135.19  86.26
+International  0.42  0.03  688.11  16.49  165.31  6.08  340.06  13.74
+Total  1,505.18  100.00  4,172.35  100.00  2,716.85  100.00  2,475.25  100.00
+The current demand growth in transmission infrastructure, renewable evacuation systems, data centres, industrial
+expansion, and railway electrification has significantly outpaced near-term manufacturing scalability (Source: CRISIL
+Report). In response to these industry dynamics, and to address the emerging demand-supply gap, particularly in higher-
+voltage and specialised transformer segments, we have strategically repositioned our product portfolio towards higher-
+capacity transformers, thereby enhancing operating efficiency and strengthening our positioning in technically demanding
+and qualification-intensive sectors such as railways and metro rail. The transition towards higher-capacity transformers is
+structurally margin-accretive, as consumption of raw material does not increase proportionately with MVA output, enabling
+higher output per unit of raw material consumed (Source: CRISIL Report). This strategic shift is evidenced by the increase
+in our MVA per Transformer Sold, growth in Total MVA Sold, and the corresponding increase in our Revenue from
+Operations and Gross Profit Margins over the periods indicated below:
+Building on our track record of progressively scaling our manufacturing capabilities across transformer classes, including
+execution of lower and mid-range MVA/kV transformers across traction, industrial and utility applications and subsequent
+advancement into higher-rated transformers such as 100 MVA / 220 kV class units, we have continued to expand into
+higher-capacity segments. In Fiscal 2026, we secured an order for two 160 MVA / 220 kV class oil-filled transformers for
+the renewable energy and BESS sector, representing the highest capacity class undertaken by us to date. In June 2026, we
+have successfully conducted the short circuit test for the said transformers at National High Power Test Laboratory Private
+Limited (NHPTL) to verify the transformers’ ability to withstand thermal and mechanical stresses during fault conditions.
+Following the completion of the short-circuit test, both the transformers have been dispatched for the customer’s location.
+  266
+In parallel, our focus on design and engineering optimization has enabled improvements in product efficiency, further
+strengthening our technical differentiation and competitive position. Our approved design for 100 MVA / 220 kV Scott-
+connected transformers for the railways is certified at a no-load loss of 32.6 kW against the industry benchmark of 35 kW,
+highlighting our robust design capabilities and positioning within the segments (Source: CRISIL Report).
+As of September 30, 2026, we have an unexecuted order book of ₹10,637.72 million, representing an aggregate
+unexecuted capacity of 14,715.57 MVA. This order book provides visibility on revenues, supports capacity utilisation
+and reflects our ability to secure orders across diversified end-use sectors. Our order book also reflects a shift toward
+higher‑capacity and higher‑value transformers, consistent with improvement in product mix.
+Our integrated design, manufacturing, and testing capabilities enable us to deliver transformers tailored to customer
+requirements. Our in-house design team as of September 30, 2026 comprises of 14 employees, supported by 2D/3D
+modeling software including CAD and Solid Edge, works in tandem with our manufacturing operations at our
+Transformer Manufacturing Facility in Vadodara, Gujarat, spread across 18,684.63 sq. mts. with an annualized installed
+capacity of 13,500 MVA as of September 30, 2026. Our manufacturing operations are further supported by backward
+integration into cold-rolled grain-oriented (“CRGO”) electrical steel processing capabilities through our wholly-owned
+subsidiary, Anshuman Transpower System Private Limited (“Anshuman”). CRGO electrical steel is a specification-
+sensitive input that has a significant impact on transformer performance characteristics, including energy-loss parameters,
+and also represents a meaningful component of manufacturing cost (Source: CRISIL Report). For each of Fiscals 2026,
+2025 and 2024, Anshuman had an installed capacity of 4,500 MT which catered to 100% of our CRGO requirements
+supporting procurement visibility, supply continuity and operational efficiency. Anshuman’s existing CRGO processing
+operations were recently relocated to the CRGO Processing Facility with an enlarged manufacturing area, increasing its
+total annual processing capacity to 25,000 MT with effect from August 20, 2026. This relocation has enabled optimization
+of space utilization at our Transformer Manufacturing Facility, thereby enhancing the installed manufacturing capacity
+from 8,500 MVA as on March 31, 2026 to 13,500 MVA as on September 30, 2026. In addition, we have initiated steps
+towards backward integration into select components, including radiators, to further strengthen supply chain reliability
+and operational control. These initiatives include the development of in-house radiator manufacturing capabilities through
+our Subsidiary, which is being set up within the CRGO Processing Facility. For further details, see “- Our Strategies -
+Deepening backward integration in key transformer components such as radiators, PICC and CTC copper, transformer
+tanks and enclosures to strengthen supply chain control and operational efficiency” on page 280.
+We operate a NABL-accredited in-house testing laboratory, compliant with IS/IEC standards, equipped to undertake
+Partial Discharge testing for both oil-filled and dry-type transformers in accordance with applicable industry standards.
+We hold key certifications and approvals including ISO certifications and RDSO approvals, which support our
+participation in technical and qualification-driven infrastructure sectors. We are one of the few manufacturers in India
+who has E2 (Environmental), F1 (Fire) and C2 (Climatic) classifications issued by CESI, Italy (Source: CRISIL Report).
+This demonstrates compliance with stringent international quality and safety standards, reflecting robust design, and
+reliable operation in harsh environments (Source: CRISIL Report). We are also approved vendors for multiple metro rail
+authorities, having executed supplies for metro rail projects across several cities in India, namely Mumbai, Delhi, Pune,
+Kanpur, Agra, Nagpur and Patna.
+We supply our products to a diversified customer base across multiple end-use sectors, predominantly through an enquiry-
+based and relationship-driven order acquisition process. Our business involves direct engagement with EPC contractors,
+developers and end-users through techno-commercial discussions, vendor evaluations and submission of quotations based
+on customer-specific technical requirements. A portion of our business is also secured through tender-driven processes
+involving technical and commercial qualification, including direct supplies to private DISCOMs and Indian Railways. Our
+ability to offer application-specific solutions, combined with our execution track record and technical capabilities, enables
+us to participate across both project-driven and relationship-driven procurement processes. This approach supports repeat
+business as well as new project opportunities across sectors and geographies and has enabled us to develop and maintain
+long-standing relationships with several customers, supporting continuity in order inflows and customer engagement.
+Our Company was incorporated in 2009 and subsequently became a subsidiary of TMC Italia S.p.A., an Italian
+transformer manufacturer, in the same year. In the initial years, we operated as a transformer design and consultancy
+services provider to TMC Italia S.p.A, which provided us a foundation in transformer engineering, product design and
+technical services. In 2018, following the bankruptcy of TMC Italia S.p.A., Venkatasesha Sita Rama Venugopal
+Kalavagunta, our Executive Director and the then head of design engineering and a minority shareholder in our Company,
+acquired the remaining stake held by TMC Italia S.p.A. in our Company. Immediately thereafter, our Promoter, Chairman
+and Managing Director, Hriday Narayan R Shukla, acquired the majority stake from Venkatesha Sita Rama Venugopal
+Kalavangunta thereby assuming control in our Company. Following this change in ownership, we transitioned into a full-
+scale transformer manufacturing company and have since expanded our manufacturing capabilities and product portfolio
+across multiple end-use sectors.
+  267
+A graphical representation of our evolution and journey is set forth below:
+Our operations are led by our Promoter, Chairman and Managing Director, Hriday Narayan R Shukla, who has over 24
+years of experience in electrical insulation and transformer manufacturing industry, and supported by our senior
+management team, including our Executive Director, Venkatasesha Sita Rama Venugopal Kalavagunta, who brings
+experience of over 30 years in transformer designing and manufacturing. We believe that the experience of our management
+team supports our operational execution, product development and long-term growth strategy.
+The following table sets forth certain key performance indicators for the periods indicated:
+  Particulars  Units  For the  Fiscal 2026  Fiscal 2025  Fiscal 2024
+  three
+  months
+  period
+  ended June
+  30, 2026
+Operational KPIs
+Installed Capacity (1)  MVA p.a  13,500.00  8,500.00  8,500.00  8,500.00
+MVA Produced / Sold (2)  MVA  1,840.85  4,659.59  2,853.40  2,487.07
+Transformers Sold (3)  No.  121  618  640  658
+MVA per Transformer Sold (4a)  MVA  15.21  7.54  4.46  3.78
+MVA per Transformer Sold: Oil-filled Transformers (4b)  MVA  26.18  17.45  10.22  6.15
+Order Book (5)  ₹ Mn  7,410.21  6,734.18  3,271.02  1,375.10
+Realisation per Transformer (6)  ₹ Mn  12.34  6.64  4.15  3.66
+Financial KPIs
+Revenue from Operations (7)  ₹ Mn  1,505.18  4,172.35  2,716.85  2,475.25
+Revenue from Operations Growth (8)  %  NA  53.57  9.76  NA
+Gross Profit (9)  ₹ Mn  668.87  1,794.66  1,047.91  464.29
+Gross Profit Margin (10)  %  44.44  43.01  38.57  18.76
+Operating EBITDA (11)  ₹ Mn  476.62  1,330.53  666.92  223.85
+Operating EBITDA Margin (12)  %  31.67  31.89  24.55  9.04
+Adjusted PAT(13)  ₹ Mn  341.85  NA  NA  NA
+Adjusted PAT Margin(14)  %  22.71  NA  NA  NA
+PAT (15)  ₹ Mn  (63.59)*  957.12  466.45  150.99
+PAT Margin (16)  %  (4.22)*  22.94  17.17  6.10
+Total Equity (including NCI) (17)  ₹ Mn  2,225.50  1,789.12  756.10  289.88
+Net Debt (18)  ₹ Mn  942.98  232.69  (90.73)  11.76
+Net Debt to Total Equity (19)  Times  0.42  0.13  (0.12)  0.04
+Net Debt to Operating EBITDA (20)  Times  NA  0.17  (0.14)  0.05
+Net Working Capital Days (21)  Days  NA  136  59  24
+Fixed Asset Turnover Ratio (22)  Times  NA  16.11  15.13  27.51
+  268
+  Particulars  Units  For the  Fiscal 2026 Fiscal 2025  Fiscal 2024
+  three
+  months
+  period
+  ended June
+  30, 2026
+ Return on Average Equity (ROE) (23)  %  NA  75.21  89.19  70.39
+ Return on Average Capital Employed (ROCE) (24)  %  NA  79.31  122.05  100.17
+ Basic EPS (25)  ₹ per share  (0.93)  14.11  6.88  2.23
+ Diluted EPS (26)  ₹ per share  (0.93)  14.05  6.88  2.23
+*During the three months period ended June 30, 2026, the Group recognised a one-time, non-cash fair value adjustment of ₹405.44
+million on CCPS (“Compulsorily Convertible Preference Shares”), contributing to the loss for the period
+As certified by M/s. M P P S & Co, Chartered Accountants, having firm registration number 140400W, pursuant to their certificate
+dated November 27, 2026 (UDIN: 26139018LRZOGF1312).
+(1) Represents the total transformer manufacturing capacity installed by the Group as of the end of the reporting period
+(2) Represents the total MVA of transformers produced/sold by the Group during the reporting period
+(3) Indicates the total num [...truncated]
+
+===== OUR PROMOTERS AND PROMOTER GROUP =====
+OUR PROMOTER AND PROMOTER GROUP
+Our Promoter
+Hriday Narayan R Shukla is the Promoter of our Company.
+As on the date of this Red Herring Prospectus, our Promoter holds in aggregate 60,371,838 Equity Shares of face value of
+₹ 10 each, representing 85.20% of the pre-Issue Equity Share Capital of our Company.
+For details of the build-up of the shareholding of our Promoter in our Company, see “Capital Structure – Notes to Capital
+Structure - History of build-up of Promoter’s shareholding (including Promoter’s contribution) and Lock-in of Promoter’s
+shareholding - Build-up of our Promoter’s Shareholding in our Company” on page 118.
+Details of our Promoter:
+  Hriday Narayan R Shukla
+  Hriday Narayan R Shukla, born on January 10, 1977, aged 49 years,
+  is our Chairman and Managing Director and the Promoter of our
+  Company. He resides at House Number- 38, Bhagat Colony, Susain
+  Circle, Makarpura, Vadodara-390010, Gujarat.
+  For the complete profile of Hriday Narayan R Shukla, along with
+  details of his educational qualifications, professional experience,
+  positions / posts held in the past, directorships held in other entities,
+  business and other financial activities, see “Our Management –
+  Brief Profiles of our Directors” on page 312.
+  His permanent account number is AJHPS7559Q.
+Our Company confirms that the permanent account number, bank account number, Aadhar card number, driving license
+number and passport number of our Promoter will be submitted to the Stock Exchanges at the time of filing of the Draft
+Red Herring Prospectus.
+Change in control of our Company
+There has not been any change in control of our Company in the five years immediately preceding the date of this Red
+Herring Prospectus.
+Interests of our Promoter and Common Pursuits
+Our Promoter is interested in our Company to the extent: (i) that he has promoted our Company and to the extent of his
+shareholding in our Company and to the extent of the shareholding held by his relatives in our Company, directly and
+indirectly; (ii) the dividend payable, if any and any other distributions in respect of the Equity Shares held by him in our
+Company, from time to time; and (iii) any directorships that he may hold in our Company or our Subsidiary, and to the
+extent of remuneration payable to him in this regard. For details of the shareholding of our Promoter in our Company, see
+“Capital Structure – Notes to Capital Structure- History of build-up of Promoter’s shareholding (including Promoter’s
+contribution) and Lock-in of Promoter’s shareholding - Build-up of our Promoter’s Shareholding in our Company” on
+page 118. Additionally, our Promoter may be interested in transactions entered into by our Company with him, his relatives
+or other entities (i) in which he hold shares, directly or indirectly, or (ii) which are controlled by him. For further details,
+see “Our Management – Interest of Directors” and “Restated Consolidated Financial Information – Note no. 34 – Related
+Party Disclosures” on pages 314 and 344 of this Red Herring Prospectus.
+No sum has been paid or agreed to be paid to our Promoter or to the firms or companies in which our Promoter is interested
+as member, in cash or shares or otherwise by any person, either to induce him to become or to qualify him, as director or
+promoter or otherwise for services rendered, by our Promoter or by such firms or companies in connection with the
+promotion or formation of our Company.
+Except for the immovable property leased by our Promoter Group entity, United Insulation Industries (a proprietorship
+firm of our Promoter) for our Registered Office and Transformer Manufacturing Facility, our Promoter has no interest,
+whether direct or indirect, in any property acquired or leased by our Company during the three years immediately preceding
+the date of this Red Herring Prospectus or proposed to be acquired by our Company.
+  327
+Except for the purchase of plant and machinery by our Company in Fiscal 2026 from our Promoter Group entity, United
+Insulation Industries (a proprietorship firm of our Promoter), our Promoter has no interest, whether directly or indirectly,
+in any transaction with our Company relating to the acquisition of land, construction of building, supply of machinery or
+otherwise.
+Except as disclosed below, there are no other entities forming part of our Promoter Group that are engaged in business
+activities similar to those of our Company:
+Our Promoter, Hriday Narayan R Shukla, and Sidhinarayan Ramashankar Shukla and Gaurav R Shukla, member of our
+Promoter Group are partners in our Promoter Group entity, United Insulation Industries, a partnership firm engaged in
+similar business activities as our Company. To avoid any instances of conflicts of interest, our Company has entered into
+a non-compete agreement dated June 12, 2026 (“Non-Compete Agreement”) with United Insulation Industries. Pursuant
+to the Non-Compete Agreement, the parties thereto have mutually decided to avoid overlap and commercial conflict,
+whether actual, perceived or potential, pursuant to which United Insulation Industries has agreed not to undertake any
+business activities which directly or indirectly in any manner whatsoever, competes with our Company for a period of 10
+years, other than the permitted business as set out therein.
+Our Company will adopt the necessary procedures and practices as permitted by law to address any conflict situation as
+and when it arises.
+Other ventures of our Promoter
+Other than as disclosed in “- Entities forming part of our Promoter Group” and “Our Management – Other Directorships”
+on pages 329 and 311, our Promoter is not involved in any other ventures.
+Payment or benefits to our Promoter and Promoter Group
+Except in the ordinary course of business and as disclosed in “Our Management – Interest of our Directors” and “Restated
+Consolidated Financial Information- Note 34- Related Party Disclosures”, on pages 314 and 344, respectively, there has
+been no payment of amount or benefit to our Promoter or to members of our Promoter Group during the two years
+immediately preceding the date of filing of this Red Herring Prospectus, nor is there any intention to pay or give any benefit
+to our Promoter or any members of our Promoter Group by our Company.
+Material guarantees given by our Promoter to third parties with respect to Equity Shares of our Company
+Our Promoter has not given any material guarantee to any third party with respect to the Equity Shares as on the date of
+this Red Herring Prospectus.
+Companies or firms with which our Promoter has disassociated in the last three years
+Our Promoter has not disassociated himself from any company or firm in the three years immediately preceding the date
+of this Red Herring Prospectus.
+Other Confirmations
+Our Promoter and members of our Promoter Group have not been declared Wilful Defaulters or Fraudulent Borrowers by
+any bank or financial institution or consortium thereof, in accordance with the guidelines on Wilful Defaulters or Fraudulent
+Borrowers issued by Reserve Bank of India.
+Our Promoter and members of our Promoter Group have not been prohibited or debarred from accessing the capital markets
+or debarred from buying, selling or dealing in securities under any order or direction passed by SEBI or any other securities
+market regulator or any other authority, court or tribunal inside and outside India.
+Our Promoter is not and has not been promoter or director of any other company which is debarred from accessing or
+operating in capital markets under any order or direction passed by SEBI or any other regulatory or governmental authority.
+Our Promoter has not been declared as fugitive economic offenders under the Fugitive Economic Offenders Act, 2018.
+None of the companies our Promoter is associated with, or companies promoted by our Promoter, have been delisted or
+suspended from being traded on the Stock Exchanges in the past.
+Our Promoter and individual members of the Promoter Group do not appear  [...truncated]
+
+===== RISK FACTORS =====
+SECTION II: RISK FACTORS
+An investment in Equity Shares involves a high degree of risk. Prospective investors should carefully consider all the
+information in this Red Herring Prospectus, including the risks and uncertainties described below, before evaluating our
+business and making an investment in Equity Shares pursuant to the Issue.
+This section should be read in conjunction with “Industry Overview”, “Our Business”, “Financial Information”, “Key
+Regulations and Policies”, “Outstanding Litigation and Material Developments” and “Management’s Discussion and
+Analysis of Financial Condition and Results of Operations” on pages 173, 264, 297, 331, 431 and 385, respectively, before
+making an investment decision in relation to the Equity Shares.
+The risks and uncertainties described in this section are not the only risks that are relevant to us or the Equity Shares or the
+industry and segment in which we operate. Additional risks and uncertainties not currently known to us or that we currently
+believe to be immaterial could also have an adverse effect on our business, financial condition, results of operations and cash
+flows. If any of the following risks or other risks that are not currently known or are now deemed immaterial actually occur,
+our business, financial condition, results of operations and cash flows could be adversely affected, and the trading price of
+the Equity Shares could decline, and you could lose all or part of your investment. The financial and other related implications
+of risks concerned, wherever quantifiable, have been disclosed in the risk factors described below. However, there are certain
+risk factors where such implications are not quantifiable, and hence any quantification of the underlying risks has not been
+disclosed in such risk factors.
+In making an investment decision, prospective investors must rely on their own examination of our Company and the terms
+of the Issue, including the merits and risks involved. You should consult your tax, financial and legal advisors about the
+particular consequences to you of an investment in the Equity Shares.
+This section contains forward-looking statements that involve risks and uncertainties. Our actual results could differ
+materially from those anticipated in such forward-looking statements. For further details, see “Forward-Looking Statements”
+on page 19.
+Unless otherwise indicated, industry and market data used in this section has been derived from the report titled “Strategic
+outlook on India’s transformer market” dated November 2026 (the “CRISIL Report”), which was prepared & issued by
+Crisil Intelligence. We commissioned Crisil Intelligence to prepare the CRISIL Report exclusively for the purpose of the Issue
+for the purposes of understanding the industry in which we operate for an agreed fee pursuant to the engagement letter dated
+April 28, 2026. The data included herein includes excerpts from the CRISIL Report and may have been re-ordered by us for
+the purposes of presentation. The CRISIL Report forms part of the material contracts for inspection and will be accessible on
+our Company’s website from the date of this Red Herring Prospectus until the Bid/Issue Closing Date. Crisil Intelligence is
+an independent agency and is not a related party of our Company, our Subsidiary, Directors, Promoter, Key Managerial
+Personnel, Senior Management or the Book Running Lead Managers. Unless otherwise indicated, all financial, operational,
+industry and other related information derived from the CRISIL Report and included herein with respect to any particular
+fiscal or calendar year, refers to such information for the relevant fiscal or calendar year. For further details on the CRISIL
+Report, see “Risk Factor 67 - Certain sections in this Red Herring Prospectus contain information from the CRISIL Report,
+which has been commissioned and paid for by us for the purpose of the Issue. Reliance on information from the CRISIL Report
+for making an investment decision in the Issue is subject to inherent risks.” and “Industry Overview” on pages 77 and 173,
+respectively.
+INTERNAL RISKS
+1.  Our Company derives a substantial portion of its revenue from sale of transformers in the railways sector. During
+  the three months period ended June 30, 2026 and Fiscal 2026, Fiscal 2025 and Fiscal 2024, we derived ₹ 547.20
+  million, ₹ 1,760.49 million, ₹ 771.98 million and ₹ 758.84 million which constituted 36.35%, 42.19%, 28.41% and
+  30.66% of our revenue from operations, from sale of transformers to the railways sector. Any delay in tendering,
+  award and execution of railways projects or any reduction in demand, budgetary allocation, or capital expenditure
+  by the railways sector could adversely affect our business, results of operations, financial condition, and cash
+  flows.
+  Our Company supplies transformers predominantly to EPC contractors executing infrastructure projects in the
+  railways sector, as well as directly to the railways. Accordingly, a substantial portion of our revenue from operations
+  is attributable to railways sector. We manufacture various types of transformers for railways sector, such as Scott-
+  connected traction transformers and auto transformers.
+  The table below sets out our revenue derived from the sale of transformers in the railways sector during the three
+  months period ended June 30, 2026 and Fiscal 2026, Fiscal 2025 and Fiscal 2024, together with such revenue as a
+  percentage of our revenue from operations for the same period:
+  21
+  (₹ in million, unless stated otherwise)
+  Particulars  For the three months  Fiscal 2026  Fiscal 2025  Fiscal 2024
+  period ended June 30,
+  2026
+  Amount As a % of Amount As a % of Amount As a % of Amount  As a % of
+  our revenue  our revenue  our revenue  our revenue
+  from  from  from  from
+  operations  operations  operations  operations
+Revenue from EPC  547.20  36.35 1,719.58  41.21 771.98  28.41  758.84  30.66
+contractors  who
+execute
+infrastructure
+projects  in  the
+railways sector
+Revenue  directly  -  -  40.91  0.98  -  -  -  -
+from railways sector
+Total revenue from  547.20  36.35 1,760.49  42.19 771.98  28.41  758.84  30.66
+the railway sector
+For details of revenue generated by sectors in which our Company operates, see “Our Business - Overview” on page
+264.
+As of September 30, 2026, our total outstanding order book stood at ₹10,637.72 million, of this, orders aggregating
+to ₹ 9,347.57 million, constituting approximately 87.87% of our total order book, were attributable to the railways
+sector. All of these aforesaid mentioned railway sector orders were received from EPC contractors and we have no
+orders directly from railways. Accordingly, we expect to continue to derive a significant portion of our revenues
+from the sale of transformers to the railways sector. For further details on our Order Book, see “Our Business - Our
+Order Book” on page 286.
+Our Company is registered as an approved vendor with Research Designs and Standards Organisation (“RDSO”),
+the research and development wing of Indian Railways, for all classes of transformers required for 2x25 kV traction
+substations. For further details on RDSO approvals, see “Our Business - Our Strengths- Proven track record in
+supplying to the high-entry-barrier railway sector, supported by RDSO approvals across multiple transformer
+classes” on page 271. The maintenance of a valid and active RDSO approval is a mandatory prerequisite for our
+products to be considered for procurement in railway-linked projects, whether such procurement is made directly by
+Indian Railways or through EPC contractors engaged by Indian Railways for project implementation. There can be
+no assurance that our Company will be able to maintain its RDSO approvals at all times, obtain renewals thereof in
+a timely manner, or comply with specifications prescribed by RDSO without incurring significant additional costs
+or delays. Failure to renew or delisting of our Company's RDSO approvals, or any failure or delay in complying with
+revised RDSO technical standards and specifications, could render our Company ineligible to supply transformers
+for railway-linked projects, result in the loss or deferral of orders, impair the Company's relationships with its
+contractor customers.
+Further, our revenues from the railways sector are dependent on the Indian Railways' infrastructure development
+programmes, including railway electrification, traction substations, signalling systems, and other allied projects that
+necessitate the procurement of transformers. Demand is further supported by the continued electrification and
+modernisation of Indian Railways, including corridor expansion and dedicated freight/high-speed rail projects, which
+require traction transformers and associated substation infrastructure, while metro rail and urban transit expansion
+across cities drives deployment of traction, auxiliary and compact transformer solutions designed for dense urban
+settings (Source: CRISIL Report). Accordingly, any reduction, delay, deferment, reprioritisation or cancellation of
+railway infrastructure projects, reduction in budgetary allocations by the Government of India or Indian Railways,
+delays in tendering, award or execution of railway projects or project implementation, changes in procurement
+policies or technical specifications, or slowdown in railway electrification and modernisation initiatives could result
+in reduced demand for our products, lower order inflows and delays in execution of existing orders.
+There can be no assurance that the demand for transformers from the railways sector will be maintained at current
+or historical levels, or that our Company will be able to develop or expand its customer base sufficiently in other
+sectors to compensate for any reduction in revenues from the railways sector. If we are unable to diversify our
+revenue base across multiple sectors and customers, or if we fail to sustain or grow our business with existing
+railways sector customers, our business, results of operations, financial condition, and cash flows could be materially
+and adversely affected.
+  22
+2.  We derive a substantial portion of our revenue from operations from our top 10 customers. During the three
+  months period ended June 30, 2026 and Fiscal 2026, Fiscal 2025 and Fiscal 2024, our top 10 customers
+  contributed ₹ 1,455.63 million, ₹ 3,114.46 million, ₹ 1,689.23 million and ₹ 1,502.97 million which constituted
+  96.71%, 74.65%, 62.17 % and 60.72%, respectively, of our revenue from operations. Any loss of any such
+  customers, reduction in orders, adverse changes in their business or financial condition, payment delays could
+  adversely affect our business, results of operations, financial condition and cash flows.
+  We derive a substantial portion of our revenue from operations from a few customers. While our top three, top five
+  and top ten customers have not remained the same and have changed across three months period ended June 30, 2026
+  and Fiscal 2026, Fiscal 2025 and Fiscal 2024, we continue to derive a substantial portion of our revenue from
+  operations from our top 10 customers. The table below sets forth the revenue derived from our top 10 customers, our
+  top 5 customers and our top 3 customers, for the periods indicated:
+  (₹ in million, unless stated otherwise)
+  Particulars  For the three months  Fiscal 2026  Fiscal 2025  Fiscal 2024
+  period ended June 30,
+  2026
+  Amount Percentage Amount Percentage Amount Percentage Amount Percentage
+  of revenue  of revenue  of revenue  of revenue
+  from  from  from  from
+  operations  operations  operations  operations
+  Top three customers  1,037.89  68.95 1,880.37  45.07  874.63  32.19  704.18  28.45
+  Top five customers  1,325.21  88.04 2,352.84  56.40 1,168.86  43.02 1,050.44  42.44
+  Top ten customers  1,455.63  96.71 3,114.46  74.65 1,689.23  62.17 1,502.97  60.72
+  The table below sets forth the contribution of our top ten customers for the three months period ended June 30, 2026
+  and Fiscal 2026, Fiscal 2025 and Fiscal 2024, determined based on the revenue contribution from such customer for
+  the periods stated:
+  (₹ in million, unless stated otherwise)
+  Customers^ For the three months  Fiscal 2026  Fiscal 2025  Fiscal 2024
+  *  period ended June 30,
+  2026
+  Amount Percentage Amount  Percentage  Amount  Percentage Amount Percentage
+  of revenue  of revenue  of revenue  of revenue
+  from  from  from  from
+  operations  operations  operations  operations
+  Customer 1  480.50  31.92  757.20  18.15  377.20  13.88  255.87  10.34
+  Customer 2  382.20  25.39  685.04  16.42  260.90  9.60  232.20  9.38
+  Customer 3  175.19  11.64  438.13  10.50  236.53  8.71  216.11  8.73
+  Customer 4  165.32  10.98  268.60  6.44  151.60  5.58  185.40  7.49
+  Customer 5  122.00  8.11  203.87  4.89  142.63  5.25  160.86  6.50
+  Customer 6  66.27  4.40  189.00  4.53  127.95  4.71  142.40  5.75
+  Customer 7  20.92  1.39  182.53  4.37  106.80  3.93  99.98  4.04
+  Customer 8  16.58  1.10  148.30  3.55  103.22  3.80  83.35  3.37
+  Customer 9  14.26  0.95  128.47  3.08  99.18  3.65  66.94  2.70
+  Customer 10  12.39  0.82  113.32  2.72  83.22  3.06  59.86  2.42
+  Total  1,455.63  96.71  3,114.46  74.65  1,689.23  62.17 1,502.97  60.72
+  ^  While more than 50% of our revenue from operations is derived from our top 10 customers, however, names of such
+  customers have not been disclosed in the above table as their consents for such disclosure were not available. Our Promoter
+  Group entity, United Insulation Industries (partnership firm), has been one of our top 10 customers in Fiscal 2024.
+  * Our top ten customers have not remained the same and have changed across three months period ended June 30, 2026 and
+  Fiscal 2026, Fiscal 2025 and Fiscal 2024
+  Except for United Insulation Industries (Partnership Firm), a Promoter Group entity, no other customers forming a
+  part of top 10 customers are our related party. Transactions with the aforesaid mentioned entity have been undertaken
+  on an arm's length basis and in the ordinary course of business. Additionally, while United Insulation Industries
+  (Partnership Firm) has been our customer in the three months period ended June 30, 2026 and each of the preceding
+  three Fiscals, it was among our top 10 customers only in Fiscal 2024, during which period it contributed ₹ 83.35
+  million representing 3.37% of our revenue from operations.
+  Our top 10 customers consist solely of corporate entities, comprising a mix of domestic and international customers.
+  The table below sets forth the contribution of our top ten domestic and international customers for the three months
+  period ended June 30, 2026 and Fiscal 2026, Fiscal 2025 and Fiscal 2024, determined based of the revenue
+  contribution from such customer for the periods stated:
+  23
+  (₹ in million, unless stated otherwise)
+  Top 10  For the three months  Fiscal 2026  Fiscal 2025  Fiscal 2024
+  customers  period ended June 30,
+  2026
+   [...truncated]
+
+===== MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF =====
+MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF
+OPERATIONS
+Some of the information in this section, including information with respect to our business plans and strategies, contain
+forward-looking statements that involve risks and uncertainties. Prospective investors should read “Forward-Looking
+Statements” beginning on page 19 for a discussion of the risks and uncertainties related to those statements along with
+sections titled “Risk Factors”, “Industry Overview”, “Restated Consolidated Financial Information” and “Management’s
+Discussion and Analysis of Financial Condition and Results of Operations” on pages 21, 173, 331 and 385, respectively,
+for a discussion of certain factors that may affect our business, financial condition or results of operations. Our actual
+results may differ materially from those expressed in or implied by these forward-looking statements.
+Unless the context otherwise requires, in this section, references to ‘we’, ‘us’, ‘our’ or ‘Group’ refer to TMC Transformers
+India Limited along with its Material Subsidiary, as applicable and ‘the Company’ or ‘our Company’ or ‘refers to TMC
+Transformers India Limited
+Our Company’s financial year commences on April 1 and ends on March 31 of the immediately subsequent year, and
+references to a particular fiscal year are to the 12 months period ended March 31 of that particular year. Unless otherwise
+indicated or the context otherwise requires, the financial information for Fiscal 2026, Fiscal 2025 and Fiscal 2024,
+included herein is based on or derived from our Restated Consolidated Financial Information included in this Red Herring
+Prospectus. For further details, see “Restated Consolidated Financial Information” beginning on page 331. Please also
+refer to “Definitions and Abbreviations” on page 1 for certain terms used in this section. Our Restated Consolidated
+Financial Information is based on our audited financial statements, which have been prepared and presented in accordance
+with Ind AS and restated in accordance with Section 26 of the Companies Act, 2013, the SEBI ICDR Regulations and the
+Guidance Note. Ind AS differs in certain material respects from IFRS and U.S. GAAP. See “Risk Factor 81 - Significant
+differences exist between Ind AS used to prepare our financial information and other accounting principles, such as US
+GAAP and IFRS, which may affect investors’ assessments of our Company’s financial condition.” on page 82.
+Unless otherwise indicated, industry and market data used in this section has been derived from the report titled “Strategic
+outlook on India’s transformer market” dated November 2026 (the “CRISIL Report”), which was prepared & issued by
+Crisil Intelligence. We commissioned Crisil Intelligence to prepare the CRISIL Report exclusively for the purpose of the
+Issue for the purposes of understanding the industry in which we operate for an agreed fee pursuant to the engagement
+letter dated April 28, 2026. The data included herein includes excerpts from the CRISIL Report and may have been re-
+ordered by us for the purposes of presentation. The CRISIL Report forms part of the material contracts for inspection and
+will be accessible on our Company’s website from the date of this Red Herring Prospectus until the Bid/Issue Closing
+Date.Crisil Intelligence is an independent agency and is not a related party of our Company, our Subsidiary, Directors,
+Promoter, Key Managerial Personnel, Senior Management or the Book Running Lead Managers. Unless otherwise
+indicated, all financial, operational, industry and other related information derived from the CRISIL Report and included
+herein with respect to any particular fiscal or calendar year, refers to such information for the relevant fiscal or calendar
+year. For further details on the CRISIL Report, see “Risk Factor 67 - Certain sections in this Red Herring Prospectus
+contain information from the CRISIL Report, which has been commissioned and paid for by us for the purpose of the Issue.
+Reliance on information from the CRISIL Report for making an investment decision in the Issue is subject to inherent
+risks.” and “Industry Overview” on pages 77 and 173, respectively
+Overview
+We are an established transformer manufacturer in India with capabilities across multiple transformer types and voltage
+classes. We operate an integrated, design-led manufacturing model and offer a comprehensive portfolio comprising oil-
+filled transformers up to 160 Mega Volt-Amp (“MVA”) / 220 kilovolts (“kV”) class, dry-type transformers up to 20
+MVA / 36 kV class, and compact sub-stations up to 3 MVA / 36 kV class designed and manufactured to meet customer-
+specific technical requirements. We are one of the few transformer manufacturers in India with the requisite capabilities
+and certifications to cater to all major high-growth end-user sectors, including railways, renewables, metro, industrials,
+discoms and others (Source: CRISIL Report). We are the only transformer manufacturer in India certified by RDSO for
+all classes of transformers required for 2×25 kV traction substations in India (Source: CRISIL Report). We are also one of
+the only two Indian manufacturers certified by RDSO to manufacture 100 MVA / 220 kV Scott-connected traction
+transformers for deployment in high-voltage rail network electrification by the Indian Railways, and the first and only
+manufacturer approved for 100 MVA / 230 kV Scott-connected traction transformers for these applications (Source:
+CRISIL Report).
+We are one of the fastest growing transformer manufacturing companies from Fiscal 2024 to Fiscal 2026, in terms of
+revenue from operations, growing at a CAGR of 29.83% during the period (Source: CRISIL Report). We had the highest
+gross profit margin in Fiscal 2026 of 43.01% and in Fiscal 2025 of 38.57% amongst all peers, underscoring our strong
+market positioning, execution capabilities, backward integration and cost efficiency (Source: CRISIL Report).
+  385
+Our diversified and technically differentiated product portfolio spans both oil-filled and dry-type insulation technologies
+and caters to a wide spectrum of voltage levels and applications, including high voltage power transformers,
+Scott-connected traction transformers, cast resin transformers, auto transformers, furnace transformers, solar power
+multi-winding inverter-duty transformers and distribution transformers. For further details, see “- Our Product Portfolio”
+on page 283. Set forth below is a representative overview of certain of our key product offerings:
+ S.  Insulation  Key Products by  Maximum  Select Product Image  End-use Sectors
+No.  Type  Application  Rating
+1.  Oil-filled  ➢  Power transformers Up to 160 MVA  Railways,
+  transformer  ➢  Distribution  / 220 kV class  industrial,
+  transformers  renewable energy
+  ➢  Scott-connected  and BESS, private
+  traction transformers  DISCOM
+  ➢  Auto transformers
+  ➢  Furnace
+  transformers
+  ➢  Solar power multi
+  winding  inverter
+  duty transformers
+  ➢  Other high voltage
+  transformers
+2.  Dry-type  ➢  Cast resin dry type Up to 20 MVA /  Private DISCOM,
+  transformer  transformers  36 kV class  industrial,  metro
+  rail,  renewable
+  energy
+3.  Compact sub- ➢  Oil based compact Up to 3 MVA /  Private DISCOM,
+  station  sub-stations  36 kV class  industrial
+  ➢  Dry compact sub-
+  stations
+The following table sets forth our revenue from operations by product category for the periods indicated:
+  (₹ in million, unless stated otherwise)
+  Product categories  For the three months  Fiscal 2026  Fiscal 2025  Fiscal 2024
+  period ended June 30,
+  2026
+  Amount  % of  Amount  % of  Amount  % of  Amount  % of
+  Revenue  Revenue  Revenue  Revenue
+  from  from  from  from
+  Operations  Operations  Operations  Operations
+ Oil-filled transformers  1,335.39  88.72  3,168.99  75.95  1,815.08  66.81  1,596.55  64.50
+ Dry-type transformers  157.51  10.46  821.53  19.69  712.01  26.21  760.03  30.71
+ Compact sub-stations  0.00  0.00  113.02  2.71  127.14  4.68  53.98  2.18
+ Others*  12.28  0.82  68.81  1.65  62.62  2.30  64.69  2.61
+ Total  1,505.18  100.00  4,172.35  100.00  2,716.85  100.00  2,475.25  100.00
+*Comprises sale of transformers parts, sale of service and other operating revenue
+The following table sets out our revenue from operations by end-use sector for the period indicated:
+  386
+  (₹ in million, unless stated otherwise)
+  End-use Sector  For the three months  Fiscal 2026  Fiscal 2025  Fiscal 2024
+  period ended June 30,
+  2026
+  Amount  % of  Amount  % of  Amount  % of  Amount  % of
+  revenue  Revenue  Revenue  Revenue
+  from  from  from  from
+  operations  Operations  Operations  Operations
+ Railways  547.20  36.35 1,760.49  42.19  771.98  28.41  758.84  30.66
+ Industrial*  180.94  12.02 1,414.03  33.89  977.46  35.98  1,328.33  53.66
+ Renewable energy and  655.69  43.56  501.38  12.02  558.70  20.56  115.57  4.67
+ BESS
+ Private DISCOM  80.95  5.38  330.82  7.93  303.88  11.19  156.95  6.34
+ Metro rail  28.48  1.89  96.82  2.32  20.56  0.76  50.87  2.05
+ Others**  11.92  0.79  68.81  1.65  84.27  3.10  64.69  2.61
+ Total  1,505.18  100.00 4,172.35  100.00  2,716.85  100.00  2,475.25  100.00
+*  Comprises steel, oil & gas and data centers
+** Comprises real estate, infrastructure, sale of spare parts, sale of services and other operating revenue
+We serve a diversified customer base across India as well as globally, supplying transformers to various end-use sectors.
+In international markets, we have exported our products to key markets such as the United States of America, Nigeria,
+Saudi Arabia, Mexico, and Australia amongst others during the three months period ended June 30, 2026 and last three
+Fiscals. The following table sets forth our revenue from operations from the domestic and international markets for the
+periods indicated, expressed as a percentage of our total revenue from operations:
+  (₹ in million, unless stated otherwise)
+  Market  For the three months  Fiscal 2026  Fiscal 2025  Fiscal 2024
+  period ended June 30,
+  2026
+  Amount  % of  Amount  % of  Amount  % of  Amount  % of
+  Revenue  Revenue  Revenue  Revenue
+  from  from  from  from
+  Operations  Operations  Operations  Operations
+Domestic  1,504.75  99.97  3,484.24  83.51  2,551.54  93.92  2,135.19  86.26
+International  0.42  0.03  688.11  16.49  165.31  6.08  340.06  13.74
+Total  1,505.18  100.00  4,172.35  100.00  2,716.85  100.00  2,475.25  100.00
+The current demand growth in transmission infrastructure, renewable evacuation systems, data centres, industrial
+expansion, and railway electrification has significantly outpaced near-term manufacturing scalability (Source: CRISIL
+Report). In response to these industry dynamics, and to address the emerging demand-supply gap, particularly in higher-
+voltage and specialised transformer segments, we have strategically repositioned our product portfolio towards higher-
+capacity transformers, thereby enhancing operating efficiency and strengthening our positioning in technically demanding
+and qualification-intensive sectors such as railways and metro rail. The transition towards higher-capacity transformers is
+structurally margin-accretive, as consumption of raw material does not increase proportionately with MVA output, enabling
+higher output per unit of raw material consumed (Source: CRISIL Report). This strategic shift is evidenced by the increase
+in our MVA per Transformer Sold, growth in Total MVA Sold, and the corresponding increase in our Revenue from
+Operations and Gross Profit Margins over the periods indicated below:
+Building on our track record of progressively scaling our manufacturing capabilities across transformer classes, including
+execution of lower and mid-range MVA/kV transformers across traction, industrial and utility applications and subsequent
+advancement into higher-rated transformers such as 100 MVA / 220 kV class units, we have continued to expand into
+  387
+higher-capacity segments. In Fiscal 2026, we secured an order [...truncated]
+
+===== OUTSTANDING LITIGATION AND MATERIAL DEVELOPMENTS =====
+OUTSTANDING LITIGATION AND MATERIAL DEVELOPMENTS
+Except as disclosed in this section, there are no outstanding (i) criminal proceedings, including such matters which are at
+the FIR stage even if no/ some cognizance has been taken by any court or any other judicial authority; (ii) actions (including
+all penalties and show cause notices) by regulatory and statutory authorities; (iii) outstanding claims and proceedings
+related to direct and indirect tax matters, in a consolidated manner, giving the number of cases and total amount involved
+in such case involved, provided that if the amount involved in any such claims exceeds the materiality threshold, such
+matter(s) shall be disclosed on an individual basis; and (iv) other pending litigation (including civil litigation or arbitration
+proceedings), as determined to be material as per the Materiality Policy, in each case involving our Company, Subsidiary,
+Promoter and Directors (“Relevant Parties”).
+Further, except as stated in this section, there are no (a) outstanding disciplinary actions including penalties imposed by
+SEBI or Stock Exchanges against our Promoter in the last five Financial Years including any outstanding action; (b)
+outstanding criminal proceedings, including such matters which are at first information reports stage even if no/some
+cognizance has been taken by any court or any other judicial authority, involving the Key Managerial Personnel and
+Senior Management of our Company; and (c) actions (including all penalties and show cause notices) by regulatory and
+statutory authorities against the Key Managerial Personnel and Senior Management of our Company.
+For the purpose of identification of material litigation in (iv) above, our Board has considered and adopted the following
+policy on materiality with regard to outstanding litigation involving the Relevant Parties to be disclosed by our Company
+in this Red Herring Prospectus pursuant to the resolution dated June 30, 2026:
+All outstanding litigation proceedings including arbitration proceedings involving the Relevant Parties would be
+considered ‘material’ if:
+(i)  the aggregate monetary amount of claim/ amount in dispute/ liability involved, whether by or against the Relevant
+  Parties in any such pending proceeding is equivalent to or exceeds the lower of the following (a) 2% of the
+  turnover, as per the latest annual Restated Consolidated Financial Information of our Company i.e., Fiscal 2026
+  being ₹ 83.45 million; or (b) 2% of the net worth, as per the latest annual Restated Consolidated Financial
+  Information of our Company, except in case the arithmetic value of the net worth is negative, i.e., Fiscal 2026
+  being ₹ 41.07 million; or (c) 5% of the average of the absolute value of the profit or loss after tax, as per the last
+  three annual Restated Consolidated Financial Information of our Company, i.e., Fiscals 2024, 2025 and 2026
+  being ₹ 26.24 million,
+  in this case being ₹ 26.24 million (“Materiality Threshold”); or
+(ii)  any such litigation where the decision in one case is likely to affect the decision in similar cases, such that the
+  cumulative amount involved in such cases exceeds the Materiality Threshold, even though the amount involved in
+  any such individual litigation may not exceed the Materiality Threshold; or
+(iii)  the monetary impact is not quantifiable or lower than the threshold mentioned in the point (i) above, but the
+  outcome of any such litigation would materially and adversely affect the business, prospects, operations,
+  performance, prospects, financial position or reputation of our Company.
+It is clarified that for the above purposes, pre-litigation notices received by the Relevant Parties, Key Managerial
+Personnel, Senior Management, from third parties (excluding notices from statutory, regulatory, judicial, quasi-judicial
+or tax authorities), have not and shall not, be considered as litigation until such persons are impleaded as defendants or
+respondents in proceedings before any judicial/arbitral forum or are notified by any governmental, statutory, or regulatory
+authority of any such proceeding that may be commenced.
+Except as stated in this section, there are no outstanding material dues to creditors of our Company. For this purpose, our
+Board has considered and adopted a policy of materiality for identification of material outstanding dues to creditors, by
+way of its resolution dated June 30, 2026.
+In terms of the Materiality Policy, outstanding dues to any creditor of our Company having a monetary value equal to or
+exceeding 5% percent of the consolidated trade payables of our Company, as per the latest financial period included in
+the Restated Consolidated Financial Information of our Company disclosed in this Red Herring Prospectus, shall be
+considered as ‘material’. Accordingly, as on June 30, 2026, any outstanding dues exceeding ₹ 19.59 million have been
+considered as material outstanding dues for the purposes of disclosure in this section.
+Further, for outstanding dues to MSME and other creditors, the disclosure will be based on information available with our
+Company regarding the status of the creditors as MSME as defined under Section 2 of the Micro, Small and Medium
+Enterprises Development Act, 2006, as amended.
+  431
+Unless otherwise specified, the terms defined in the description of a particular litigation matter pertain to such matter only.
+I.  Litigation involving our Company
+A.  Litigation against our Company
+  Material Civil Litigation
+  Nil
+  Criminal proceedings
+  Nil
+  Actions by regulatory and statutory authorities
+  Our Company has received a show cause notice dated March 29, 2025, issued by the Cost Audit Branch, Ministry
+  of Corporate Affairs, Government of India (“CAB”) calling upon our Company and its officers in default to show
+  cause as to why no action should be initiated for contravention of Section 148(6) of the Act read with Rule 6 of
+  Companies (Cost Records and Audit) Rules, 2014 and Section 4 [...truncated]
+
+===== OFFER STRUCTURE =====
+ISSUE STRUCTURE
+The Issue of up to [●] Equity Shares bearing face value of ₹ 10 each for cash at a price of ₹ [●] per Equity Share (including
+a share premium of ₹[●] per Equity Share) aggregating up to ₹ 5,500.00 million.
+The Issue includes an Employee Reservation Portion of up to [●] Equity Shares of face value of ₹10 each aggregating up to
+₹20.00 million, resulting in Net Issue of [●] Equity Shares of face value of ₹10 each. The Employee Reservation Portion
+shall not exceed 5% of our post-Issue paid-up Equity Share capital.
+The Issue and Net Issue shall constitute [●]% and [●]% of the post- Issue paid-up Equity Share capital of our Company.
+The Issue is being made through the Book Building Process.
+  Particulars  Eligible Employees  QIBs(1)  Non-Institutional Bidders Retail Individual Bidders
+Number of Equity Up to [●] Equity Shares of Not less than [●] Equity Not more than [●] Equity Not more than [●] Equity
+Shares available face value ₹ 10 each  Shares of face value ₹ 10 Shares of face value ₹ 10 Shares of face value ₹ 10
+for  Allotment/  each  each available for allocation each  available  for
+allocation (2)  or Net Issue less allocation allocation or Net Issue less
+  to QIB Bidders and Retail allocation to QIB Bidders
+  Individual Bidders  and  Non-Institutional
+  Bidders
+Percentage  of Up to [●] of the post- Issue Not less than 75% of the Not more than 15% of the Not more than 10% of the
+Issue  size paid-up  Equity  Share Net Issue shall be available Net Issue less allocation to Net Issue less allocation to
+available  for capital of our Company  for allocation to QIBs. QIBs and Retail Individual QIBs and Non-Institutional
+Allotment/  However, up to 5% of the Bidders will be available for Bidders will be available
+allocation  Net QIB Portion shall be allocation, out of which:  for allocation
+  available for allocation (i) one-third  of  the
+  proportionately to Mutual  portion available to
+  Funds only. Mutual Funds  Non-Institutional
+  participating in the Mutual  Bidders  shall  be
+  Fund Portion will also be  reserved for applicants
+  eligible for allocation in the  with an application
+  remaining balance QIB  size of more than ₹
+  Portion (excluding the  0.20 million and up to
+  Anchor Investor Portion).  ₹ 1.00 million; and
+  The unsubscribed portion in (ii) two-third  of  the
+  the Mutual Fund Portion  portion available to
+  will be available for  Non-Institutional
+  allocation to other QIBs  Bidders  shall  be
+  reserved for applicants
+  with application size
+  of more than ₹ 1.00
+  million
+  provided  that  the
+  unsubscribed portion in
+  either of the sub-categories
+  specified above may be
+  allocated to applicants in
+  the other sub-category of
+  Non-Institutional Bidders
+Basis  of Proportionate; unless the Proportionate as follows The Equity Shares available The allotment to each Retail
+Allotment/  Employee  Reservation (excluding the Anchor for  Individual Bidder shall not
+allocation  if Portion is undersubscribed, Investor Portion):  allocation to NIBs under the be less than the minimum
+respective  the value of allocation to an (a) [●] Equity Shares of Non- Institutional Portion, Bid  lot,  subject  to
+category  is Eligible Employee shall not  face value ₹ 10 each shall be subject to the availability  of  Equity
+oversubscribed* exceed ₹ 0.20 million (net  shall be available for following:  Shares in the Retail Portion
+  of Employee Discount, if  allocation  on  a (a) one third of the portion and the remaining available
+  any). In the event of  proportionate basis to  available to NIBs Equity Shares if any, shall
+  undersubscription in the  Mutual Funds only;  being  [●]  Equity be  allotted  on  a
+  Employee  Reservation  and  Shares of face value of proportionate basis. For
+  Portion, the unsubscribed (b) up to [●] Equity Shares  ₹10 each are reserved further details, see “Issue
+  portion may be allocated,  of face value ₹ 10 each  for Bidders Biddings Procedure” on page 462.
+  on a proportionate basis, to  shall be available for  more  than  ₹0.20
+  Eligible  Employees  allocation  on  a  million and up to ₹1.00
+  Bidding in the Employee  proportionate basis to  million; and
+  Reservation Portion for  all QIBs, including (b) two third of the portion
+  value exceeding ₹ 0.20  Mutual  Funds  available to NIBs
+  million (net of Employee  receiving allocation as  being  [●]  Equity
+  Discount, if any), subject to  per (a) above.  Shares of face value of
+  total Allotment to an  ₹10 each are reserved
+  458
+  Particulars  Eligible Employees  QIBs(1)  Non-Institutional Bidders Retail Individual Bidders
+  Eligible Employee not Up to 60% of the QIB  for Bidders Bidding
+  exceeding ₹ 0.50 million Portion of up to [●] Equity  more  than  ₹1.00
+  (net of Employee Discount, Shares of face value of ₹10  million.
+  if any)  each may be allocated on a Provided  that  the
+  discretionary  basis  to unsubscribed portion in
+  Anchor Investors of out of either of the categories
+  which 33.33% shall be specified in (a) or (b) above,
+  reserved for domestic may be allocated to Bidders
+  Mutual Funds and 6.67% in the other category.
+  shall be reserved for Life The allotment of specified
+  Insurance Companies and securities to each Non-
+  Pension Funds. In case of Institutional Bidder shall
+  any under-subscription in not be less than the
+  the portion reserved for Life minimum application size,
+  Insurance Companies and subject to availability in the
+  Pension  Funds  the Non- Institutional Portion,
+  allocation shall be made to and the remainder, if any,
+  domestic Mutual Funds. shall be allotted on a
+  Subject to valid Bids being proportionate basis in
+  received from Mutual accordance  with  the
+  Funds at or above the conditions specified in this
+  Anchor Investor Allocation regard in Schedule XIII of
+  Price.  the  SEBI  ICDR
+  Regulations. For further
+  details,  see  “Issue
+  Procedure” on page 462.
+Minimum Bid  [●] Equity Shares of face Such number of Equity For  Non-Institutional [●] Equity Shares of face
+  value of ₹10 each and in Shares so that the Bid Bidders applying under (i) value ₹ 10 each
+  multiple of [●] Equity Amount exceeds ₹ 0.20 one-third of the Non-
+  Shares of face value of ₹10 million and in multiples of Institutional Portion such
+  thereafter  [●] Equity Shares of face number of Equity Shares of
+  value ₹ 10 each  face value of ₹ 10 each in
+  multiples of [●] Equity
+  Shares of face value of ₹ 10
+  each such that the Bid
+  Amount exceeds ₹ 0.20
+  million
+  For  Non-Institutional
+  Bidders applying under (ii)
+  two-thirds of the Non-
+  Institutional portion such
+  number of Equity Shares in
+  multiples of [●] Equity
+  Shares of face value of ₹ 10
+  each such that the Bid
+  Amount exceeds ₹ 1 million
+Maximum Bid  Such number of Equity Such number of Equity For  Non-Institutional Such number of Equity
+  Shares in multiples of [●] Shares of face value ₹ 10 Bidders applying under (i) Shares of face value ₹ 10
+  Equity Shares of face value each in [...truncated]

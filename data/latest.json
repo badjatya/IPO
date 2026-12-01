@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T09:07+05:30",
+ "generated_at": "2026-12-01T19:08+05:30",
  "date": "2026-12-01",
  "ipos": [
   {
@@ -17,7 +17,7 @@
    "gmp_low": 21.5,
    "gmp_high": 34.0,
    "pe": 17.6,
-   "gmp_updated": "1-Dec 7:02",
+   "gmp_updated": "1-Dec 15:02",
    "url": "https://www.investorgain.com/gmp/matangi-rubber-ipo/2290/",
    "nse": null,
    "rhp_url": null,
@@ -91,13 +91,13 @@
      "EBITDA margin fell from 30.5% (FY25) to 22.4% (Q1 FY27); new 2/3-wheeler plant at ~39% utilisation",
      "~21% of issue is OFS; Jan 2026 pre-IPO round at ~₹95 bonus-adjusted vs ₹172 band; ₹4.19 Cr recovery suit pending"
     ],
-    "anchor": "Pending — anchor bidding on 30 Nov 2026",
-    "anchor_grade": "pending",
+    "anchor": "₹37.55 Cr from 5 anchors at ₹172 (FPIs ₹25.05 Cr, AIFs ₹12.50 Cr); no large MFs named",
+    "anchor_grade": "average",
     "ai_model": "claude-sonnet-5-5",
     "ai_prompt_version": "1",
     "ai_written_at": "2026-11-23T14:30:00Z"
    },
-   "needs_anchor_update": true,
+   "needs_anchor_update": false,
    "trend": {
     "gmp": {
      "points": [
@@ -137,122 +137,6 @@
    }
   },
   {
-   "key": "swara-baby-products",
-   "name": "Swara Baby Products",
-   "open": "2026-12-02",
-   "close": "2026-12-04",
-   "allotment": "2026-12-07",
-   "listing": "2026-12-09",
-   "price": 111.0,
-   "lot": 135,
-   "size_cr": 799.88,
-   "gmp": 2.0,
-   "gmp_pct": 1.8,
-   "gmp_low": 1.5,
-   "gmp_high": 3.0,
-   "pe": 28.39,
-   "gmp_updated": "1-Dec 7:02",
-   "url": "https://www.investorgain.com/gmp/swara-baby-products-ipo/2340/",
-   "nse": null,
-   "rhp_url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796010336388.pdf",
-   "rhp_source": "sebi",
-   "phase": "upcoming",
-   "price_high": 111.0,
-   "subscription": null,
-   "anchor_done": null,
-   "categories": [
-    {
-     "category": "retail",
-     "label": "Retail",
-     "min_lots": 1,
-     "min_shares": 135,
-     "min_amount": 14985,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": 270,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    },
-    {
-     "category": "snii",
-     "label": "Small HNI (sNII)",
-     "min_lots": 14,
-     "min_shares": 1890,
-     "min_amount": 209790,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": 3780,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    },
-    {
-     "category": "bnii",
-     "label": "Big HNI (bNII)",
-     "min_lots": 67,
-     "min_shares": 9045,
-     "min_amount": 1003995,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": 18090,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    }
-   ],
-   "best_category": null,
-   "analysis_file": "analysis/swara-baby-products.md",
-   "needs_analysis": true,
-   "card_file": "analysis/swara-baby-products.json",
-   "needs_card": false,
-   "card": {
-    "name": "Swara Baby Products",
-    "source": "web",
-    "analysed": "2026-11-26",
-    "verdict": "pending",
-    "verdict_text": "Watchlist",
-    "summary": "FirstCry (Brainbees) subsidiary and India's largest hygiene contract manufacturer (baby/adult diapers, sanitary napkins; own Cuddles and Shields brands); ₹1,000 Cr IPO = ₹500 Cr fresh + ₹500 Cr OFS, SEBI nod received.",
-    "financials": "Not yet analysed — RHP not read",
-    "quota": "not found",
-    "positives": [],
-    "red_flags": [
-     "Brainbees (FirstCry) holds ~76.6% and is also the biggest customer"
-    ],
-    "anchor": "Pending — anchor bidding not yet held",
-    "anchor_grade": "pending",
-    "ai_model": "claude-sonnet-5-5",
-    "ai_prompt_version": "1",
-    "ai_written_at": "2026-11-26T13:40:00Z"
-   },
-   "needs_anchor_update": false,
-   "trend": {
-    "gmp": {
-     "points": [
-      {
-       "date": "2026-11-27",
-       "gmp": 3.0
-      },
-      {
-       "date": "2026-11-29",
-       "gmp": 1.5
-      },
-      {
-       "date": "2026-11-30",
-       "gmp": 1.5
-      },
-      {
-       "date": "2026-12-01",
-       "gmp": 2.0
-      }
-     ],
-     "direction": "flat",
-     "text": "GMP ₹3 → ₹1.5 → ₹1.5 → ₹2 since 27 Nov, steady"
-    },
-    "subscription": null
-   }
-  },
-  {
    "key": "monomark-engineering",
    "name": "Monomark Engineering",
    "open": "2026-12-02",
@@ -262,12 +146,12 @@
    "price": 65.0,
    "lot": 225,
    "size_cr": 175.5,
-   "gmp": 17.5,
-   "gmp_pct": 26.92,
-   "gmp_low": 17.5,
+   "gmp": 17.0,
+   "gmp_pct": 26.15,
+   "gmp_low": 17.0,
    "gmp_high": 24.0,
    "pe": 17.33,
-   "gmp_updated": "1-Dec 7:02",
+   "gmp_updated": "1-Dec 15:02",
    "url": "https://www.investorgain.com/gmp/monomark-engineering-ipo/2232/",
    "nse": null,
    "rhp_url": null,
@@ -286,7 +170,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 3938,
+     "gain_if_allotted": 3825,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -299,7 +183,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 55125,
+     "gain_if_allotted": 53550,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -312,7 +196,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 271688,
+     "gain_if_allotted": 263925,
      "expected_gain": null,
      "return_on_blocked_pct": null
     }
@@ -377,11 +261,133 @@
       },
       {
        "date": "2026-12-01",
-       "gmp": 17.5
+       "gmp": 17.0
       }
      ],
      "direction": "down",
-     "text": "GMP ₹23 → … → ₹19 → ₹17 → ₹17.5 since 24 Nov, falling (peak ₹24)"
+     "text": "GMP ₹23 → … → ₹19 → ₹17 → ₹17 since 24 Nov, falling (peak ₹24)"
+    },
+    "subscription": null
+   }
+  },
+  {
+   "key": "swara-baby-products",
+   "name": "Swara Baby Products",
+   "open": "2026-12-02",
+   "close": "2026-12-04",
+   "allotment": "2026-12-07",
+   "listing": "2026-12-09",
+   "price": 111.0,
+   "lot": 135,
+   "size_cr": 799.88,
+   "gmp": 2.75,
+   "gmp_pct": 2.48,
+   "gmp_low": 1.5,
+   "gmp_high": 3.0,
+   "pe": 28.39,
+   "gmp_updated": "1-Dec 15:02",
+   "url": "https://www.investorgain.com/gmp/swara-baby-products-ipo/2340/",
+   "nse": null,
+   "rhp_url": null,
+   "rhp_source": null,
+   "phase": "upcoming",
+   "price_high": 111.0,
+   "subscription": null,
+   "anchor_done": null,
+   "categories": [
+    {
+     "category": "retail",
+     "label": "Retail",
+     "min_lots": 1,
+     "min_shares": 135,
+     "min_amount": 14985,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": 371,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "snii",
+     "label": "Small HNI (sNII)",
+     "min_lots": 14,
+     "min_shares": 1890,
+     "min_amount": 209790,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": 5198,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "bnii",
+     "label": "Big HNI (bNII)",
+     "min_lots": 67,
+     "min_shares": 9045,
+     "min_amount": 1003995,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": 24874,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    }
+   ],
+   "best_category": null,
+   "analysis_file": "analysis/swara-baby-products.md",
+   "needs_analysis": false,
+   "card_file": "analysis/swara-baby-products.json",
+   "needs_card": false,
+   "card": {
+    "name": "Swara Baby Products Limited",
+    "source": "rhp",
+    "analysed": "2026-12-01",
+    "verdict": "neutral",
+    "verdict_text": "Neutral",
+    "summary": "Largest Indian contract manufacturer of baby and adult diapers and sanitary napkins (plus own Cuddles/Shields brands), four plants in Madhya Pradesh; promoter Brainbees (FirstCry) is its biggest customer.",
+    "financials": "FY26 revenue ₹1,163.90 Cr (+23%), EBITDA ₹192.77 Cr (15.9%, down from 20.0% in FY24), PAT ₹95.59 Cr; net debt ₹439 Cr; ROCE 16.2% vs 27.7% in FY24.",
+    "quota": "QIB ≤50% · NII ≥15% (sNII 1/3, bNII 2/3) · Retail ≥35% (RHP Offer Structure); fresh ₹500 Cr + OFS ₹300 Cr",
+    "positives": [
+     "Revenue ~25% CAGR FY24–26; ~38% share of baby-diaper contract manufacturing (company-commissioned report)",
+     "₹100 Cr of proceeds repays debt; hygiene-products market tailwind",
+     "No listed peer set, so valuation is judged on ~26x FY26 EPS"
+    ],
+    "red_flags": [
+     "Top 10 customers 80.3% of FY26 revenue; promoter Brainbees alone 22.6%",
+     "EBITDA margin and ROCE fell every year; ~40% of FY26 PBT is other income (grants)",
+     "Capex exceeds operating cash flow, net debt ₹439 Cr; ₹198 Cr plant project not independently appraised; ₹300 Cr OFS by promoters"
+    ],
+    "anchor": "Pending — anchor bidding expected 1 Dec 2026",
+    "anchor_grade": "pending",
+    "ai_model": "claude-sonnet-5-5",
+    "ai_prompt_version": "1",
+    "ai_written_at": "2026-12-01T04:00:00Z"
+   },
+   "needs_anchor_update": false,
+   "trend": {
+    "gmp": {
+     "points": [
+      {
+       "date": "2026-11-27",
+       "gmp": 3.0
+      },
+      {
+       "date": "2026-11-29",
+       "gmp": 1.5
+      },
+      {
+       "date": "2026-11-30",
+       "gmp": 1.5
+      },
+      {
+       "date": "2026-12-01",
+       "gmp": 2.75
+      }
+     ],
+     "direction": "flat",
+     "text": "GMP ₹3 → ₹1.5 → ₹1.5 → ₹2.75 since 27 Nov, steady"
     },
     "subscription": null
    }
@@ -396,16 +402,16 @@
    "price": 657.0,
    "lot": 22,
    "size_cr": 2830.79,
-   "gmp": 166.0,
-   "gmp_pct": 25.27,
-   "gmp_low": 166.0,
+   "gmp": 162.0,
+   "gmp_pct": 24.66,
+   "gmp_low": 162.0,
    "gmp_high": 166.0,
    "pe": 45.88,
-   "gmp_updated": "1-Dec 7:02",
+   "gmp_updated": "1-Dec 15:02",
    "url": "https://www.investorgain.com/gmp/encube-ethicals-ipo/2365/",
    "nse": null,
-   "rhp_url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796012913005.pdf",
-   "rhp_source": "sebi",
+   "rhp_url": null,
+   "rhp_source": null,
    "phase": "upcoming",
    "price_high": 657.0,
    "subscription": null,
@@ -420,7 +426,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 3652,
+     "gain_if_allotted": 3564,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -433,7 +439,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 51128,
+     "gain_if_allotted": 49896,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -446,37 +452,40 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 255640,
+     "gain_if_allotted": 249480,
      "expected_gain": null,
      "return_on_blocked_pct": null
     }
    ],
    "best_category": null,
    "analysis_file": "analysis/encube-ethicals.md",
-   "needs_analysis": true,
+   "needs_analysis": false,
    "card_file": "analysis/encube-ethicals.json",
    "needs_card": false,
    "card": {
-    "name": "Encube Ethicals",
-    "source": "web",
-    "analysed": "2026-11-30",
-    "verdict": "pending",
-    "verdict_text": "Analysis pending",
-    "summary": "Pharma company with Global Generics, Global CDMO (42% of FY26 revenue) and India Branded Formulations; US is ~65% of revenue. ₹2,830 Cr IPO is a pure offer for sale (no fresh issue), price band ₹625–657.",
-    "financials": "FY26 revenue ~₹1,849 Cr (FY25 ~₹1,345 Cr), PAT ~₹437 Cr (FY25 ~₹250 Cr); H1 FY27 revenue ~₹1,065 Cr, PAT ~₹280 Cr (web figures, RHP not read)",
-    "quota": "not found",
+    "name": "Encube Ethicals Limited",
+    "source": "rhp",
+    "analysed": "2026-12-01",
+    "verdict": "listing_gains",
+    "verdict_text": "Listing gains only",
+    "summary": "Topical and transdermal pharma maker (US generics, CDMO, Soframycin brand in India) with plants in Goa and Indore; US is ~71% of H1 FY27 revenue.",
+    "financials": "FY26 revenue ₹1,848.7 Cr (+37%), EBITDA ~35.9%, PAT ₹436.7 Cr (23.6%); RoNW 25.2%, debt ~₹213 Cr. ~46x FY26 EPS of ₹14.36 at ₹657.",
+    "quota": "QIB ≤50% · NII ≥15% (sNII 1/3, bNII 2/3) · Retail ≥35% (RHP Offer Structure); 100% OFS of ₹2,830 Cr",
     "positives": [
-     "Profit up ~75% in FY26; H1 FY27 PAT up ~53%"
+     "Revenue +37% and PAT ~2.8x over FY24–26 with ~36% EBITDA margin and low debt",
+     "Second-largest US topical generics player by volume; 54 ANDAs, clean USFDA record at Goa plant",
+     "ROCE 32% and RoNW 25% in FY26"
     ],
     "red_flags": [
-     "100% OFS: no money goes to the company",
-     "Operating cash flow flat (~₹300 Cr) while profit rose; ~45.9x FY26 earnings"
+     "100% OFS (₹1,830 Cr promoter, ₹1,000 Cr Quadria): company gets nothing; ~46x P/E",
+     "~71% of H1 FY27 revenue is US-linked; receivables up ~35% in six months and H1 operating cash flow was negative",
+     "Top two customers 21% of FY26 revenue; related-party leases and supply arrangements with promoter group"
     ],
-    "anchor": "Pending — anchor bidding on 2 Dec",
+    "anchor": "Pending — anchor bidding on 2 Dec 2026",
     "anchor_grade": "pending",
     "ai_model": "claude-sonnet-5-5",
     "ai_prompt_version": "1",
-    "ai_written_at": "2026-11-30T13:45:00Z"
+    "ai_written_at": "2026-12-01T04:10:00Z"
    },
    "needs_anchor_update": false,
    "trend": {
@@ -488,11 +497,11 @@
       },
       {
        "date": "2026-12-01",
-       "gmp": 166.0
+       "gmp": 162.0
       }
      ],
      "direction": "flat",
-     "text": "GMP ₹161 → ₹166 since 30 Nov, steady"
+     "text": "GMP ₹161 → ₹162 since 30 Nov, steady"
     },
     "subscription": null
    }
@@ -507,16 +516,16 @@
    "price": 473.0,
    "lot": 31,
    "size_cr": 1112.6,
-   "gmp": 45.0,
-   "gmp_pct": 9.51,
-   "gmp_low": 45.0,
+   "gmp": 21.0,
+   "gmp_pct": 4.44,
+   "gmp_low": 21.0,
    "gmp_high": 45.0,
    "pe": 17.57,
-   "gmp_updated": "1-Dec 7:02",
+   "gmp_updated": "1-Dec 15:02",
    "url": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
    "nse": null,
    "rhp_url": null,
-   "rhp_source": null,
+   "rhp_source": "sebi",
    "phase": "upcoming",
    "price_high": 473.0,
    "subscription": null,
@@ -531,7 +540,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 1395,
+     "gain_if_allotted": 651,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -544,7 +553,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 19530,
+     "gain_if_allotted": 9114,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -557,7 +566,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 96255,
+     "gain_if_allotted": 44919,
      "expected_gain": null,
      "return_on_blocked_pct": null
     }
@@ -594,11 +603,11 @@
       },
       {
        "date": "2026-12-01",
-       "gmp": 45.0
+       "gmp": 21.0
       }
      ],
      "direction": "down",
-     "text": "GMP ₹60 → ₹45 since 30 Nov, falling"
+     "text": "GMP ₹60 → ₹21 since 30 Nov, falling"
     },
     "subscription": null
    }
@@ -610,28 +619,166 @@
    "close": "2026-12-08",
    "allotment": "2026-12-09",
    "listing": "2026-12-11",
-   "price": null,
-   "lot": null,
+   "price": 642.0,
+   "lot": 23,
    "size_cr": 550.0,
-   "gmp": 80.0,
-   "gmp_pct": 0.0,
-   "gmp_low": 80.0,
+   "gmp": 55.0,
+   "gmp_pct": 8.57,
+   "gmp_low": 55.0,
    "gmp_high": 80.0,
-   "pe": null,
-   "gmp_updated": "1-Dec 7:02",
+   "pe": 47.52,
+   "gmp_updated": "1-Dec 15:02",
    "url": "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/",
    "nse": null,
    "rhp_url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796015464544.pdf",
    "rhp_source": "sebi",
    "phase": "upcoming",
-   "price_high": null,
+   "price_high": 642.0,
    "subscription": null,
    "anchor_done": null,
-   "categories": [],
+   "categories": [
+    {
+     "category": "retail",
+     "label": "Retail",
+     "min_lots": 1,
+     "min_shares": 23,
+     "min_amount": 14766,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": 1265,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "snii",
+     "label": "Small HNI (sNII)",
+     "min_lots": 14,
+     "min_shares": 322,
+     "min_amount": 206724,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": 17710,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "bnii",
+     "label": "Big HNI (bNII)",
+     "min_lots": 68,
+     "min_shares": 1564,
+     "min_amount": 1004088,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": 86020,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    }
+   ],
    "best_category": null,
    "analysis_file": "analysis/tmc-transformers.md",
    "needs_analysis": true,
    "card_file": "analysis/tmc-transformers.json",
+   "needs_card": false,
+   "card": {
+    "name": "TMC Transformers (India) Limited",
+    "source": "web",
+    "analysed": "2026-12-01",
+    "verdict": "pending",
+    "verdict_text": "Analysis pending",
+    "summary": "Gujarat-based maker of oil-filled transformers (up to 160 MVA/220 kV), dry-type transformers and compact substations, certified for railway electrification; ₹550 Cr IPO is 100% fresh issue, mainly for a ₹243 Cr greenfield EHV plant at Halol.",
+    "financials": "Not analysed yet — RHP download failed; price band ₹611–642, lot 23 (web).",
+    "quota": "Not found",
+    "positives": [
+     "100% fresh issue; proceeds fund an EHV transformer plant and working capital",
+     "Railway electrification transformer certifications"
+    ],
+    "red_flags": [
+     "RHP not yet read — financials, customer concentration and valuation unchecked"
+    ],
+    "anchor": "Pending — anchor bidding 3 Dec 2026",
+    "anchor_grade": "pending",
+    "ai_model": "claude-sonnet-5-5",
+    "ai_prompt_version": "1",
+    "ai_written_at": "2026-12-01T04:12:00Z"
+   },
+   "needs_anchor_update": false,
+   "trend": {
+    "gmp": null,
+    "subscription": null
+   }
+  },
+  {
+   "key": "travelstack-tech",
+   "name": "Travelstack Tech",
+   "open": "2026-12-04",
+   "close": "2026-12-08",
+   "allotment": "2026-12-09",
+   "listing": "2026-12-11",
+   "price": 175.0,
+   "lot": 85,
+   "size_cr": 662.65,
+   "gmp": null,
+   "gmp_pct": 0.0,
+   "gmp_low": 0.0,
+   "gmp_high": 0.0,
+   "pe": 59.12,
+   "gmp_updated": "1-Dec 14:59",
+   "url": "https://www.investorgain.com/gmp/travelstack-tech-ipo/2065/",
+   "nse": null,
+   "rhp_url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796022174989.pdf",
+   "rhp_source": "sebi",
+   "phase": "upcoming",
+   "price_high": 175.0,
+   "subscription": null,
+   "anchor_done": null,
+   "categories": [
+    {
+     "category": "retail",
+     "label": "Retail",
+     "min_lots": 1,
+     "min_shares": 85,
+     "min_amount": 14875,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": null,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "snii",
+     "label": "Small HNI (sNII)",
+     "min_lots": 14,
+     "min_shares": 1190,
+     "min_amount": 208250,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": null,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "bnii",
+     "label": "Big HNI (bNII)",
+     "min_lots": 68,
+     "min_shares": 5780,
+     "min_amount": 1011500,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": null,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    }
+   ],
+   "best_category": null,
+   "analysis_file": "analysis/travelstack-tech.md",
+   "needs_analysis": true,
+   "card_file": "analysis/travelstack-tech.json",
    "needs_card": true,
    "card": null,
    "needs_anchor_update": false,
@@ -650,12 +797,12 @@
    "price": 191.0,
    "lot": 78,
    "size_cr": 360.76,
-   "gmp": 1.0,
-   "gmp_pct": 0.52,
+   "gmp": 1.25,
+   "gmp_pct": 0.65,
    "gmp_low": 1.0,
    "gmp_high": 21.0,
    "pe": 34.29,
-   "gmp_updated": "1-Dec 7:02",
+   "gmp_updated": "1-Dec 15:02",
    "url": "https://www.investorgain.com/gmp/foodlink-fb-ipo/1810/",
    "nse": null,
    "rhp_url": null,
@@ -674,7 +821,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 78,
+     "gain_if_allotted": 98,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -687,7 +834,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 1092,
+     "gain_if_allotted": 1365,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -700,7 +847,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 5304,
+     "gain_if_allotted": 6630,
      "expected_gain": null,
      "return_on_blocked_pct": null
     }
@@ -765,11 +912,11 @@
       },
       {
        "date": "2026-12-01",
-       "gmp": 1.0
+       "gmp": 1.25
       }
      ],
      "direction": "down",
-     "text": "GMP ₹16 → … → ₹3.5 → ₹1 → ₹1 since 24 Nov, falling (peak ₹27)"
+     "text": "GMP ₹16 → … → ₹3.5 → ₹1 → ₹1.25 since 24 Nov, falling (peak ₹27)"
     },
     "subscription": null
    }
