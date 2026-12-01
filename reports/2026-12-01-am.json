@@ -1,0 +1,11 @@
+{"date":"2026-12-01","session":"AM",
+ "headline":"Matangi opens today (GMP ₹34, ~20%); Encube GMP ~25% but 100% OFS at ~46x — listing gains only; Foodlink GMP ₹1, skip",
+ "ipos":{
+  "matangi-rubber":{"best_category":"Retail","category_note":"Opens 1 Dec, closes 3 Dec; GMP rising (₹21.5 → ₹34). No live subscription (NSE blocked) — recheck 3 Dec. Retail is usually the best odds; apply only if you accept concentration on JK Tyre."},
+  "foodlink-f-and-b-holdings":{"verdict":"avoid","verdict_text":"Avoid for listing gains","best_category":null,"category_note":"GMP fell from ₹27 peak to ₹1 (~0.5%). Allotment 1 Dec, listing 3 Dec."},
+  "swara-baby-products":{"category_note":"Opens 2 Dec. GMP only ₹2 (~1.8%), margins falling, 80% revenue from 10 customers — little upside."},
+  "monomark-engineering":{"category_note":"GMP falling from ₹24 peak to ₹17.5 (~27%); opens 2 Dec — recheck then; apply only if you'd hold."},
+  "encube-ethicals":{"category_note":"Opens 3 Dec, anchor 2 Dec. GMP ₹166 (~25%) but 100% OFS at ~46x FY26 EPS."},
+  "integris-medtech":{"category_note":"GMP falling ₹60 → ₹45 (~9.5%) since 30 Nov; opens 4 Dec — analysis pending."},
+  "tmc-transformers":{"category_note":"Price band ₹611–642 per web, opens 4 Dec; RHP download failed, analysis pending."}},
+ "notes":["NSE blocked by proxy: no live subscription or anchor data; Matangi subscription unavailable.","TMC Transformers and Integris Medtech cards are web stubs (TMC RHP download failed twice; Integris has no RHP link). TMC price band/lot from web search."]}

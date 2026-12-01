@@ -29,7 +29,8 @@ Trailing P/E ~16.6x (FY26 EPS ₹10.36); ~22x on post-issue capital. Peers: Ceat
 Fresh issue: ₹45 Cr bank loan repayment, ₹19.06 Cr rubber recycling plant, ₹8.44 Cr solid tyre plant, rest general corporate (≤25%). OFS goes to sellers. Not appraised by any bank.
 
 ## Anchor book
-**Pending** — anchor bidding 30 Nov 2026. Lock-in 50% 30 days, 50% 90 days.
+₹37.55 Cr raised from 5 anchors at ₹172 on 30 Nov 2026 (FPIs ₹25.05 Cr, AIFs ₹12.50 Cr), ~30% of the issue. Grade: **Average** (small book, no top MFs/insurers named). Lock-in 50% 30 days, 50% 90 days.
+
 
 ## Red flags
 Top-5 customers 91.6% of FY26 (98.1% Q1); contract manufacturing dependence; margins and ROE falling; new plant ~39% utilised; ~21% OFS; Jain Enterprises ₹4.19 Cr recovery suit (Delhi HC, 21 Jan 2027); 2006 allotment filings untraced; holds 14% of promoter entity.

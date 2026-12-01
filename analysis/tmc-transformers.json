@@ -1,0 +1,17 @@
+{
+  "name": "TMC Transformers (India) Limited",
+  "source": "web",
+  "analysed": "2026-12-01",
+  "verdict": "pending",
+  "verdict_text": "Analysis pending",
+  "summary": "Gujarat-based maker of oil-filled transformers (up to 160 MVA/220 kV), dry-type transformers and compact substations, certified for railway electrification; ₹550 Cr IPO is 100% fresh issue, mainly for a ₹243 Cr greenfield EHV plant at Halol.",
+  "financials": "Not analysed yet — RHP download failed; price band ₹611–642, lot 23 (web).",
+  "quota": "Not found",
+  "positives": ["100% fresh issue; proceeds fund an EHV transformer plant and working capital", "Railway electrification transformer certifications"],
+  "red_flags": ["RHP not yet read — financials, customer concentration and valuation unchecked"],
+  "anchor": "Pending — anchor bidding 3 Dec 2026",
+  "anchor_grade": "pending",
+  "ai_model": "claude-sonnet-5-5",
+  "ai_prompt_version": "1",
+  "ai_written_at": "2026-12-01T04:12:00Z"
+}
