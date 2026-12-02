@@ -29,7 +29,7 @@ Not found — price band and Basis of Offer Price not available. FY26 EPS ₹3.8
 ₹120 Cr working capital (₹82.5 Cr FY27, ₹37.5 Cr FY28), rest general corporate (≤25%). Money goes to the company. Not appraised by any agency.
 
 ## Anchor book
-**Pending** — anchor bidding the working day before 2 Dec. Lock-in 50% 30 days, 50% 90 days.
+₹52.59 Cr (80.90 lakh shares at ₹65, ~30% of issue) from ~10 anchors (sources say 7–10) on 1 Dec 2026. Taurus MF (~19%), Holani Venture Capital Fund-I, Mint Focused Growth, Meru Investment, Viney Growth, Aarth AIF, Visionary Value; FPIs ₹17.4 Cr, FVCI ₹15.1 Cr, MFs ₹10.1 Cr. Grade: **Average** (small funds, one MF). Lock-in 50% 30 days, 50% 90 days.
 
 ## Red flags
 Hindustan Zinc 35% of revenue (terminable on one month's notice); top 5 = 79%; metals+cement 93%. Weak operating cash flow. Contingent liabilities ₹56.47 Cr (47% of net worth). Jun-26 margin fell to 5.4%. Litigation: not found. Industry report company-commissioned.

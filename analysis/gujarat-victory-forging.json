@@ -1,14 +1,21 @@
 {
   "name": "Gujarat Victory Forgings Limited",
-  "source": "web",
+  "source": "rhp",
   "analysed": "2026-12-02",
-  "verdict": "pending",
-  "verdict_text": "Analysis pending",
-  "summary": "Processes and recycles non-ferrous (mainly copper) scrap into metal products for power infrastructure, EV/auto, construction and renewable sectors; incorporated 1990.",
-  "financials": "FY25 PAT ₹20.38 Cr vs ₹9.31 Cr in FY24 (web); other figures not found.",
-  "quota": "Not found (RHP not read); fresh issue up to 0.65 crore shares plus OFS up to 1.32 crore shares by the promoter",
-  "positives": ["PAT more than doubled in FY25 (web)", "Proceeds fund copper-cathode capacity and debt repayment"],
-  "red_flags": ["Analysis pending — RHP not read; price band and lot not announced", "About two-thirds of the issue is promoter OFS"],
+  "verdict": "neutral",
+  "verdict_text": "Neutral",
+  "summary": "Vadodara copper-scrap recycler (cathodes 52% of FY26 revenue, master alloys, copper products) serving power, EV/auto, construction and renewables; 185 customers.",
+  "financials": "FY26 revenue ₹816.99 Cr (+34%), PAT ₹49.92 Cr (6.1%, from ₹20.38 Cr), ROE 36%; operating cash flow -₹32.81 Cr as receivables rose to ₹100 Cr.",
+  "quota": "QIB not more than 50% · NII not less than 15% (sNII one-third, bNII two-thirds) · Retail not less than 35% (RHP Offer Structure); employee reservation not found",
+  "positives": [
+    "PAT up from ₹9.31 Cr (FY24) to ₹49.92 Cr (FY26); EBITDA margin 3.0% to 6.8%",
+    "ROE 36.4% and ROCE 37.6% in FY26; about 20.6x FY26 EPS at ₹152 vs 27.5x for its only listed peer"
+  ],
+  "red_flags": [
+    "FY26 operating cash flow -₹32.81 Cr vs PAT ₹49.92 Cr; receivables tripled",
+    "About 65% of shares are a promoter OFS; top 10 customers 63% and cathodes 52% of revenue",
+    "390:1 bonus in Mar 2026, untraceable allotment records and a GST show-cause notice"
+  ],
   "anchor": "Pending — anchor bidding not yet held",
   "anchor_grade": "pending",
   "ai_model": "claude-sonnet-5-5",

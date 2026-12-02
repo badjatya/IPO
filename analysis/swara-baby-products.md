@@ -30,7 +30,7 @@ RHP: no listed comparable. FY26 EPS ₹4.24 (weighted ₹4.07) → ~26x at ₹11
 Fresh ₹500 Cr: Pithampur plant ₹198.21 Cr (not independently appraised), debt repayment ₹100 Cr, subsidiary debt ₹27.5 Cr, rest acquisitions/general corporate (capped 35%). OFS money goes to sellers.
 
 ## Anchor book
-**Pending** — anchor allocation not out yet. Lock-in 50% 30 days, 50% 90 days.
+₹239.62 Cr from 13 anchors at ₹111 (1 Dec 2026). SBI Multicap largest (₹89.85 Cr); also Sundaram, Edelweiss, Bajaj, ICICI Prudential, Natixis, FIM Global EM. Domestic MFs 81.25%; no insurers/pension funds. Grade: **Strong** (web sources, not exchange filing). Lock-in 50% 30 days, 50% 90 days.
 
 ## Red flags
 Top 10 customers 80.3% of FY26 revenue; Brainbees (promoter) 22.6% (26% in Q1 FY27); no long-term order commitments; margins falling; 40% of PBT from other income; negative free cash flow, net debt ₹439 Cr; single-state plants; litigation section not read.

@@ -7,10 +7,18 @@
   "summary": "Industrial O&M (80% of FY26 revenue), project execution and metal fabrication for metals, cement and ports clients; Hindustan Zinc is 35% of revenue; order book ₹1,762 Cr; 100% fresh issue.",
   "financials": "FY26 revenue ₹561.89 Cr (+18%), PAT ₹25.90 Cr (4.6%), net worth ₹116.74 Cr, borrowings ₹87.34 Cr, operating cash flow only ₹8.14 Cr; Jun-26 quarter revenue ₹142.32 Cr, PAT ₹3.02 Cr.",
   "quota": "QIB not more than 50% · NII not less than 15% (sNII one-third, bNII two-thirds) · Retail not less than 35% (RHP Issue Structure); employee reservation not found",
-  "positives": ["Order book ₹1,761.92 Cr against FY26 revenue of ₹561.89 Cr", "Revenue +18% and PAT +42% in FY26; HZL relationship since 2010", "Fresh issue only, no OFS; promoters keep about 66% after the issue"],
-  "red_flags": ["Top 5 customers are 79% of FY26 revenue (HZL 35%); HZL can terminate on one month's notice", "Operating cash flow ₹8.14 Cr vs PAT ₹25.90 Cr in FY26; receivables up 63%", "Entire ₹120 Cr goes to working capital; contingent liabilities 47% of net worth; Jun-26 quarter margin dropped"],
-  "anchor": "Pending — anchor bidding not yet held",
-  "anchor_grade": "pending",
+  "positives": [
+    "Order book ₹1,761.92 Cr against FY26 revenue of ₹561.89 Cr",
+    "Revenue +18% and PAT +42% in FY26; HZL relationship since 2010",
+    "Fresh issue only, no OFS; promoters keep about 66% after the issue"
+  ],
+  "red_flags": [
+    "Top 5 customers are 79% of FY26 revenue (HZL 35%); HZL can terminate on one month's notice",
+    "Operating cash flow ₹8.14 Cr vs PAT ₹25.90 Cr in FY26; receivables up 63%",
+    "Entire ₹120 Cr goes to working capital; contingent liabilities 47% of net worth; Jun-26 quarter margin dropped"
+  ],
+  "anchor": "₹52.59 Cr from ~10 anchors at ₹65 (1 Dec): Taurus MF (~19%), Holani Venture, Mint Focused Growth, Meru, Viney, Aarth AIF, Visionary Value; mostly small AIFs/FPIs",
+  "anchor_grade": "average",
   "ai_model": "claude-sonnet-5-5",
   "ai_prompt_version": "1",
   "ai_written_at": "2026-11-23T14:00:00Z"

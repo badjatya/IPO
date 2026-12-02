@@ -1,0 +1,1733 @@
+
+===== THE OFFER =====
+[not found]
+
+===== SUMMARY OF RESTATED FINANCIAL INFORMATION =====
+SUMMARY FINANCIAL INFORMATION
+The following tables set forth summary financial information derived from our Restated Consolidated Financial
+Information. The summary financial information presented below should be read in conjunction with “Financial
+Information” and “Management’s Discussion and Analysis of Financial Condition and Results of Operations”
+on pages 401 and 464, respectively.
+  (Remainder of this page has intentionally left blank)
+  91
+SUMMARY OF RESTATED CONSOLIDATED ASSETS AND LIABILITIES
+  (₹ in million, unless otherwise stated)
+  As at June 30,  As at March  As at March  As at March
+  Particulars
+  2026  31, 2026  31, 2025  31, 2024
+ASSETS
+1 Non-Current Assets
+a. Property, Plant and Equipment  272.37  272.85  245.64  215.29
+b. Capital Work-In-Progress  169.57  123.35  18.75  7.13
+c. Other Intangible Assets  1.63  1.72  0.13  0.12
+d. Right of Use Assets  2.24  2.98  7.05  74.22
+e. Financial Assets
+  i. Investments  8.51  6.02  2.09  -
+  ii. Other Financial Assets  28.45  28.16  23.87  18.90
+f. Deferred Tax Assets (net)  11.27  7.59  6.30  4.66
+Total non-current assets  494.04  442.67  303.83  320.32
+2 Current Assets
+(a) Inventories  1,351.35  1,138.86  743.85  556.29
+(b) Financial Assets
+  i. Trade Receivables  254.23  264.89  240.84  178.71
+  ii. Cash and Cash Equivalents  2.97  3.78  36.11  3.51
+  iii. Other balances with banks  3.62  1.87  3.48  0.21
+  iv. Loans  6.03  4.44  4.39  2.89
+  v. Other Financial Assets  6.33  4.99  7.65  5.01
+a. Other current assets  141.41  137.50  79.39  51.89
+Total current assets  1,765.94  1,556.33  1,115.71  798.51
+Total Assets  2,259.98  1,999.00  1,419.54  1,118.83
+EQUITY AND LIABILITIES
+1 Equity
+a. Equity Share Capital  176.56  176.56  168.00  12.00
+b. Other Equity  553.26  513.26  245.53  215.96
+c. Non-Controlling Interest  0.00  0.00  0.00  0.00
+Total Equity  729.82  689.82  413.53  227.96
+2 Liabilities
+Non-Current Liabilities
+a. Financial Liabilities
+  i. Borrowings  150.44  156.95  95.46  113.27
+  ii. Lease Liabilities  0.60  0.93  3.43  45.82
+b. Provisions  22.29  23.11  18.56  12.00
+Total non-current liabilities  173.33  180.99  117.45  171.09
+Current Liabilities
+a. Financial Liabilities
+  i. Borrowings  382.60  273.96  358.52  212.40
+  ii. Lease Liabilities  2.15  2.64  4.28  31.33
+  iii. Trade Payables
+  (A) Total outstanding dues  157.93  138.47
+  of micro enterprise and  46.22  47.40
+  small enterprises
+  (B) Total outstanding dues  327.06  242.44
+  of creditors other than
+  192.16  201.91
+  micro enterprises and
+  small enterprises
+  iv. Other Financial Liabilities  57.49  56.23  25.64  23.52
+b. Provisions  60.24  42.99  25.67  20.04
+c. Other Current Liabilities  334.65  350.99  210.47  156.76
+d. Current Tax liabilities  34.71  20.47  25.60  26.42
+  92
+  As at June 30,  As at March  As at March  As at March
+  Particulars
+  2026  31, 2026  31, 2025  31, 2024
+Total Current Liabilities  1,356.83  1,128.19  888.56  719.78
+Total Equity and Liabilities  2,259.98  1,999.00  1,419.54  1,118.83
+  93
+SUMMARY OF RESTATED CONSOLIDATED STATEMENT OF PROFIT AND LOSS
+  (₹ in million, unless otherwise stated)
+  For the three
+  For the year  For the year  For the year
+  months
+  Particulars  ended March  ended March  ended March 31,
+  period ended
+  31, 2026  31, 2025  2024
+  June 30, 2026
+Income
+  I. Revenue from Operations  867.92  3,291.45  2,561.18  1,950.30
+  II. Other Income  7.37  11.29  14.04  5.49
+III. Total Income (I + II)  875.29  3,302.74  2,575.22  1,955.79
+ IV. Expenses
+  Cost of Material Consumed  593.20  2,116.91  1,563.02  1,361.02
+  Purchase of Stock-in-trade  7.99  26.44  29.45  30.42
+  Changes in inventories of
+  finished goods, work-in-
+  (61.65)  (49.29)  (50.25)  (114.22)
+  progress
+  and Stock-in-trade
+  Employee Benefit Expense  146.84  521.18  396.15  279.35
+  Finance Costs  7.71  32.25  41.34  30.60
+  Depreciation  and
+  5.23  19.03  41.75  37.54
+  Amortisation Expense
+  Other Expenses  120.96  476.78  321.76  234.40
+  Total expenses (IV)  820.28  3,143.30  2,343.22  1,859.11
+  V. Restated  Profit/(Loss)
+  before share of Profit/(Loss)
+  55.01  159.44  232.00  96.68
+  of  Joint  Venture  &
+  Associates (III-IV)
+ VI. Share in the Profit/(Loss) of
+  -  -  -  -
+  the Associate (net of tax)
+VII. Restated  Profit/(Loss)
+  before exceptional Items  55.01  159.44  232.00  96.68
+  and Tax (V+VI)
+VIII. Exceptional Items  -  -  -  -
+ IX. Profit/(Loss) Before Tax
+  55.01  159.44  232.00  96.68
+  (VII-VIII)
+  X. Income Tax Expense
+  Current Tax Expense  14.46  41.34  50.60  31.42
+  (Excess)/Short Provision of
+  -  0.35  (2.16)  (0.17)
+  Income Tax
+  Deferred Tax  (2.61)  (2.03)  (1.73)  (0.71)
+  Total Income Tax Expense  11.85  39.66  46.71  30.54
+ XI. Restated Profit/(Loss) for
+  43.16  119.78  185.29  66.14
+  the year (IX-X)
+XII. Other  Comprehensive
+  Income/ Expenses
+  A. Items that will not be
+  reclassified to profit or loss  (3.16)  2.60  0.28  (2.79)
+  (net of tax)
+  B. Items to be reclassified to
+  -  -  -  -
+  Profit or Loss (net of tax)
+  Restated  Other
+  Comprehensive Income for  (3.16)  2.60  0.28  (2.79)
+  the year, net of tax
+  94
+  For the three
+  For the year  For the year  For the year
+  months
+  Particulars  ended March  ended March  ended March 31,
+  period ended
+  31, 2026  31, 2025  2024
+  June 30, 2026
+XIII. Restated  Total
+  Comprehensive Income for  40.00  122.38  185.57  63.35
+  the year (XI+XII))
+ Earning per equity share
+ Equity shares of face value ` 10/-
+ each
+ --- Restated Basic and diluted
+  2.44  6.91  11.03  55.12
+ earnings per share (₹)
+ --- Restated Basic and diluted
+ earnings per share (post bonus  2.44  6.91  11.03  3.94
+ issue) (₹)
+  95
+SUMMARY OF RESTATED CONSOLIDATED CASH FLOW STATEMENT
+  (₹ in million, unless otherwise stated)
+  For the
+  three  For the  For the  For the
+  months  year  year  year
+  Particulars  period  ended  ended  ended
+  ended  March  March  March
+  June 30,  31, 2026  31, 2025  31, 2024
+  2026
+Cash flow from operating activities
+Profit before tax  55.01  159.44  232.00  96.68
+Adjustments for:
+Interest income  (0.06)  (0.27)  (7.07)  (1.51)
+Net Loss on sale of Property, Plant & Equipment  -  (0.07)  -  -
+Unrealised mark to market (Gain)/Loss  (0.87)  0.54  -  -
+Expected credit loss (net)  1.41  8.48  1.94  (1.59)
+Net Provision for Warranty  (0.05)  0.61  (1.77)  (0.27)
+Depreciation and amortisation expense  5.23  19.03  41.75  37.54
+Finance costs  7.71  32.25  41.34  30.60
+Operating profit before working capital changes  68.38  220.01  308.19  161.45
+Adjustments for working capital changes:
+(Increase) / decrease in inventories  (212.50)  (395.01)  (187.55)  (129.09)
+(Increase) / decrease in trade and other receivables  4.77  (68.67)  (102.68)  (58.26)
+(Decrease)/Increase in trade and other payables  104.86  318.57  17.82  144.79
+Cash generated from / (used in) operating activities  (34.49)  74.90  35.78  118.89
+Income tax payment (net) (including interest)  (0.21)  (46.83)  (49.17)  (15.27)
+Net Cash generated from / (used in) operating
+  (34.70)  28.07  (13.39)  103.62
+activities
+Cash flow from investing activities
+Payments for property, plant and equipment (including
+capital work in progress, Capital advances, Capital  (56.26)  (157.37)  (16.56)  (71.84)
+creditors)
+Proceed from sale of property, plant and equipment  -  3.60  -  0.04
+Payments for purchase of investments  (2.48)  (3.94)  (2.09)  -
+Withdrawal/ (Investment) in other bank deposits  (1.83)  2.70  (1.13)  2.89
+Interest income  0.06  0.27  6.93  1.51
+Unrealised mark to market Gain/(Loss)  0.87  (0.54)  -  -
+Net Cash generated from / (used in) investing
+  (59.64)  (155.28)  (12.85)  (67.40)
+activities
+Cash flow from financing activities
+Proceeds from Issue of Shares  -  162.57  -  -
+Payment of Share Issue Expenses  -  (8.67)  -  -
+Proceeds from long-term borrowings  1.18  89.49  5.00  2.79
+Repayment of long-term borrowings  (6.39)  (22.08)  (20.60)  (8.30)
+Payment of lease liabilities  (0.89)  (4.32)  (33.56)  (31.97)
+Proceed from / (repayment of ) short term borrowings  107.34  (90.49)  143.91  29.24
+Interest paid  (7.71)  (31.62)  (35.90)  (24.56)
+Net cash generated from / (used in) financing
+  93.53  94.88  58.85  (32.80)
+activities
+Net (decrease) / increase in cash and cash equivalents  (0.81)  (32.33)  32.60  3.42
+  96
+  For the
+  three  For the  For the  For the
+  months  year  year  year
+  Particulars  period  ended  ended  ended
+  ended  March  March  March
+  June 30,  31, 2026  31, 2025  31, 2024
+  2026
+Cash and cash equivalents at the beginning of the
+  3.78  36.11  3.51  0.09
+period/year
+Cash and cash equivalents at the end of the
+  2.97  3.78  36.11  3.51
+period/year
+  97
+
+===== CAPITAL STRUCTURE =====
+CAPITAL STRUCTURE
+The share capital of our Company, as on the date of this Red Herring Prospectus, is set forth below.
+  (in ₹, except share data or indicated otherwise)
+  Aggregate
+  Sr.  Aggregate
+  Particulars  value at Issue
+  No.  nominal value
+  Price*
+  A.  AUTHORISED SHARE CAPITAL(1)
+  25,000,000 Equity Shares of face value of ₹10/- each  250,000,000  -
+  B.  ISSUED, SUBSCRIBED AND PAID-UP SHARE
+  CAPITAL BEFORE THE ISSUE
+  17,655,657 Equity Shares of face value of ₹10/- each  176,556,570  -
+  C.  PRESENT ISSUE(2)
+  Fresh Issue of 6,396,000 Equity Shares of face value of ₹10/-  [●]  [●]
+  each, aggregating up to ₹ [●] million (2)
+  The Issue includes:
+  Employee Reservation Portion of up to 120,000 Equity Shares  [●]  [●]
+  of face value of ₹10 each aggregating up to ₹[●] million(3)
+  Net Issue to the public of up to [●] Equity Shares of face value  [●]  [●]
+  of ₹10 each
+  D.  ISSUED, SUBSCRIBED AND PAID-UP SHARE
+  CAPITAL AFTER THE ISSUE(1)
+  [●] Equity Shares of face value of ₹10/- each  [●]  [●]
+  E.  SECURITIES PREMIUM ACCOUNT
+  Before the Issue (As on the date of this Red Herring Prospectus)  190,435,710
+  After the Issue (1)  [●]
+Notes:
+*To be updated upon finalization of the Issue Price.
+(1)  For details in relation to the change in the authorised share capital of our Company in the last ten years, please see
+  “History and Certain Corporate Matters- Amendments to our Memorandum of Association in the last ten years”
+  on page 370
+(2)  The Issue has been authorised by our Board pursuant to its resolution dated December 17, 2025 and September 18,
+  2026 and by our Shareholders’ vide special resolution dated December 18, 2025 and September 30, 2026.
+(3)  In the event of under-subscription in the Employee Reservation Portion (if any), the unsubscribed portion will be
+  available for allocation and Allotment, proportionately to all Eligible Employees who have Bid in excess of ₹0.20
+  million(net of employee discount, if any), subject to the maximum value of Allotment made to such Eligible Employee
+  not exceeding ₹0.50 million(net of employee discount, if any). The unsubscribed portion, if any, in the Employee
+  Reservation Portion (after allocation of up to ₹0.50 million), shall be added to the Net Issue. Our Company, in
+  consultation with the BRLM, may offer a discount of up to [●]% on the Issue Price (equivalent of ₹[●] per Equity
+  Share) to Eligible Employees bidding in the Employee Reservation Portion which shall be announced two Working
+  Days prior to the Bid/Issue Opening Date, as part of Price Band advertisement. For further details, please see “Issue
+  Structure” on page 521.
+Notes to the Capital Structure -
+  (The remainder of the page is intentionally left blank)
+  114
+1.  Share capital history of our Company
+(a)  Equity share capital
+  The following table sets forth the history of the equity share capital of our Company:
+ Sr.  Date of  Nature of allotment  Name of the allottee(s) along  Number of  Number of  Face  Issue price  Nature of  Cumulative Cumulative
+ No.  allotment  with the number of Equity  allottee(s)  Equity  value per  per equity  consideration  number of  paid-up
+  Shares allotted to each allottee  Shares  equity  share  equity shares Equity Share
+  allotted  share  (including  capital
+  (₹)  share  (in ₹)
+  premium)
+  (₹)
+ 1.  June 06, 2000  Initial subscription to  Name of the  Number  2  200  10  10  Cash  200  2,000
+  the Memorandum of  allottee  of equity
+  Association(1)  shares
+  allotted
+  Shailesh  100
+  Narayanchand
+  Mehta
+  Sangita Mehta  100
+2.  February  10, Further Issue  Name of the  Number  2  9,800  10  10  Cash  10,000  100,000
+  2001  allottee  of equity
+  shares
+  allotted
+  Shailesh  4,900
+  Narayanchand
+  Mehta
+  Sangita Mehta  4,900
+3.  October 23, 2001 Further Issue  Name of the  Number  3  70,000  10  10  Cash  80,000  800,000
+  allottee  of equity
+  shares
+  allotted
+  Shailesh  41,350
+  Narayanchand
+  Mehta
+  Sangita Mehta  21,350
+  115
+ Sr.  Date of  Nature of allotment  Name of the allottee(s) along  Number of  Number of  Face  Issue price  Nature of  Cumulative Cumulative
+ No.  allotment  with the number of Equity  allottee(s)  Equity  value per  per equity  consideration  number of  paid-up
+  Shares allotted to each allottee  Shares  equity  share  equity shares Equity Share
+  allotted  share  (including  capital
+  (₹)  share  (in ₹)
+  premium)
+  (₹)
+  Shailesh  N  7,300
+  Mehta (HUF)
+4.  December  20, Further Issue  Name of the  Number of  1  19,000  10  55  Cash  99,000  990,000
+  2003  allottee  equity
+  shares
+  allotted
+  Sangita Mehta  19,000
+5.  February  28, Further Issue  Name of the  Number  2  39,000  10  150  Cash  138,000  1,380,000
+  2006  allottee  of equity
+  shares
+  allotted
+  Shailesh  37,300
+  Narayanchand
+  Mehta
+  Sangita Mehta  1,700
+6.  March 31, 2006  Further Issue  Name of the  Number  5  20,003  10  150  Cash  158,003  1,580,030
+  allottee  of equity
+  shares
+  allotted
+  Sun  Traders  15,000
+  Prop. Ashok B.
+  Shah
+  Pankaj Trading  5,000
+  Co.
+  Prop.
+  Mahendra A
+  Shah
+  Kundan  1
+  Traders Prop.
+  Vipin B
+  Thakur
+  Sharma  1
+  Consultancy
+  Sarita Textile  1
+  116
+ Sr.  Date of  Nature of allotment  Name of the allottee(s) along  Number of  Number of  Face  Issue price  Nature of  Cumulative Cumulative
+ No.  allotment  with the number of Equity  allottee(s)  Equity  value per  per equity  consideration  number of  paid-up
+  Shares allotted to each allottee  Shares  equity  share  equity shares Equity Share
+  allotted  share  (including  capital
+  (₹)  share  (in ₹)
+  premium)
+  (₹)
+7.  March 24, 2008  Further Issue  Name of the  Number  14  39,866  10  150  Cash  197,869  1,978,690
+  allottee  of equity
+  shares
+  allotted
+  Amresh Textile  1
+  Kirti B. Panchal  1
+  Santosh  1
+  Associates
+  Vishnu  1
+  International
+  Modi Finance  1
+  Om  Prakash  1
+  Tekchand Bajaj
+  Zen  Shaving  16,666
+  Limited
+  Expert  9,673
+  Technologies &
+  Consultant Pvt
+  Ltd
+  Nutanben  V.  2,453
+  Shah
+  Pankaj Trading  6,666
+  Co.
+  Shailesh  1,900
+  Narayanchand
+  Mehta
+  Sangita Mehta  2,500
+  Ravi  Raj  1
+  International
+  Sanjay  1
+  Indravandan
+  Shah
+  117
+ Sr.  Date of  Nature of allotment  Name of the allottee(s) along  Number of  Number of  Face  Issue price  Nature of  Cumulative Cumulative
+ No.  allotment  with the number of Equity  allottee(s)  Equity  value per  per equity  consideration  number of  paid-up
+  Shares allotted to each allottee  Shares  equity  share  equity shares Equity Share
+  allotted  share  (including  capital
+  (₹)  share  (in ₹)
+  premium)
+  (₹)
+8.  July 31, 2008  Further Issue  Name of the  Number  4  25,999  10  300  Cash  223,868  2,238,680
+  allottee  of equity
+  shares
+  allotted
+  Sarita Textile  10,500
+  Amresh Textile  1,333
+  Vishnu  10,000
+  International
+  Sharma  4,166
+  Consultancy
+9.  August 11, 2008 Further Issue  Name of the  Number of  1  39,549  10  300  Cash  263,417  2,634,170
+  allottee  equity
+  shares
+  allotted
+  Dhanpal  39,549
+  Manubhai
+  Shah
+10.  March 31, 2009  Further Issue  Name of the  Number  10  32,738  10  300  Cash  296,155  2,961,550
+  allottee  of equity
+  shares
+  allotted
+  Aqua Water  3,350
+  Filtech India
+  Pvt Ltd
+  B.M Desai  1,500
+  Goyal Arcade  2,334
+  Pvt Ltd
+  Gujarat  7,334
+  Financial &
+  Capital Ltd
+  Kishan Shah  3,000
+  Manju Anil  5,000
+  Jain
+  118
+ Sr.  Date of  Nature of allotment  Name of the allottee(s) along  Number of  Number of  Face  Issue price  Nature of  Cumulative Cumulative
+ No.  allotment  with the number of Equity  allottee(s)  Equity  value per  per equity  consideration  number of  paid-up
+  Shares allotted to each allottee  Shares  equity  share  equity shares Equity Share
+  allotted  share  (including  capital
+  (₹)  share  (in ₹)
+  premium)
+  (₹)
+  Mitesh Paper  4,470
+  Pvt Ltd
+  Patel  1,333
+  Jigneshkumar
+  Bhogilal
+  Sudha  2,750
+  Chaudhary
+  V.S Shah  1,667
+11.  March 01, 2011  Further Issue  Name of the  Number of  1  3,845  10  500  Cash  300,000  3,000,000
+  allottee  equity
+  shares
+  allotted
+  Zenith  3,845
+  Healthcare
+  Limited
+12.  February  15, Bonus Issue (in the ratio  Name of the  Number  6  900,000  10  Not  Not Applicable  1,200,000  12,000,000
+  2019(2)  of 3 Equity Shares for  allottee  of equity  Applicable
+  every 1 existing Equity  shares
+  Share held)  allotted
+  Shailesh  173,688
+  Narayanchand
+  Mehta
+  Sangita Mehta  294,315
+  Raj  Shailesh  13,500
+  Mehta
+  Riya Mehta  133,098
+  Shailesh  N  22,503
+  Mehta (HUF)
+  Spectron Lasers  262,896
+  LLP
+13.  February 05,  Bonus Issue (in the ratio  Name of the  Number  7  15,600,000  10  Not  Not Applicable  16,800,000  168,000,000
+  2025(3)  of 13 Equity Shares for  shareholder  of equity  Applicable
+  119
+ Sr.  Date of  Nature of allotment  Name of the allottee(s) along  Number of  Number of  Face  Issue price  Nature of  Cumulative Cumulative
+ No.  allotment  with the number of Equity  allottee(s)  Equity  value per  per equity  consideration  number of  paid-up
+  Shares allotted to each allottee  Shares  equity  share  equity shares Equity Share
+  allotted  share  (including  capital
+  (₹)  share  (in ₹)
+  premium)
+  (₹)
+  every 1 existing Equity  shares
+  Share held)  alloted
+  Shailesh  3,010,592
+  Narayanchand
+  Mehta
+  Sangita Mehta  5,101,330
+  Spectron  4,556,864
+  Lasers LLP
+  Riya Mehta  2,307,032
+  Raj  Shailesh  234,000
+  Mehta
+  Shailesh  N  390,052
+  Mehta (HUF)
+  Saloni  Raj  130
+  Mehta
+14.  August 13, 2025 Private placement  Name of the  Number  28  803,025  10  190  Cash  17,603,025  176,030,250
+  allottee  of equity
+  shares
+  allotted
+  Nitinbhai
+  Govindbhai
+  Patel  42,110
+  Sandip Pukhraj
+  Jain  13,160
+  Bhaskar
+  Srinivasan  26,320
+  Shah Deven M  34,220
+  Shah Amee D  34,220
+  Aishwarya
+  Pritesh Mehta  39,475
+  Komal Ankit
+  Agrawal  26,320
+  Paresh Shantilal
+  Kariya  34,220
+  120
+Sr.  Date of  Nature of allotment  Name of the allottee(s) along  Number of  Number of  Face  Issue price  Nature of  Cumulative Cumulative
+No.  allotment  with the number of Equity  allottee(s)  Equity  value per  per equity  consideration  number of  paid-up
+  Shares allotted to each allottee  Shares  equity  share  equity shares Equity Share
+  allotted  share  (including  capital
+  (₹)  share  (in ₹)
+  premium)
+  (₹)
+  Dhaval
+  Gunvantlal
+  Thakker HUF  18,430
+  Pace
+  Commodity
+  Brokers Private
+  Limited  39,475
+  Nexus Equity
+  Growth Fund
+  SCH-1  78,950
+  Jayesh  B
+  Bhansali  13,160
+  Pooja Mehta  13,160
+  Raman
+  Roadways
+  Private Limited  13,160
+  Shah  Ashish
+  Manilal HUF  13,160
+  VBCube
+  Ventures Fund  10,530
+  Sahastraa
+  Advisors
+  Private Limited  52,640
+  Eshita
+  Dasharathbhai
+  Patel  5,265
+  Fortune Hands
+  Growth Fund
+  Scheme I  105,265
+  GJNX Ventures  13,160
+  Singhvi
+  Heritage LLP  12,635
+  Sandeep
+  Bhandari  8,950
+  121
+ Sr.  Date of  Nature of allotment  Name of the allottee(s) along  Number of  Number of  Face  Issue price  Nature of  Cumulative Cumulative
+ No.  allotment  with the number of Equity  allottee(s)  Equity  value per  per equity  consideration  number of  paid-up
+  Shares allotted to each allottee  Shares  equity  share  equity shares Equity Share
+  allotted  share  (including  capital
+  (₹)  share  (in ₹)
+  premium)
+  (₹)
+  Prakash
+  Arvindbhai
+  Shah HUF  8,950
+  Shagun Capital
+  Venture  8,950
+  Anubhuti Value
+  Fund 2  26,320
+  Sunrise Wealth
+  Advisors LLP  26,320
+  BK
+  Management
+  Solutions
+  Private Limited  78,950
+  Vaibhav Shah  5,550
+15.  September 16,  Private Placement  Name of the  Number of  2  52,632  10  190  Cash  17,655,657  176,556,570
+  2025  allottee  equity
+  shares
+  allotted
+  Tejas Ajitbhai  26,316
+  Shah HUF
+  Varshaben  26,316
+  Ajitbhai Shah
+  (1) Our Company was incorporated on June 06, 2000 and the date of subscription to the Memorandum of Association is May 29, 2000.
+  (2) The Board of Directors pursuant to a resolution dated January 04, 2019 and the special resolution dated February 04, 2019 passed by our Shareholder [...truncated]
+
+===== OBJECTS OF THE OFFER =====
+OBJECTS OF THE ISSUE
+The Issue comprises of a fresh issue of 6,396,000 Equity Shares of face value of ₹10 each, aggregating up to ₹
+[●] million by our Company, subject to finalization of Basis of Allotment. For details, please see “The Issue” on
+page 89.
+Objects of the Issue
+Our Company proposes to utilize the Net Proceeds towards funding the following objects (collectively, the
+“Objects”):
+1.  Funding capital expenditure requirements for civil construction work and towards purchase of equipment,
+  plant and machinery for setting up new manufacturing facility at Sanand GIDC, Ahmedabad District, Gujarat
+  (“Proposed Unit”)
+2.  Funding working capital requirements of our Company; and
+3.  General corporate purposes
+The main objects clause and objects incidental and ancillary to the main objects clause as set out in the
+Memorandum of Association enables our Company: (i) to undertake our existing business activities; and (ii) to
+undertake the proposed activities to be funded from the Net Proceeds.
+In addition, we expect to achieve the benefit of listing of the Equity Shares on the Stock Exchanges, enhancement
+of our Company’s visibility and brand name amongst our existing and potential customers and creation of a public
+market for the Equity Shares in India.
+Net Proceeds
+After deducting the Issue related expenses from the Gross Proceeds, we estimate the net proceeds of the Issue to
+be ₹[●] million (“Net Proceeds”). The details of the Net Proceeds of the Issue are summarized in the table below:
+  (₹ in million)
+  Sr. No.  Particulars  Estimated Amount
+  1.  Gross Proceeds of the Issue  [●]
+  2.  Less: Issue Expenses in relation to the Issue(1)(2)  [●]
+  Net Proceeds(2)  [●]
+(1)  See “-Issue Expenses” on page 207.
+(2)  To be finalised upon determination of the Issue Price and updated in the Prospectus prior to filing with the RoC.
+Requirement of funds and utilisation of Net Proceeds
+  (₹ in million)
+  Sr. No.  Particulars  Estimated Amount
+  1.  Funding capital expenditure requirements for civil construction work and  750.00
+  towards purchase of equipment, plant and machinery for setting up new
+  manufacturing facility at Sanand GIDC, Ahmedabad District, Gujarat
+  2.  Funding working capital requirements of our Company  300.00
+  3.  General corporate purposes(1)  [●]
+(1)  To be finalised upon determination of the Issue Price and updated in the Prospectus prior to filing with the RoC. The
+  amount utilised for general corporate purposes shall not exceed 25% of the Gross Proceeds.
+Proposed schedule of implementation and deployment of Net Proceeds
+We propose to deploy the Net Proceeds for the aforesaid purposes in accordance with the estimated schedule of
+implementation and deployment of funds as set forth in the table below:
+  (₹ in million)
+  147
+  Sr.  Particulars  Total  Amount to be  Amount to  Amount  Estimated deployment of
+  No  estimated  funded from the  be funded  already  the Net Proceeds in
+  cost  Net Proceeds  from  deployed  Fiscals
+  borrowing  as  on
+  and  September
+  internal  30, 2026
+  accruals
+  2027  2028
+  1. Funding  1,105.04(2)  750.00  34.52  320.52(3)  370.00  380.00
+  capital
+  expenditure
+  requirements
+  for  civil
+  construction
+  work  and
+  towards
+  purchase of
+  equipment,
+  plant  and
+  machinery for
+  setting up new
+  manufacturin
+  g facility at
+  Sanand
+  GIDC,
+  Ahmedabad
+  District,
+  Gujarat
+  2. Funding  300.00  300.00  -  -  180.00  120.00
+  working
+  capital
+  requirements
+  of  our
+  Company
+  3. General  [●]  [●]  [●]  [●]  [●]  [●]
+  corporate
+  purposes(1)
+  Total  [●]  [●]  [●]  [●]  [●]  [●]
+(1)  To be finalised upon determination of the Issue Price and updated in the Prospectus prior to filing with the RoC. The amount
+  utilised for general corporate purposes shall not exceed 25% of the Gross Proceeds.
+(2)  Total estimated cost as per Cost Vetting Report dated December 1, 2026 issued by Infomerics Analytics and Research Private
+  Limited in respect of funding capital expenditure requirements for setting up of Proposed Unit.
+(3)  As certified by Talati and Talati LLP, Chartered Accountants (FRN: 110758W/ W100377) by way of their certificate dated
+  December 1, 2026.
+The above stated fund requirements, deployment of funds and the intended use of the Net Proceeds as described
+in this Red Herring Prospectus are based on our current business plan, management estimates, prevailing market
+conditions, interest or exchange rate fluctuations, changes in design and configuration of the project, increase in
+input costs of construction materials and labour costs, logistics and transport costs incremental preoperative
+expenses, taxes and duties, interest and finance charges, engineering procurement and construction costs, working
+capital margin, regulatory costs, environmental factors and other external factors which may not be within the
+control of our management. However, such fund requirements and deployment of funds have not been appraised
+by any external agency or any bank or financial institution or any other independent agency. We may have to
+revise our funding requirements and deployment, as required, on account of internal factors such as our business
+and growth strategies and other external factors such as changes in the business environment, which may or may
+not be within the control of our management. This may entail rescheduling the proposed utilisation of the Net
+Proceeds and changing the allocation of funds from its planned allocation at the discretion of our management,
+subject to shareholder’s approval and in adherence with the Companies Act, 2013 and SEBI (ICDR) regulation,
+2018.
+  148
+Subject to applicable law, if the actual utilisation towards any of the Objects is lower than the proposed
+deployment, such balance will be used for general corporate purposes to the extent that the total amount to be
+utilized towards general corporate purposes will not exceed 25% of the Gross Proceeds in accordance with
+Regulation 7(2) of the SEBI ICDR Regulations. Further, in case of variations in the actual utilisation of funds
+earmarked for the purposes set forth above, increased fund requirements for a particular purpose may be financed
+by surplus funds, if any, available in respect of the other purposes for which funds are being raised in the Issue,
+in accordance with applicable law. To the extent our Company is unable to utilise any portion of the Net Proceeds
+towards the aforementioned Objects, as per the estimated schedule of deployment specified above, our Company
+shall deploy the Net Proceeds in subsequent Fiscal towards the aforementioned Objects, in accordance with
+applicable law.
+Details of Objects
+Our Board at its meeting held on December 1, 2026 approved the proposed Objects and the respective amounts
+proposed to be utilized from the Net Proceeds for each Object.
+1.  Funding capital expenditure requirements for civil construction work and towards purchase of
+  equipment, plant and machinery for setting up new manufacturing facility at Sanand GIDC,
+  Ahmedabad district, Gujarat.
+We are manufacturers of Co2 laser equipments, fiber laser equipments, CNC routers and digital printers. Co2
+laser equipments contains Co2 laser engraving, cutting machine and marking machines. Fiber laser equipments
+include fiber laser cutting machine, laser marking machine and welding machine. CNC Routers include routers
+for woods, acrylic, stones, granite, metals (non-ferrous) and flatbed cutting plotter. Our digital printers include
+solvent printer, UV roll to roll printer and UV flatbed printer. We also provide services such as maintenance and
+repairs including supply of accessories and consumables for the above-mentioned products.
+Over the past years, our Company has demonstrated consistent growth in operating performance, as reflected in
+the increase in revenues, number of machinery sold, and expansion in the number of operational units. For the
+three months period ended June 30, 2026, as well as for Fiscal 2026, Fiscal 2025 and Fiscal 2024, we have
+recorded steady growth across key performance indicators, supported by increasing demand for our machinery
+across multiple product verticals. The growth in revenues has been primarily driven by higher sales volumes,
+introduction of new and upgraded models and expansion of our customer base. Detailed information relating to
+revenues, number of machines sold and growth trends for the aforesaid periods has been set out in the tables
+below:
+ Particulars  June 30, 2026  March 31, 2026  March 31, 2025  March 31, 2024
+ Revenue  from
+ operations  (₹  in  867.92  3,291.45  2,561.18  1,950.30
+ millions)
+ Growth in Revenue
+ from operations (in  Not Comparable  28.51%  31.32%  26.25%
+ %)
+ Number  of
+  666  2,678  2,091  1,686
+ Machineries Sold
+ Number of facilities  18  17  14  11
+As part of our growth strategy, we propose to set up a Proposed Unit at Plot No. SM-41, Sanand II Industrial
+Estate, Revenue Survey Nos. 141/P, 142/P, 143/P, 144/P, 145/P, Village Bol, Taluka Sanand admeasuring
+39,814.38 sq. meters (“Proposed Unit”). We offer a wide range of machinery and product lines, which are broadly
+categorized into 4 verticals: Co2 laser equipments, fiber laser equipments, CNC routers and digital printers. Each
+vertical presents significant potential for innovation and growth through the development of new models with
+enhanced features tailored to various applications and industries. We operate through 16 Manufacturing Facilities
+located in Kathwada GIDC and Sanand GIDC, Ahmedabad District, Gujarat. We intend to expand our
+geographical presence by widening our customer base, targeting high-growth regions in India and overseas
+especially where demand for our products is rising. In the overseas market, we supply and distribute our products
+in Canada, UAE, Saudi Arabia, through distributors and to some countries directly like Nigeria, Nepal, Algeria,
+Qatar, Kuwait etc. We are able to export our products to foreign countries due to our compliance with the
+qualifications and certifications required to manufacture and export to the foreign markets, including customer-
+specific requirements of international customers. Therefore, by setting up of the Proposed Unit, we intend to
+broaden our presence by introducing new products, catering to new customers, sectors and entering new
+geographies, which will enable us to diversify our revenue base. We believe that as we increase our exports, we
+  149
+will be able to take advantage of the increased margins associated with these international markets and improve
+our profitability. Furthermore, expanding our geographical footprint will help us mitigate the risks associated with
+economic fluctuations in any one region. For further details of the aforesaid strategy, please see, “Our Business-
+Strategies” on page 322.
+The total estimated cost of the Proposed Unit is ₹1,105.04 million of which our Company proposes to utilise
+₹750.00 million from the Net Proceeds for the capital expenditure requirements for setting up the Proposed Unit.
+Estimated Cost of Proposed Unit
+The total estimated cost of the Proposed Unit is ₹1,105.04 million, as provided by Infomerics Analytics and
+Research Private Limited in its Cost Vetting Report dated December 1, 2026 (“CVR”). The fund requirements,
+the deployment of funds and the intended use of the Net Proceeds for the Proposed Unit as described herein are
+based on our current business plan, management estimates, current and valid quotations from suppliers or purchase
+orders issued to suppliers/vendors, and other commercial and technical factors.
+The total estimated cost for setting up the Proposed Unit comprises the following:
+  (₹ in million)
+ Sr.  Particulars  Total estimated  Amount  Amount to  Amount proposed to be
+ No.  cost(1)(2)  deployed as  be funded  funded from the Net
+  on September  from  Proceeds
+  30, 2026(3)  borrowings
+  and
+  internal
+  accrual
+  1.  Land acquisition  166.61  166.61  -  -
+  2.  Civil and structural work
+  Phase – 1  35 [...truncated]
+
+===== BASIS OF OFFER PRICE =====
+[not found]
+
+===== OUR BUSINESS =====
+OUR BUSINESS
+Unless otherwise stated, references in this section to “we”, “our” or “us” (including in the context of any
+financial information) are to our Company. To obtain a complete understanding of our business, prospective
+investors should read this section in conjunction with “Risk Factors”, “Industry Overview”, “Financial
+Information” and “Management’s Discussion and Analysis of Financial Condition and Results of
+Operations” on pages 26, 232, 401, and 464, respectively, as well as financial and other information contained
+in this Red Herring Prospectus as a whole.
+Some of the information in this section, including information with respect to our plans and strategies, contains
+forward-looking statements that involve risks and uncertainties. You should read “Forward-Looking
+Statements” on page 25 for a discussion of the risks and uncertainties related to those statements. You should
+also read “Risk Factors”, “Financial Information” and “Management’s Discussion and Analysis of Financial
+Condition and Results of Operations” on pages 26, 401, and 464, respectively, for a discussion of certain factors
+that may affect our business, financial condition or results of operations. Our actual results may differ materially
+from those expressed in or implied by these forward-looking statements.
+Unless otherwise indicated or the context otherwise requires, the financial information included herein is based
+on or derived from our Restated Consolidated Financial Information included in this Red Herring Prospectus.
+For further information, please see “Restated Consolidated Financial Information” on page 401. Our financial
+year ends on March 31 of each year, and references to a particular Fiscal or financial year are to the twelve
+months ended March 31 of that year. We have also included various financial and operational performance
+indicators in this Red Herring Prospectus, some of which have not been derived from the Restated Consolidated
+Financial Information. The manner of calculation and presentation of some of the financial and operational
+performance indicators, and the assumptions and estimates used in such calculations, may vary from that used by
+other companies in India and other jurisdictions.
+Unless otherwise indicated, industry and market data used in this section has been derived from industry
+publications, in particular, the report titled “Industry Report on Machine & Tool Industry in India: Focus on
+CNC Machines, Laser Printing Machinery & Digital Printing Machinery” dated December 1, 2026 (“D&B
+Report”), prepared and issued by D&B, appointed by us pursuant to an engagement letter dated September 15,
+2025 and exclusively commissioned and paid for by us in connection with the Issue. D&B is not, and has not in
+the past, been engaged or interested in the formation, or promotion, or management, of our Company. Further, it
+is an independent agency and neither our Company, nor our Directors, Promoters, KMPs, SMPs, nor the BRLM
+are a related party to D&B as per the definition of “related party” under the Companies Act, 2013. The data
+included herein includes excerpts from the D&B Report which may have been ordered by us for the purposes of
+presentation. Further, the D&B Report was prepared on the basis of information as of specific dates and opinions
+in the D&B Report, may be based on estimates, projections, forecasts and assumptions that may be as of such
+dates. D&B has prepared this study in an independent and objective manner, and it has taken all reasonable care
+to ensure its accuracy and completeness. A copy of the Industry Report will be available on the website of our
+Company from the date of this Red Herring Prospectus until the Bid/ Issue Closing Date. Further, the D&B Report
+is not a recommendation to invest or disinvest in any company covered in the D&B Report. Prospective investors
+are advised not to unduly rely on the D&B Report. For more information and risks in relation to commissioned
+reports. For more information and risks in relation to commissioned reports, please see “Risk Factors - Industry
+information included in the Issue Documents has been derived from the D&B Report, which was prepared by
+Dun & Bradstreet Information Services India Private Limited and exclusively commissioned and paid for by
+our Company for the purposes of the Issue, and any reliance on information from the D&B Report for making
+an investment decision in the Issue is subject to inherent risks” on page 74. Also please see, “Certain
+Conventions, Presentation of Financial Information, Industry and Market Data and Currency of
+Presentation” on page 21.
+OVERVIEW
+We are manufacturers of Co2 laser equipments, fiber laser equipments, CNC routers and digital printers. Co2
+laser equipments contains Co2 laser engraving, cutting machine and marking machines. Fiber laser equipments
+include fiber laser cutting machine, laser marking machine and welding machine. CNC Routers include routers
+for woods, acrylic, stones, granite, metals (non-ferrous) and flatbed cutting plotter. Our digital printers include
+solvent printer, UV roll to roll printer and UV flatbed printer. We also provide services such as maintenance and
+repairs including supply of accessories and consumables for the above-mentioned products.
+  312
+With over 25 years of experience, we use CNC technology, laser systems (including fiber and Co2 lasers) and
+digital printing solutions serving a wide range of industries, including leather, fabrics, pharma, textiles, rubber,
+glass, ceramics, stone, marble, woodworking, metalworking, aerospace, automotive, musical instrument
+manufacturing etc.
+As per the D&B Report (page 306), Mehta Hitech registered one of the fastest revenue growth compared to a
+selected set to peers operating in this same industry. The Company grew its annual revenue by a CAGR of 30%
+between FY 2024-26, which is one of the fastest among the selected peer group in which competes. During the
+three months period ended June 30, 2026 and Fiscals 2026, 2025 and 2024, our Company has expanded its
+footprint, launching 07 manufacturing units in the Kathwada and Sanand regions.
+During the three months period ended on June 30, 2026 and Fiscals 2026, 2025 and 2024, we have supplied over
+6,500 machines to over 4,400 customers in more than 29 countries including USA, Canada, Saudi Arabia etc. The
+details of customers and distributors during the three months period ended June 30, 2026, and Fiscals 2026, 2025
+and 2024 are as under:
+  Year/ Period  Number of Customers  Number of Dealers and distributors
+ Fiscal 2024  2,822  5
+ Fiscal 2025  3,452  5
+ Fiscal 2026  4,536  7
+ Three months period ended June 30, 2026  2,344  7
+We have a healthy track record of revenue growth, as evidenced by the growth in our revenue from operations,
+from ₹ 1,950.30 million in Fiscal 2024 to ₹ 3,291.45 million in Fiscal 2026. We are aided in our growth by our
+qualified senior management team, comprising of professionals with significant industry experience. Our
+Chairman and Managing Director, Shailesh Narayanchand Mehta, has over 25 years of experience in the machine
+and tools industry. We believe that the quality and combined expertise of our Senior Management, along with the
+presence of a dedicated employee base of 1,704 permanent employees as of September 30, 2026, has been
+instrumental in our Company being able to maintain its position in India and abroad. For further details, please
+see “Our Management - Brief Profile of our Directors” on page 376.
+Set forth below is our organizational structure and brief details about our Company:
+“Mehta Mechatronix Private Limited (“MMPL”)
+  Mehta Hitech Industries Limited
+  Mehta Mechatronix
+  Private Limited
+  (99.99%)
+Nature of business
+MMPL was incorporated to carry on the business of, inter-alia, manufacturers, importers, exporters, traders,
+distributors, processors, converters of CNC and digital printers, Co2 laser, fiber laser, laser cutting equipment,
+CNC router and explore latest innovations in the field.
+Over the years, we have diversified our product offerings and its applications. As on date, we operate through 4
+principal business segments:
+  313
+ I. Co2 Laser
+ (i)  Co2 laser cutting and engraving machines are versatile machines used for precise cutting and engraving of
+  various materials such as fabrics, Medium Density Fiberboard (“MDF”) and softwood sheets, acrylic sheets,
+  paper, and paperboard. These machines find applications in industries like textiles, decoration, signage, and
+  wedding card manufacturing. They are particularly valued for their ability to produce clean cuts and intricate
+  designs, making them ideal for fabric cutting in textiles, shaping materials for decorative items and wedding
+  cards.
+ (ii) Co2 laser marking machines are used for high-precision marking of a wide range of information, including
+  batch codes, barcodes, QR codes, company logos, manufacturing and expiry dates, and serial numbers on
+  diverse materials such as, plastics, glass, packed bottles, paper, and metal parts. These machines are deployed
+  across multiple industries, including pharmaceutical machinery, food packaging, beverage industry, tobacco
+  industry, plastic and rubber manufacturing, as well as cable and pipe manufacturing.
+ II. Fiber Laser
+ (i)  Fiber laser cutting machines and fiber laser welding machines are tools used for cutting and welding various
+  metals such as stainless steel, mild steel, brass, and copper in different thicknesses. These machines are
+  widely used across a range of industries, including metal sheet processing, aviation, aerospace, electronics,
+  automobile, food machinery, textile machinery, and precision parts manufacturing. Additionally, they are
+  employed in sectors like shipbuilding, household appliances, craft gifts, tool processing, advertising, and
+  many other manufacturing applications.
+ (ii) Fiber laser marking machines are primarily used for high-precision, permanent marking on metal materials
+  such as stainless steel, mild steel, aluminium, brass, copper, and coated or anodised metals. These machines
+  are capable of marking a wide range of information including batch codes, barcodes, QR codes, company
+  logos, manufacturing and expiry dates, serial numbers, and traceability information with speed and accuracy.
+  Fiber laser marking machines are widely used in industries including pharmaceutical machinery, food
+  packaging and beverage industry, medical, hardware tools manufacturing, automotive and auto components,
+  mobile and electronic components, electrical equipment, cable and pipe manufacturing, and general
+  engineering applications. Fiber laser technology enables non-contact marking without the use of inks or
+  consumables, ensuring low operating costs, minimal maintenance, and suitability for high-volume industrial
+  environments.
+III.  CNC Router
+ (i)  CNC routers for wood and stone are advanced machines available in 3-axis, 4-axis, and 5-axis
+  configurations, designed for precise 2D and 3D carving on wood and stone materials. These machines are
+  widely used in industries such as wood, furniture, door manufacturing, fiberglass manufacturing, and interior
+  314
+  decoration for tasks like creating intricate wood carvings, modular furniture, and decorative items. Similarly,
+  in the stone industry, they are employed for carving nameplates on granite, as well as producing detailed
+  stone carvings for various applications.
+ (ii) Flatbed cutting plotters also known as knife cutting machines, are versatile machines used for cutting and
+  carving a variety of materials. These machines are ideal for working with acoustic material, corrugated sheets
+  for sample box making, fabric, rubber, craft paper, cork, and leather or PU material (artificial leather). They
+  are widely used in industries such as interior decoration, packaging, outdoor furniture manufacturing, tent
+  and canopy making, gasket and rubber, and seat and sofa cover industry.
+IV.  Digital Printers
+  Under this category, we offer various following types of the digital printers:
+ (i)  Solvent printers/flex printers/banner printers are used for high-resolution printing on materials such as flex,
+  vinyl, fabric, and paper. These printers are commonly used in signage, advertising, laminate, and door
+  manufacturing industries for producing vibrant, durable prints for banners, signs, advertisements, and
+  decorative applications.
+ (ii) UV Printers are versatile machines used for printing on a variety of materials, including glass, PVC, ACP
+  (Aluminum Composite Panel), form board, sun pack material, paper. With their ability to print on both rigid
+  and flexible surfaces, these printers are widely used in industries such as glass, interior decoration, PVC
+  doors and windows manufacturing, signage, advertising, and wallpaper printing.
+ (iii) Sublimation printers are specialized machines used for printing on paper, primarily for applications of digital
+  printing within the textile industry.
+ (iv) Digital Printers on Corrugated Sheets are designed for direct printing on corrugated sheet materials,
+  commonly used in the packaging industry.
+ (v) UV DTF Printers are specialized machines used for printing on film to create high-quality and instant
+  requirements of stickers. These printers utilize UV technology to print durable and vibrant designs on films,
+  making them ideal for the sticker industry.
+ (vi) UV Flatbed Printers enable direct printing on rigid substrates such as glass, acrylic, PVC, ACP, wood, metal
+  sheets, boards, and form panels.
+ We also provide a range of consumables for abovementioned different types of equipments. For fiber laser
+ machines, the consumables include nozzles, focus lenses, collimation lenses, protective lenses, and fiber sources.
+ For Co2 laser equipment, consumables consist of lenses, mirrors, glass laser tubes, and metal laser tubes. Digital
+ printers require consumables such as ink, print heads, and filters. CNC routers are supported by a variety of tools,
+ catering to the specific needs of different operations.
+ Our Business Operations at a glance
+  315
+Our product range is across segments such as Co2 laser equipments, fiber laser equipments, CNC routers, digital
+printers, and consumables. Set out below is our revenue from sale of products and services from our segments
+during the three months period ended June 30, 2026, Fiscal 2026, Fiscal 2025 and Fiscal 2024:
+ Particulars  Three months period  Fiscal 2026  Fiscal 2025  Fiscal 2024
+  ended June 30, 2026
+  Revenue  As a %  Revenue  As a %  Revenue  As a %  Revenue  As a %
+  contributi  of  contributi  of  contributi  of  contributi  of
+  on (₹ in revenue  on (₹ in  revenue  on (₹ in  revenue  on (₹ in  revenue
+  million)  from  million)  from  million)  from  million)  from
+  operatio  operatio  operatio  operatio
+  ns  ns  ns  ns
+  Co2  laser
+  66.11  7.62%  275.65  8.37%  206.81  8.07%  169.28  8.68%
+  equipments
+  Fiber laser
+  402.81  46.41%  1,478.12  44.91%  1124.21  43.89%  827.79  42.44%
+  equipments
+  CNC
+  117.33  13.52%  368.38  11.19%  308.11  12.03%  267.67  13.72%
+  Routers
+  Digital
+  81.21  9.36%  308.64  9.38%  243.40  9.50%  244.90  12.56%
+  printers
+  Consumable
+  189.85  21.87%  819.63  24.90%  639.90  24.98%  416.39  21.35%
+  s*
+  Service
+  9.47  1.09%  39.77  1.21%  36.00  1.41%  21.38  1.10%
+  charges
+  Others**  1.14  0.13%  1.26  0.04%  2.75  0.12%  2.89  0.15%
+  Total  867.92 100.00%  3291.45 100.00%  2,561.18 100.00%  1,950.30 100.00%
+* Includes after sales products pertaining to our product segments CO2 laser equipments, fiber laser equipments, CNC routers
+and digital printers
+**Export Incentives.
+Further, the revenue bifurcation of total revenue from operations into manufacturing, trading and service income
+is as below:
+  (₹ in million, except percentages)
+  For the  As  a  As  a  As  a  As  a
+  three  percenta  For the  percenta  For the  percenta  For the percenta
+  month  ge of the  year  ge of the  year  ge of the year  ge of the
+ Particula
+  period  revenue  ended  revenue  ended  revenue  ended  revenue
+ rs
+  ended  from  March  from  March  from  March  from
+  June 30, operation  31, 2026  operation  31, 2025  operation 31, 2024  operation
+  2026  s (%)  s (%)  s (%)  s (%)
+ Revenue from Operations
+  - Sale of
+ Finished  853.33  98.32%  3,213.69  97.64%  2,482.73  96.94%  1,887.69  96.79%
+ Products
+  - Sale of
+ Traded  5.54  0.64%  36.74  1.12%  39.69  1.55%  38.34  1.97%
+ Goods
+  - Sale of
+  7.91  0.91%  39.76  1.21%  36.00  1.41%  21.38  1.10%
+ services
+ Other Operating Revenue
+  - Export
+  1.14  0.13%  1.26  0.04%  2.76  0.11%  2.89  0.15%
+ Incentives
+ Total  867.92  100.00%  3,291.45  100.00%  2,561.18  100.00%  1,950.30  100.00%
+We operate through 16 Manufacturing Units located in Kathwada GIDC and Sanand GIDC in Ahmedabad
+District, Gujarat. We have developed in-house capabilities to deliver evolving technologies. As of the date of this
+Red Herring Prospectus, our Company owns 3 trademarks.
+Please see below the details of number of SKUs and SKUs introduced during the three month period ended June
+30, 2026 and Fiscals 2026, 2025 and 2024:
+  316
+  For the three
+ Particulars  months period  Fiscal 2026  Fiscal 2025  Fiscal 2024
+  ended June 30, 2026
+  Addition in SKUs^*  35  88  115  101
+  Total number of SKUs^  462  427  339  224
+*Refers to new variants introduced by the Company under the existing product verticals
+^ SKU stands for Stock Keeping Unit. It is a unique code that a business uses to identify and track a specific product or product
+variant in its inventory.
+We supply machinery and equipment to our customers through our different sales and service offices across India
+and through our distributors in West Bengal and Madhya Pradesh. In the overseas market, we supply and distribute
+our products in Canada, UAE, Saudi Arabia, through distributors and to some countries directly like Nigeria,
+Nepal, Algeria, Qatar, Kuwait etc. As of September 30, 2026, our Company does sales and marketing directly and
+through its 18 sales and service offices and 8 distributors. During the three months period ended June 30, 2026,
+our revenue from operations (domestic) was ₹828.09 million, which constituted 95.41% of our revenue from
+operations, while revenue from operations (overseas) was ₹ 38.69 million, which constituted 4.46% of our revenue
+from operations, as per the Restated Consolidated Financial Information. Set out below is our revenue from
+operations outside India and our revenue from operations within India:
+  Particulars  Three months period  Fiscal 2026  Fiscal 2025  Fiscal 2024
+  ended June 30, 2026
+  (₹ in  As a % of  (₹ in  As a % of  (₹ in  As a % of  (₹ in  As a % of
+  million)  revenue  million)  revenue  million)  revenue  million)  revenue
+  from  from  from  from
+  operations  operations  operations  operations
+ Revenue
+ from
+ operations  828.09  95.41%  3,195.48  97.08%  2,439.19  95.24%  1,826.97  93.68%
+ from within
+ India
+ Revenue
+ from
+ operations  38.69  4.46%  94.71  2.88%  119.23  4.66%  120.44  6.18%
+ from outside
+ India
+ Others*  1.14  0.13%  1.26  0.04%  2.76  0.10%  2.89  0.14%
+ Total  867.92  100.00%  3,291.45  100.00%  2,561.18  100.00%  1,950.30  100.00%
+*Export incentives
+Our product offerings adhere to quality standards and specifications and we believe that maintaining these
+standards along with timely delivery will help us in building relationship with our customers. has been
+instrumental in sustaining long-term relationship with our customers. We believe that our customer relationships
+are a result of our design, engineering and manufacturing capabilities.
+Set out below are some of our operational and financial metrics on a consolidated basis:
+  Three month  Financial Year  Financial Year  Financial Year
+  Particulars  period ended June  ended March 31,  ended March 31,  ended March 31,
+  30, 2026  2026  2025  2024
+ GAAP Measures
+ Revenue from operations (₹
+  867.92  3,291.45  2,561.18  1,950.30
+ in million)
+ Profit before Tax (₹ in
+  55.01  159.44  232.00  96.68
+ million)
+ Profit After Tax (₹ in
+  43.16  119.78  185.29  66.14
+ million)
+ Net Worth (₹ in million)  729.82  689.82  413.53  227.96
+ Non-GAAP Measures
+ Growth in Revenue from
+  Not Comparable  28.51%  31.32%  26.25%
+ Operations (%)
+ Profit After Tax Margin
+  4.97%  3.64%  7.23%  3.39%
+ (%)
+ EBITDA (₹ in million)  60.55  198.93  295.61  153.29
+ EBITDA Margin (%)  6.98%  6.04%  11.54%  7.86%
+  317
+  Three month  Financial Year  Financial Year  Financial Year
+  Particulars  period ended June  ended March 31,  ended March 31,  ended March 31,
+  30, 2026  2026  2025  2024
+ EBIT (₹ in million)  55.31  179.90  253.86  115.75
+ EBIT Margin (%)  6.37%  5.47%  9.91%  5.93%
+ RoE (%)  6.08%  21.71%  57.77%  33.70%
+ RoCE (%)  4.68%  18.24%  36.01%  22.87%
+ Debt to Equity Ratio  0.73  0.62  1.10  1.43
+ Operating Cash Flows (₹ in
+  (34.70)  28.07  (13.39)  103.62
+ million)
+ Adjusted working capital
+  1.81  1.82  2.05  1.67
+ ratio (in times)
+ Operational Metrics
+ Number of Machineries
+  666  2,678  2,091  1,686
+ sold
+ Number of facilities  18  17  14  11
+ Manufacturing floor area
+  36,093.52  36,007.40  29,691.87  25,506.37
+ (Sq. Mtr.)
+ Number of Employees/
+  1,582  1,566  1,367  1,144
+ Workers
+*Not annualised
+Notes:
+ (1) Revenue from Operations means the revenue from operations as appearing in the Restated Consolidated Financial
+  Information.
+ (2) Profit Before Tax means profit/(loss) before tax as appearing in the Restated Consolidated Financial Information
+  including profit / (loss) from discontinued operation and exceptional items.
+ (3) Profit after Tax means profit / (loss) for the period/ year from continuing and discontinued operations attributable to
+  the owners of the parent company as appearing in the Restated Consolidated Financial Information.
+ (4) Net Worth means the aggregate value of the paid-up share capital and all reserves created out of the profits and
+  securities premium account and d [...truncated]
+
+===== OUR PROMOTERS AND PROMOTER GROUP =====
+OUR PROMOTERS AND PROMOTER GROUP
+The Promoters of our Company are Shailesh Narayanchand Mehta, Sangita Mehta, Riya Mehta, Raj Shailesh
+Mehta and Spectron Lasers LLP. As on the date of this Red Herring Prospectus, our Promoters collectively hold
+Equity Shares, representing 92.78% of the issued, subscribed and paid-up Equity Share capital of our Company.
+  Sr.  Name of the Promoter  Number of Equity Shares  Percentage of the pre-
+  No.  Issue Equity Share
+  capital (%)
+  1  Shailesh Narayanchand Mehta  3,242,176  18.36
+  2  Sangita Mehta  5,493,740  31.12
+  3  Riya Mehta  2,484,496  14.07
+  4  Raj Shailesh Mehta  252,000  1.43
+  5  Spectron Lasers LLP  4,907,392  27.80
+  Total  16,379,804  92.78
+For details, please see “Capital Structure- Details of Shareholding of our Promoters and members of the
+Promoter Group in the Company- Build-up of the Promoters’ shareholding in our Company” on page 131.
+Details of our Individual Promoters
+  Shailesh Narayanchand Mehta, aged 59 years, is the Chairman and
+  Shailesh Narayanchand Mehta  Managing Director and one of the Promoters of our Company. For the
+  complete profile of Shailesh Narayanchand Mehta, along with details of
+  his date of birth, personal address, educational qualifications,
+  experience in the business or employment, position/posts held in the
+  past, directorships held, business and financial activities, other ventures
+  and special achievements, please see “Our Management – Board of
+  Directors” on page 374.
+  His permanent account number is ADFPM1372H.
+  Sangita Mehta, aged 56 years, is a Non-executive Director and one of
+  Sangita Mehta  the Promoters of our Company. For the complete profile of Sangita
+  Mehta, along with details of her date of birth, personal address,
+  educational qualifications, experience in the business or employment,
+  position/posts held in the past, directorships held, business and financial
+  activities, other ventures and special achievements, please see “Our
+  Management – Board of Directors” on page 374
+  Her permanent account number is ADFPM1373G.
+  392
+  Riya Mehta  Riya Mehta, aged 25 years, is one of our Promoters. Details of her date
+  of birth and address are as follows:
+  Date of birth: June 22, 2001
+  Address: C/2, Arayman Bunglows, Nr. Thaltej Crossing, Shilaj,
+  Ahmedabad- 380059, Gujarat, India
+  She holds a Bachelor of Arts degree from Indira Gandhi National Open
+  University and an Undergraduate Diploma in Design (Fashion Design)
+  from ISDI School of Design & Innovation, Mumbai. She is currently
+  employed as a Digital Marketing executive in our Company.
+  Her permanent account number is FOJPM2075F.
+  Raj Shailesh Mehta, aged 31 years, is the Whole-time Director and one
+  Raj Shailesh Mehta  of the Promoters of our Company. For the complete profile of Raj
+  Shailesh Mehta, along with details of his date of birth, personal address,
+  educational qualifications, experience in the business or employment,
+  position/posts held in the past, directorships held, business and financial
+  activities, other ventures and special achievements, please see “Our
+  Management – Board of Directors” on page 374.
+  His permanent account number is CWVPM0525M.
+Our Company confirms that the permanent account number, bank account number, passport number, Aadhaar
+card number and driving license number of our individual Promoters, as applicable, have been submitted to the
+Stock Exchanges at the time of filing the Draft Red Herring Prospectus.
+Corporate Promoter
+Spectron Lasers LLP (“Spectron Lasers”)
+Limited Liability Partnership Information
+Spectron Lasers was originally incorporated as ‘Spectron Lasers Private Limited’ at Ahmedabad, Gujarat as a
+private limited company under the Companies Act, 1956 on February 12, 2004. Subsequently, the company was
+converted into a limited liability partnership as ‘Spectron Lasers LLP’ under the Limited Liability Partnership
+Act, 2008 (“LLP Act”), vide certificate of registration on conversion dated April 19, 2016. The registered office
+of Spectron Lasers is 4 & 5, 2nd Floor, Sumel Complex, Nr. Tej Motors, Opp. GNFC Towers, Sarkhej,
+Gandhinagar, Ahmedabad- 380054, Gujarat, India. Spectron Lasers is inter alia engaged in the business of
+manufacturing, produce, import, export, assemble, alter, acquire, build, deal in all types of laser machines, laser
+cutting machineries, laser engraving machines, CNC numerically controlled high speed multihead machines,
+amongst others.
+Change in control
+There has been no change in the control of Spectron Lasers in the three years immediately preceding the date of
+this Red Herring Prospectus.
+Change in activity
+There has been no change in the activities of Spectron Lasers since incorporation.
+Designated partners
+  393
+ The designated partners of Spectron Lasers are as follows:
+  Sr.  Name of Designated Partners  DPIN  Date of appointment  Partnership  (%)
+  No.  percentage of the
+  partners
+  1  Shailesh Narayanchand Mehta  00994497  April 19, 2016  44.45
+  2  Sangita Mehta  00994441  April 19, 2016  55.55
+ Our Company confirms that the permanent account number, bank account number, LLP identification number of
+ Spectron Lasers and the address of the Registrar of Companies where Spectron Lasers is registered have been
+ submitted to the Stock Exchanges at the time of filing the Draft Red Herring Prospectus.
+ Structure of Promoter holding
+ The pictorial representation on the structure of Promoters, extending through any intermediate entities, and up to
+ the ultimate beneficial owners is as follows:
+ Change in control of our Company
+ There has been no change in the control of our Company in the five years immediately preceding the date of this
+ Red Herring Prospectus.
+ Interests of Promoters
+(i)  Our Promoters are interested in our Company: (i) to the extent that they are the Promoters of our Company;
+  (ii) to the extent of their respective shareholding in our Company, their directorship in our Company and the
+  dividends payable, if any, and any other distributions in respect of their respective shareholding in our
+  Company or the shareholding of their relatives in our Company. For details of the shareholding of our
+  Promoters in our Company, please see “Capital Structure” beginning on page 114. Additionally, our
+  Promoters may be interested in transactions entered by our Company with them, their relatives or other
+  entities (i) in which our Promoters hold shares, directly or indirectly; (ii) which are controlled by our
+  Promoters. For further details, please see “Related Party Transactions” beginning on page 463.
+(ii)  Shailesh Narayanchand Mehta and Raj Shailesh Mehta may also be deemed to be interested to the extent of
+  remuneration, benefits, reimbursement of expenses, and commission payable to them, if any as a Director
+  394
+  on our Board. For further details, see “Our Management” on page 374.
+ (iii)  There is no conflict of interest between the lessors of immovable properties (crucial for operations of our
+  Company) and our Promoters and members of our Promoter Group.
+ (iv)  There is no conflict of interest between the suppliers of raw materials and third party service providers
+  (crucial for operations of our Company) and our Promoters and members of our Promoter Group.
+  (v)  Except as disclosed below and in the section “Restated Consolidated Financial Information- Notes to the
+  Restated Consolidated Financial Information- Note 46 - Related party disclosures” on page 401, our
+  Promoters do not have interest in any property acquired by our Company during the three years preceding
+  the date of this Red Herring Prospectus or proposed to be acquired by it, or in any transaction by our
+  Company for acquisition of land, construction of building or supply of machinery:
+ (vi)  No sum has been paid or agreed to be paid to any of our Promoters or to any firm or company in which any
+  of our Promoters are interested as a member, in cash or shares or otherwise by any person, either to induce
+  the [...truncated]
+
+===== RISK FACTORS =====
+SECTION II – RISK FACTORS
+An investment in the Equity Shares involves a high degree of risk. Investors should carefully consider all the
+information in this Red Herring Prospectus, including the risks and uncertainties described below, before making
+an investment in the Equity Shares. This section addresses general risks associated with the industry in which we
+operate, and specific risks associated with our Company. To obtain a complete understanding of our Company
+and our business, prospective investors should read this section in conjunction with the sections “Industry
+Overview”, “Our Business”, “Key Regulations and Policies in India”, “Management’s Discussion and
+Analysis of Financial Position and Results of Operations” and “Outstanding Litigation and Material
+Developments” on pages 232, 312, 362, 464 and 492, respectively, as well as “Other Financial Information”
+on page 461 in this Red Herring Prospectus.
+The risk factors set forth below are not exhaustive and do not purport to be complete or comprehensive in terms
+of all risk factors that may arise in connection with our business, or the only ones relevant to us, the Equity Shares
+or the industry segments in which we currently operate or any decisions to purchase own or dispose of Equity
+Shares. Additional risks and uncertainties, not presently known to us or that we currently deem immaterial may
+also impair our businesses, results of operations, financial condition and cash flows. Unless specified or
+quantified in the relevant risk factors below, we are not in a position to quantify the financial implication of any
+of the risks mentioned below. If any or a combination of the following risks, or other risks that are not currently
+known or are not currently deemed material, actually occur, our business, results of operations, cash flows and
+financial condition could be adversely affected, the trading price of our Equity Shares could decline, and investors
+may lose all or part of their investment. Further, some events may be material collectively rather than individually.
+Potential Investors should pay particular attention to the fact that our Company is incorporated under the laws
+of India and is subject to a legal and regulatory environment, which may differ in certain respects from that of
+other countries. If any of the following risks, or other risks that are not currently known or are now deemed
+immaterial, actually occur, our business, results of operations, cash flows and financial condition could suffer,
+the price of the Equity Shares could decline, and you may lose all or part of your investment. In making an
+investment decision, prospective investors must rely on their own examination of us, our business and the terms
+of the Issue including the merits and risks involved. Potential Investors should consult their tax, financial and
+legal advisors about particular consequences to them of an investment in the Issue.
+This Red Herring Prospectus also contains forward-looking statements that involve risks and uncertainties. Our
+actual results could differ materially from those anticipated in these forward-looking statements as a result of
+certain factors, including the considerations described below and elsewhere in this Red Herring Prospectus. See
+the section “Forward-Looking Statements” beginning on page 25.
+Our Company’s financial year commences on April 1 and ends on March 31 of the immediately subsequent year,
+and references to a particular fiscal year are to the 12 months ended March 31 of that particular year. Unless
+otherwise indicated or the context otherwise requires, the financial information for the three months period ended
+June 30, 2026 and for the Fiscals 2026, 2025 and 2024, included herein is based on or derived from the Restated
+Consolidated Financial Information included in this Red Herring Prospectus. For details, see “Restated
+Consolidated Financial Information” beginning on page 401. The Restated Consolidated Financial Information
+is based on our audited financial statements and is restated in accordance with the Companies Act, 2013, and the
+SEBI ICDR Regulations.
+Unless stated or the context requires otherwise, the financial information in this Red Herring Prospectus is
+derived from the Restated Consolidated Financial Information included in this Red Herring Prospectus.
+The industry and market data used in this section, unless otherwise indicated, has been derived from the report
+“Machine & Tool Industry in India Focus on: CNC Machines, Laser Printing Machinery & Digital Printing
+Machinery” dated December 1, 2026 (“D&B Report”) prepared and issued by Dun & Bradstreet Information
+Services India Private Limited (“D&B”), and commissioned and paid for by our Company for an agreed fee,
+exclusively for the purpose of this Issue. A copy of the D&B Report is available on the website of our Company
+at https://mehtaindia.com/investor-relations/ (QR Code:  ), from the date of this Red Herring
+Prospectus until the Bid/ Issue Closing Date. Unless otherwise indicated, all financial, operational, industry and
+other related information derived from the D&B Report and included herein with respect to any particular year
+refers to such information for the relevant calendar year. Further, the D&B Report is not a recommendation to
+  26
+invest or disinvest in any company covered in the report. Prospective investors are advised not to unduly rely on
+the D&B Report. The views expressed in the D&B Report are that of D&B. For more information and risks in
+relation to commissioned reports, see “Risk Factors- Industry information included in the Issue Documents
+has been derived from the D&B Report, which was prepared by Dun & Bradstreet Information Services India
+Private Limited and exclusively commissioned and paid for by our Company for the purposes of the Issue, and
+any reliance on information from the D&B Report for making an investment decision in the Issue is subject to
+inherent risks” on page 74. Also see, “Certain Conventions, Use of Financial Information and Market Data
+and Currency of Presentation” on page 21.
+Further, there are certain risk factors where the financial impact is not quantifiable and, therefore, cannot be
+disclosed in such risk factors. Unless specified or quantified in the relevant risk factors below, we are not in a
+position to quantify the financial or other implications of any of the risks described in this section. For details
+relating to the defined terms in the section, please see “Definitions and Abbreviations” beginning on page 1.
+Unless the context otherwise requires, in this section, references to “our Company” or “the Company” or “we”,
+“us”, “our” refers to Mehta Hitech Industries Limited on consolidated basis.
+INTERNAL RISK FACTORS
+1.  The land and premises for majority of our Units are taken on lease by us for a period of less than a year.
+  Further, our Registered and Corporate Office is also taken on lease by us for a period of less than a year.
+  If we are unable to renew existing leases or relocate operations on commercially reasonable terms, there
+  may be an adverse effect on our business, financial condition, result of operations and cash flows.
+  Further, any failure or delay in the acquisition of land or an inability to acquire land at acceptable costs
+  or on commercially reasonable terms may adversely affect our business, cash flows, results of operations
+  and financial condition.
+The land and premises for all our Units are taken on lease by us. Further, our Registered and Corporate Office is
+also taken on lease by us. Upon expiration of the relevant agreement for such leased premises, wherever
+applicable, we will be required to negotiate the terms and conditions on which the lease agreement may be
+renewed. We cannot assure you that we will be able to renew these agreements on commercially reasonable terms
+in a timely manner, or at all. For further details, please see “Our Business- Properties” on page 351.
+Further, the lease agreements for majority of our Units and Registered and Corporate Office are for a period of
+less than a year. This will require us to negotiate terms for renewals every year and in the event that these existing
+leases are terminated, or they are not renewed on commercially acceptable terms or at all, or if we fail to
+successfully transfer the title deeds of the abovementioned immovable properties, we may suffer a disruption in
+our operations. If alternative premises are not available at the same or similar costs, size or locations, our business,
+cash flows, financial condition and results of operations may be adversely affected.
+While we have not faced any instances of difficulties in renewing our lease deeds, we are unable to acquire the
+required amount of land for our manufacturing facilities, the viability and efficiency of such projects may be
+affected. In addition, any inability to complete the acquisition of the necessary land in a timely manner may cause
+construction delays. The occurrence of any such event could have an adverse effect on our business, results of
+operations, financial condition, cash flows and future business prospects.
+2.  Our manufacturing operations including our 16 Manufacturing Units are located in Kathwada GIDC
+  and Sanand GIDC in Ahmedabad District, Gujarat. Further, our Proposed Unit is located at Sanand
+  GIDC in Ahmedabad District, Gujarat, which exposes us to risks associated with geographic
+  concentration. Any disruption at these locations could adversely affect our business operations.
+Our existing manufacturing operations are based out of our 16 Manufacturing Units located in Kathwada GIDC
+and Sanand GIDC in Ahmedabad District, Gujarat and our Proposed Unit is located in Sanand GIDC, Ahmedabad
+District, Gujarat. The concentration of our Manufacturing Facilities and operations in a single location in Gujarat
+subjects us to various risks, including vulnerability to change of policies, laws and regulations or the political,
+availability of skilled manpower, disruption or disturbance in surrounding areas and natural calamities, any of
+which, could adversely affect our business, financial condition, results of operations, cash flows and prospects.
+The occurrence of any of these risks could hamper our operations by causing the production at our manufacturing
+unit(s) to slow down or shut down which could adversely affect our business, results of operations and financial
+conditions. Our future growth and expansion is also limited by the location at which we operate. While there have
+been no instances of having to shut down our Manufacturing Facilities for the three months period ended June 30,
+  27
+2026 and for the Fiscals 2026, 2025 and 2024, we cannot assure you that instances of shutdown of our
+Manufacturing Units will not occur in future or the extent of loss that will be occasioned due to such events.
+3.  We generate certain portion of our revenues from our top 10 customers, and for the period ended June
+  30, 2026 and for the Fiscals 2026, 2025 and 2024, our revenue from top 10 customers were 21.53%,
+  16.16 %, 20.15 % and 18.99%, respectively, of our revenue from sale of products and services. The loss
+  of such customers or a significant reduction in our revenue from such customers will have a material
+  adverse impact on our business.
+We produce various machines such as Co2 laser equipments, fiber laser equipments, CNC routers and digital
+printers. During the three months period ended June 30, 2026 and for the Fiscals 2026, 2025 and 2024, we have
+supplied our machines to over 4,400 customers.
+While our customers may vary annually, we generate certain portion of our revenues from our top 10 customers
+every year. Consequently, our business and financial condition in any given financial year is reliant on our top 10
+customers. Our revenue from operations from our top 3 customers, top 5 customers and top 10 customers for the
+periods/years indicated are set out below:
+  Particular  Three months period  Financial year ended  Financial year ended  Financial year ended
+  s  ended June 30, 2026  March 31, 2026  March 31, 2025  March 31, 2024
+  Revenue  As a % of  Revenue  As a % of  Revenue  As a % of  Revenue  As a % of
+  from  contributi  from  contributi  from  contributi  from  contributi
+  operation on  to  operation on  to  operation on  to  operation on  to
+  s (₹ in revenue  s (₹ in revenue  s (₹ in revenue  s (₹ in revenue
+  million)  from  million)  from  million)  from  million)  from
+  operation  operation  operation  operation
+  s  s  s  s
+  Top 3
+  111.79  12.88%  345.22  10.49%  375.66  14.67%  266.37  13.66%
+  customers
+  Top 5
+  144.42  16.64%  416.52  12.65%  430.38  16.80%  312.23  16.01%
+  customers
+  Top 10
+  186.92  21.53%  531.66  16.16%  516.70  20.15%  370.12  18.99%
+  customers
+While we have retained several customers for a long duration and maintain good relations with them, the loss of
+any of our customers for any reason or if such customers decide to choose our competitors over us, may lead to a
+corresponding in demand for our products and services, thereby affecting the volume and timing of sales to our
+customers, which could have a material adverse impact on our business, results of operations, financial conditions
+and cash flows. Our customers may also demand price reductions, discounts and change in payment terms. Our
+inability to operate or expand our business in such countries, or any adverse changes in the conditions affecting
+these markets, could adversely impact our business, financial condition, results of operations, cash flows, and
+future growth prospects.
+We operate based on purchase orders from our customers. There can be no assurance that we will not lose all or
+a portion of sales to these customers by obtaining new customers, which could adversely affect our business,
+financial condition and results of operations. Our success in adding new customers depends on numerous factors,
+including our ability to offer various value-added products, execute our sales and marketing strategy, attract,
+effectively train, and retain new employees and workforce, develop or expand relationships with customers,
+expand into new geographies and verticals, effectively manage and forecast our customer count, and expand our
+use cases for our existing customers. We also cannot assure you that we will be able to retain all our customers
+and without which there could be an impact on our business prospects and financial performance.
+4.  We have experienced negative cash flows from operating activities in previous Fiscals and cannot assure
+  you that we will not experience negative cash flows in future periods. Negative cash flows may adversely
+  affect our financial condition, results of operations and prospects.
+The following table sets forth certain information relating to our cash flows on a consolidated basis for the
+period/years indicated, as per the Restated Consolidated Financial Information:
+  (₹ in million)
+  28
+  Three  month  [...truncated]
+
+===== MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF =====
+MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF
+  OPERATIONS
+The following discussion is intended to convey management’s perspective on our financial condition and results
+of operations for the three-month period ended June 30, 2026, and for Fiscal 2026, Fiscal 2025 and Fiscal 2024.
+This discussion and analysis are based on, and should be read in conjunction with, our Restated Consolidated
+Financial Information included in the section titled “Restated Consolidated Financial Information” on page
+401.
+This Red Herring Prospectus also contains forward-looking statements that involve risks, assumptions, estimates
+and uncertainties and other factors, many of which are beyond our control and may affect our business, financial
+condition or results of operations. Our actual results could differ materially from those anticipated in these
+forward-looking statements as a result of certain factors, including but not limited to the considerations described
+below and elsewhere in this Red Herring Prospectus. For details, please see “Forward-Looking Statements”, on
+page 25 of this Red Herring Prospectus.
+Our Company’s financial year commences on April 1 and ends on March 31 of the immediately subsequent year,
+and references to a particular fiscal year are to the 12 months ended March 31 of that particular year. Unless
+otherwise indicated or the context otherwise requires, the financial information for the three months period ended
+June 30, 2026 and for the Fiscals 2026, 2025 and 2024, included herein is based on or derived from the Restated
+Consolidated Financial Information included in this Red Herring Prospectus. For details, please see “Restated
+Consolidated Financial Information” beginning on page 401. The Restated Consolidated Financial Information
+is based on our audited financial statements and is restated in accordance with the Companies Act, 2013, and the
+SEBI ICDR Regulations.
+Unless otherwise indicated, industry and market data used in this section has been derived from the D&B Report
+prepared and released by Dun & Bradstreet and commissioned and paid for by us and prepared exclusively in
+connection with the Issue. The D&B Report is available at the following weblink: https://mehtaindia.com/investor-
+relations/ (QR Code:  ). Unless otherwise indicated, all financial, operational, industry and other related
+information derived from the D&B Report and included herein with respect to any particular year, refers to such
+information for the relevant financial year. For further details and risks in relation to commissioned reports,
+please see “Risk Factors- Industry information included in the Issue Documents has been derived from the
+D&B Report, which was prepared by Dun & Bradstreet Information Services India Private Limited and
+exclusively commissioned and paid for by our Company for the purposes of the Issue, and any reliance on
+information from the D&B Report for making an investment decision in the Issue is subject to inherent risks”
+on page 74. Also, see “Certain Conventions, Use of Financial Information and Market Data and Currency of
+Presentation – Industry and market data” on page 21.
+OVERVIEW
+We are manufacturers of Co2 laser equipments, fiber laser equipments, CNC routers and digital printers. Co2
+laser equipments contains Co2 laser engraving, cutting machine and marking machines. Fiber laser equipments
+include fiber laser cutting machine, laser marking machine and welding machine. CNC Routers include routers
+for woods, acrylic, stones, granite, metals (non-ferrous) and flatbed cutting plotter. Our digital printers include
+solvent printer, UV roll to roll printer and UV flatbed printer. We also provide services such as maintenance and
+repairs including supply of accessories and consumables for the above-mentioned products. With over 25 years
+of experience, we use CNC technology, laser systems (including fiber and Co2 lasers) and digital printing
+solutions serving a wide range of industries, including leather, fabrics, pharmaceuticals, textiles, rubber, glass,
+ceramics, stone, marble, woodworking, metalworking, aerospace, automobiles, musical instrument manufacturing
+etc.
+For details in relation to our business overview, competitive strengths, business strategies and business operations,
+please see “Our Business” beginning on page 312.
+SIGNIFICANT FACTORS AFFECTING OUR RESULTS OF OPERATIONS AND FINANCIAL
+CONDITION
+  464
+Our business, prospects, results of operations and financial conditions are affected by a number of factors,
+including the following:
+Growth in the Machine and Tool industry of India
+As per the D&B Report (page 275), the Indian Machine & Tool industry is poised for significant growth in the
+coming years, driven by various factors including increased industrial automation, demand from key sectors, and
+government initiatives aimed at boosting manufacturing capabilities All the growth factors points to a scenario
+wherein the industry is expected to continue its historical growth. By 2030, the Indian machine tools industry is
+expected to reach INR 1,058 billion.
+Cost and availability of raw materials
+Our expenditure on raw material and components consumed represented 67.77%, 64.10%, 60.69% and 69.59%
+of our total income for three month period ended June 30, 2026 and Fiscal 2026, Fiscal 2025 and Fiscal 2024,
+respectively. Our financial condition and results of operations are significantly impacted by the availability and
+cost of raw materials which we use in the production of our machineries. Prices of our raw materials are influenced
+by, among other factors, changes in global economic conditions, industry cycles, demand-supply dynamics,
+attempts by particular producers to capture market share and speculation in the market. At times, we may not be
+able to pass on an increase in commodity or raw material prices to our customers. Nevertheless, we continually
+undertake efforts to reduce our costs in order to protect our margins including rationalising our manpower and
+distribution network. Further, our Company may import raw materials from other countries where payments are
+made in foreign currencies, which leaves us vulnerable to exchange rate risk. This exposure to foreign exchange
+risk may also have a significant impact on our results of operations and profitability.
+We rely on a select group of suppliers for procurement of raw materials required to manufacture our equipment.
+While this initiative has helped us in improving our operational efficiency and has significantly contributed
+towards cost savings and improving our profit margins, our dependence on selected suppliers may put us at a risk
+of interruptions in the availability of our equipment, which could reduce our net sales and adversely affect our
+results of operations.
+Diversification of product offerings
+We plan to use our long-term relationships with our existing customers in order to cross-sell our products as well
+as to develop new customer relationships. Further, our research and development team has helped us develop
+several innovative new products, in line with our endeavour to focus on technological innovation and product
+development. We are currently exploring and testing the feasibility of such products. The success of these new
+products depends on our management’s ability to identify high growth potential opportunities and utilise our
+resources to develop these opportunities, which could have a significant impact on our results of operations.
+As a result, we are able to meet diverse, high-specification requirements of our customers, cater to a diverse range
+of customers, enhance our ability to attract new customers, improve our share of business from existing customers,
+reduce excessive dependence on individual products, and address different business cycles across sectors where
+our products are used.
+Conditions affecting the demand for end-use products manufactured using our machinery and equipment
+The machines manufactured and supplied by us are used in Automotive Industry, Aerospace Industry, Electronics
+and Electrical Components, Medical Equipment Manufacturing, Signage Industry, Renewable Energy Sector,
+Kitchenware Manufacturing, Heavy Machinery, Textile and furniture industry and Equipment, Advertising
+Industry etc.
+While stronger macro-economic conditions tend to result into higher demand for our machinery, weaker macro-
+economic conditions tend to result into lower demand. A sustained decline in the demand for products produced
+by our customers could prompt them to cut their production volumes, directly affecting the demand for our
+machinery and consequently adversely impacting our revenues.
+Competition
+We operate in a highly competitive environment in both in the Indian and overseas markets. The industry is highly
+  465
+fragmented, both domestically and globally. As per D&B Report, Jyoti CNC Automation Limited and Macpower
+CNC Machines Limited among others are key players in the Indian market. As a result, to remain competitive in
+the market we must, in addition, continuing to meet exacting quality standards, continuously strive to reduce our
+production and distribution costs and improve our operating efficiencies and innovate our products offering. If
+we fail to do so, it may have an adverse effect on our market share and results of operations. Many of our
+competitors may be larger than us and may benefit from greater economies of scale and operating efficiencies.
+There can be no assurance that we can continue to effectively compete with such manufacturers in the future, and
+failure to compete effectively may have an adverse effect on our business, financial condition, and results of
+operations. Moreover, the competitive nature of the manufacturing industry may result in lower prices for our
+products and decreased profit margins, which may materially adversely affect our revenue and profitability.
+Further, we have also categorised our products into four separate categories in order to ensure that we meet the
+requirements of various market segments, address price points, and adapt to changing market conditions.
+However, greater financial, marketing, technological and other resources available to certain of our competitors
+may enable them to commit larger amounts of capital in response to changing market conditions and develop new
+products and processes which may put us at a disadvantage. We may also face competition from new entrants in
+the market as well as aggressive pricing and marketing strategies by other manufacturers trying to gain market
+share.
+Key Performance Indicators and Non-GAAP Financial Measures
+In addition to our financial results determined in accordance with Ind AS, we consider and use those certain non-
+GAAP financial measures and key performance indicators that are presented below as supplemental measures to
+review and assess our operating performance. Our management does not consider these non-GAAP financial
+measures and key performance indicators in isolation or as an alternative to the Restated Consolidated Financial
+Information. We present these non-GAAP financial measures and key performance indicators because we believe
+they are useful to our Company in assessing and evaluating our operating performance, and for internal planning
+and forecasting purposes. We believe these non-GAAP financial measures and key performance indicators, when
+taken collectively with the Restated Consolidated Financial Information, prepared in accordance with Ind AS,
+may be helpful to investors as an additional tool to evaluate our ongoing operating results and trends and to
+compare our financial results to prior periods.
+Non-GAAP financial information is not recognized under Ind AS and do not have standardized meanings
+prescribed by Ind AS. In addition, non-GAAP financial measures and key performance indicators used by us may
+differ from similarly titled non-GAAP measures used by other companies. The principal limitation of these non-
+GAAP financial m [...truncated]
+
+===== OUTSTANDING LITIGATION AND MATERIAL DEVELOPMENTS =====
+OUTSTANDING LITIGATION AND MATERIAL DEVELOPMENTS
+  Except as disclosed in this section, there are no outstanding (i) criminal proceedings; (ii) actions taken by
+  regulatory or statutory authorities;(iii) any other pending litigation/arbitration proceeding which has been
+  determined to be material pursuant to the Materiality Policy (as disclosed herein below); (iv) claims
+  related to direct and indirect tax matters (disclosed in a consolidated manner, giving details of the number
+  of cases and total amount involved in such cases) each involving our Company, Directors, Promoters and
+  Subsidiary (collectively, the “Relevant Parties”). Further, except as disclosed in this section, there are (a)
+  no disciplinary actions (including penalties imposed) initiated by SEBI or the stock exchanges against our
+  Promoters in the last five Fiscals immediately preceding the date of this Red Herring Prospectus, including
+  any outstanding action; or (b) no criminal proceedings involving our KMPs or SMPs or (c) no actions by
+  regulatory and statutory authorities against such KMP or SMP, or (d) no pending litigation involving our
+  Group Companies which may have a material impact on our Company in the opinion of our Board.
+  For the purposes of point (iii) above, pursuant to the Materiality Policy adopted by our Board of Directors
+  on September 17, 2025, any pending litigation involving the Relevant Parties, has been considered
+  ‘material’ and accordingly, disclosed in this Red Herring Prospectus where:
+ (i)  Monetary threshold: The monetary amount of claim or amount involved by or against the Relevant
+  Parties in any such pending proceeding exceeds (a) 2% of the turnover of our Company, as per the
+  latest annual Restated Consolidated Financial Information of our Company, as disclosed in the Issue
+  Document i.e., ₹65.83 million; or (b) 2% of net worth of our Company, as per the latest annual
+  Restated Consolidated Financial Information of our Company, except in case the arithmetic value of
+  the net worth is negative, as disclosed in the Issue Document i.e., ₹13.80 million; or (c) 5% of the
+  average of absolute value of profit or loss after tax of our Company, as per the last three annual
+  Restated Consolidated Financial Information of our Company i.e., ₹6.19 million, as disclosed in the
+  Issue Document, whichever is lower. Accordingly, the Materiality Threshold for disclosures under
+  this section, being the lowest of the thresholds mentioned in points (a), (b) and (c) above, is ₹6.19
+  million.
+(ii)  Subjective threshold: Where monetary liability is not determinable or quantifiable for any other
+  outstanding proceeding, or which does not fulfil the financial threshold specified in (i) above, but the
+  outcome of any such pending proceeding may have a material adverse effect on the financial position,
+  business, operations, performance, prospects or reputation of the Company in the opinion of the
+  Board.
+(iii)  Litigations where the decision in one litigation is likely to affect the decision in similar litigations,
+  and the aggregate monetary claim amount in all such litigation / arbitration proceedings is equal to
+  or in excess of threshold set forth above even though the amount involved in an individual litigation
+  may not exceed the materiality threshold set forth in (i) above.
+  There are no findings/observations of any of the inspections by SEBI or any other regulator involving our
+  Company which are material, and which need to be disclosed or non-disclosure of which may have bearing
+  on the investment decision, other than the ones which have already disclosed in the Issue Document.
+  Further, any outstanding civil litigations/ arbitration proceedings involving the Relevant Parties wherein
+  the monetary impact is not quantifiable or does not exceed the threshold shall be considered ‘material’
+  and shall be disclosed in the Issue Documents, if the outcome of such litigation could have a material
+  adverse effect on the business, performance, prospects, operations, financial position or reputation of the
+  Company.
+  For the purposes of the above, pre-litigation notices received by the Relevant Parties from third parties
+  (excluding those notices and show cause notices issued by governmental, statutory, regulatory, judicial,
+  quasi-judicial or taxation authorities or notices threatening criminal action or first information reports or
+  notices disclosed below) shall, in any event, not be considered as litigation until such time that Relevant
+  Parties are impleaded as defendants or respondents in litigation proceedings before any judicial/arbitral
+  forum or governmental authority. Further, first information reports (whether cognizance has been taken
+  or not) filed against the Relevant Parties, KMPs or SMPs shall be disclosed in this Red Herring Prospectus.
+  492
+Except as stated in this section, there are no outstanding material dues to creditors of our Company.
+Further in terms of the Materiality Policy and for identification of material creditors, a creditor of the
+Company shall be considered to be “material” for the purpose of disclosure in the Issue Documents, if the
+outstanding dues to such creditor exceeds of 5% of the total trade payables of our Company, as at the end
+of the latest financial period covered in the Restated Consolidated Financial Information as disclosed in
+this Red Herring Prospectus (“Material Creditors”). Accordingly, as on June 30, 2026, any outstanding
+dues exceeding ₹23.78 million have been considered as material outstanding dues for the purposes of
+identification of material creditors and related information in this section. For outstanding dues to any
+party which is a micro, small or medium enterprise (“MSME”), the disclosure will be based on
+information available with the Company regarding the status of the creditor as defined under Micro, Small
+and Medium Enterprises Development Act, 2006, as amended read with the rules and notifications
+the [...truncated]
+
+===== OFFER STRUCTURE =====
+ISSUE STRUCTURE
+The Issue is being made through the Book Building Process. The Issue of 6,396,000 Equity Shares of face value
+of ₹10 each, for cash, at an Issue Price of ₹ [●] per Equity Share (including a premium of ₹ [●] per Equity Share),
+aggregating to ₹ [●] million. The Issue will constitute [●] % of the post-Issue paid-up Equity Share capital of our
+Company. The Issue comprises Employee Reservation Portion of up to 120,000 Equity Shares of face value of
+₹10 each and a Net Issue of [●] Equity Shares of face value of ₹10 each. The Employee Reservation Portion*
+shall not exceed 5% of our post-Issue paid-up Equity Share capital. The Issue and Net-Issue shall constitute [●]%
+and [●]% respectively of the post-Issue paid-up Equity Share capital of our Company.
+In terms of rule 19(2)(b) of the SCRR, the Issue is being made through the Book Building Process, in compliance
+with regulation 6(1) and regulation 31 of the SEBI ICDR Regulations:
+*A discount on the Issue Price (equivalent of ₹ [●] per Equity Share) may be offered to Eligible Employees bidding
+in the Employee Reservation Portion in accordance with the SEBI ICDR Regulations and details of which will be
+announced at least two Working Days prior to the Bid/ Issue Opening Date
+  Particulars  QIBs(1)  Eligible Employees  Non-Institutional  Retail Individual
+  Bidders/ Investors  Bidders/ Investors
+ Number  of  Not more than [●]  Up  to  120,000  Not less than [●]  Not less than [●]
+ Equity Shares  Equity Shares of  Equity Shares of face  Equity Shares of face  Equity Shares of
+ available  for  face value of ₹10  value of ₹10 each  value of ₹10 each  face value of ₹10
+ Allotment/  each  available  for  each available for
+ allocation*(2)  allocation or Net  allocation or Net
+  Issue less allocation  Issue less allocation
+  to QIB Bidders and  to QIB Bidders and
+  Retail  Individual  Non-Institutional
+  Bidders  Bidders
+ Percentage of  Not more than 50%  [●]% of the post-  Not less than 15% of  Not less than 35%
+ Issue  size  of the Net Issue  Issue paid-up Equity  the Net Issue or the  of the Net Issue or
+ available  for  shall be available  Share capital of our  Net  Issue  less  the Net Issue less
+ Allotment/  for allocation to  Company  allocation to QIBs  allocation to QIB
+ allocation  QIB Bidders.  and Retail Individual  Bidders and Non-
+  Bidders will be  Institutional
+  However, up to 5%  available  for  Bidders
+  of the Net QIB  allocation, subject to
+  Portion (excluding  the following:
+  the Anchor Investor
+  Portion) shall be  (i)  one-third of the
+  available  for  Non-
+  allocation  Institutional
+  proportionately to  Portion will be
+  Mutual Funds only.  available for
+  Mutual  Funds  allocation to
+  participating in the  Bidders with
+  Mutual  Fund  an application
+  Portion will also be  size of more
+  eligible  for  than ₹ 0.20
+  allocation in the  million and up
+  remaining Net QIB  to  ₹1.00
+  Portion (excluding  million; and
+  the Anchor Investor
+  Portion).  The  (ii)  two-third of the
+  unsubscribed  Non-
+  portion  in  the  Institutional
+  Mutual  Fund  Portion will be
+  Portion will be  available for
+  added to the Net  allocation to
+  QIB Portion.  Bidders with
+  an application
+  521
+  Particulars  QIBs(1)  Eligible Employees  Non-Institutional  Retail Individual
+  Bidders/ Investors  Bidders/ Investors
+  size of more
+  than  ₹1.00
+  million.
+  Under-subscription
+  in either of these two
+  sub-categories of the
+  Non-Institutional
+  Portion may be
+  allocated to Bidders
+  in the other sub-
+  category of the Non-
+  Institutional Portion
+  in accordance with
+  the SEBI ICDR
+  Regulations, subject
+  to valid Bids being
+  received at or above
+  the Issue Price.
+Basis  of  Proportionate  as  Proportionate; unless  The allotment to  Allotment to each
+Allotment/  follows (excluding  the  Employee  each  Non-  Retail Individual
+allocation  if  the Anchor Investor  Reservation Portion  Institutional Bidder  Bidder shall not be
+respective  Portion):  is undersubscribed,  shall not be less than  less  than  the
+category  is  the  value  of  the  minimum  minimum Bid Lot,
+oversubscribed*  (a) up to [●] Equity  allocation to an  application  size,  subject  to
+  Shares of face  Eligible Employee  subject  to  availability  of
+  value of ₹10  shall not exceed  availability of Equity  Equity Shares in the
+  each shall be  ₹0.20 million (net of  Shares in the Non-  Retail Portion and
+  available  for  Employee Discount,  Institutional  the  remaining
+  allocation on a  if any). In the event  Portion, and the  available  Equity
+  proportionate  of undersubscription  remainder, if any,  Shares if any, shall
+  basis to Mutual  in the Employee  shall be Allotted on a  be Allotted on a
+  Funds  only;  Reservation Portion,  proportionate basis,  proportionate basis.
+  and  the  unsubscribed  in accordance with  For details, please
+  portion may be  the  conditions  see,  “Issue
+  allocated,  on  a  specified in the SEBI  Procedure”  on
+  (b) [●]  Equity  proportionate basis,  ICDR Regulations,  page 527.
+  Shares  face  to  Eligible  subject  to  the
+  value of ₹10  Employees Bidding  following:
+  each shall be  in the Employee
+  Allotted on a  Reservation Portion  (i)  one-third of the
+  proportionate  for value exceeding  Non-
+  basis to all  ₹0.20 million (net of  Institutional
+  QIBs,  Employee Discount,  Portion will be
+  including  if any), subject to  available for
+  Mutual Funds  total Allotment to an  allocation to
+  receiving  Eligible Employee  Bidders with
+  allocation  as  not exceeding ₹0.50  an application
+  per (a) above.  million  (net  of  size of more
+  Employee Discount,  than  ₹0.20
+  Up to 60% of the  if any)#  million and up
+  QIB Portion (of up  to  ₹1.00
+  to  [●]  Equity  million; and
+  Shares of face value
+  of ₹10 each) may  (ii)  two-third of the
+  be allocated on a  Non-
+  discretionary basis  Institutional
+  to Anchor Investors  Portion will be
+  522
+  Particulars  QIBs(1)  Eligible Employees  Non-Institutional  Retail Individual
+  Bidders/ Investors  Bidders/ Investors
+  of which 40% of  available for
+  the Anchor Investor  allocation to
+  Portion shall be  Bidders with
+  available  for  an application
+  allocation  as  size of more
+  follows, (i) 33.33%  than  ₹1.00
+  shall be available  million.
+  for allocation to
+  domestic Mutual  Under-subscription
+  Funds, and (ii)  in either of these two
+  6.67% for life  sub-categories of the
+  insurance  Non-Institutional
+  companies  and  Portion may be
+  pension  funds,  allocated to Bidders
+  subject to valid  in the other sub-
+  Bids being received  category of the Non-
+  from  domestic  Institutional Portion
+  Mutual Funds, life  in accordance with
+  insurance  the SEBI ICDR
+  companies  and  Regulations, subject
+  pension funds at or  to valid Bids being
+  above the Anchor  received at or above
+  Investor Allocation  the Issue Price.
+  Price. In the event
+  of  under-
+  subscription in (ii)
+  above,  the
+  allocation may be
+  made to do [...truncated]

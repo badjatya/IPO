@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-02",
+ "session": "PM",
+ "headline": "Swara anchors strong (SBI MF ₹90 Cr) but GMP ~0 — skip for listing gains; Matangi closes tomorrow, GMP ₹35 (20%) firm",
+ "ipos": {
+  "matangi-rubber": {
+   "best_category": "Retail",
+   "category_note": "Closes 3 Dec; GMP rising ₹21.5 → ₹35 since 25 Nov (~20%). No live subscription (NSE blocked). Retail preferred; JK Tyre dependence."
+  },
+  "swara-baby-products": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid for listing gains",
+   "best_category": null,
+   "category_note": "GMP falling to ₹0.5 (~0.5%) — no listing gain. Anchors strong (₹239.6 Cr, SBI Multicap ₹89.9 Cr), so only for long-term holders."
+  },
+  "monomark-engineering": {
+   "best_category": "Retail",
+   "category_note": "Closes 4 Dec. GMP ₹18 (~28%) but falling from ₹24 peak — apply only if you'd hold. Anchors average (₹52.6 Cr, small funds). No subscription data."
+  },
+  "tmc-transformers": {
+   "category_note": "GMP halved ₹55 → ₹27 since 1 Dec (~4%) — weak for ~47x P/E. Opens 4 Dec."
+  },
+  "integris-medtech": {
+   "category_note": "GMP falling ₹60 → ₹15 since 30 Nov (~3%). Opens 4 Dec; analysis pending (no RHP link)."
+  },
+  "gujarat-victory-forging": {
+   "category_note": "Opens 7 Dec at ₹152 (~20.6x FY26 EPS vs 27.5x peer); FY26 operating cash flow negative, ~65% OFS."
+  },
+  "mehta-hitech": {
+   "category_note": "Opens 8 Dec; price band not announced."
+  },
+  "foodlink-f-and-b-holdings": {
+   "category_note": "Lists 3 Dec; GMP only ₹1 (~0.5%) — flat listing expected."
+  }
+ },
+ "notes": [
+  "NSE blocked by proxy: no live subscription for open IPOs; anchor books for Swara and Monomark came from web search (not exchange filings).",
+  "Gujarat Victory Forging and Mehta Hitech analysed from RHP; Mehta band not out."
+ ]
+}

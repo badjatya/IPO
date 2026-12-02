@@ -1,0 +1,24 @@
+{
+  "name": "Mehta Hitech Industries Limited",
+  "source": "rhp",
+  "analysed": "2026-12-02",
+  "verdict": "neutral",
+  "verdict_text": "Neutral (price band awaited)",
+  "summary": "Ahmedabad maker of CO2/fiber laser machines, CNC routers and digital printers plus consumables; 100% fresh issue of 63.96 lakh shares for a Sanand plant and working capital.",
+  "financials": "FY26 revenue ₹329.15 Cr (+28.5%), EBITDA margin 6.0% (11.5% in FY25), PAT ₹11.98 Cr (down 35%), ROE 21.7%; Q1 FY27 operating cash flow -₹3.47 Cr.",
+  "quota": "QIB not more than 50% · NII not less than 15% (sNII one-third, bNII two-thirds) · Retail not less than 35% (RHP Issue Structure); employee reservation up to 1,20,000 shares",
+  "positives": [
+    "Revenue ₹195 Cr to ₹329 Cr in two years; top 10 customers only 16% of FY26 revenue",
+    "Fresh issue only: ₹75 Cr to a Sanand plant and ₹30 Cr to working capital, with recurring consumables sales"
+  ],
+  "red_flags": [
+    "FY26 EBITDA margin halved to 6.0% and PAT fell about 35%; operating cash flow negative in FY25 and Q1 FY27",
+    "All units on leased land (most leases under a year), all in Gujarat; Sanand project not bank-appraised",
+    "Placements at ₹190 per share shortly before the IPO; promoters hold 92.78%"
+  ],
+  "anchor": "Pending — anchor bidding not yet held",
+  "anchor_grade": "pending",
+  "ai_model": "claude-sonnet-5-5",
+  "ai_prompt_version": "1",
+  "ai_written_at": "2026-12-02T14:00:00Z"
+}
