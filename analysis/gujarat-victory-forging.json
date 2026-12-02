@@ -1,0 +1,17 @@
+{
+  "name": "Gujarat Victory Forgings Limited",
+  "source": "web",
+  "analysed": "2026-12-02",
+  "verdict": "pending",
+  "verdict_text": "Analysis pending",
+  "summary": "Processes and recycles non-ferrous (mainly copper) scrap into metal products for power infrastructure, EV/auto, construction and renewable sectors; incorporated 1990.",
+  "financials": "FY25 PAT ₹20.38 Cr vs ₹9.31 Cr in FY24 (web); other figures not found.",
+  "quota": "Not found (RHP not read); fresh issue up to 0.65 crore shares plus OFS up to 1.32 crore shares by the promoter",
+  "positives": ["PAT more than doubled in FY25 (web)", "Proceeds fund copper-cathode capacity and debt repayment"],
+  "red_flags": ["Analysis pending — RHP not read; price band and lot not announced", "About two-thirds of the issue is promoter OFS"],
+  "anchor": "Pending — anchor bidding not yet held",
+  "anchor_grade": "pending",
+  "ai_model": "claude-sonnet-5-5",
+  "ai_prompt_version": "1",
+  "ai_written_at": "2026-12-02T03:50:00Z"
+}

@@ -1,0 +1,10 @@
+{"date":"2026-12-02","session":"AM",
+ "headline":"Swara GMP down to ₹1 as it opens — skip; Monomark GMP slipping (₹24 → ₹15); Matangi GMP ₹34 still firm",
+ "ipos":{
+  "matangi-rubber":{"best_category":"Retail","category_note":"Closes 3 Dec; GMP firm at ₹34 (~20%). No live subscription (NSE blocked) — recheck at close. Retail preferred; JK Tyre concentration."},
+  "monomark-engineering":{"best_category":"Retail","category_note":"Opens today, closes 4 Dec. GMP falling since 25 Nov (peak ₹24, now ₹15, ~23%) — apply only if you'd hold. No subscription data yet."},
+  "swara-baby-products":{"verdict":"avoid","verdict_text":"Avoid for listing gains","best_category":null,"category_note":"GMP only ₹1 (~0.9%) and falling — no listing gain; only for long-term holders who accept customer concentration."},
+  "integris-medtech":{"category_note":"GMP falling ₹60 → ₹22 since 30 Nov. Opens 4 Dec; analysis pending (no RHP link)."},
+  "tmc-transformers":{"category_note":"GMP halved ₹55 → ₹25 since 1 Dec (~4%) — weak for ~47x P/E. Opens 4 Dec."},
+  "gujarat-victory-forging":{"category_note":"Opens 7 Dec; price band not announced."}},
+ "notes":["NSE blocked by proxy: no live subscription for Matangi/Monomark/Swara and no anchor data (anchor books for Monomark and Swara not findable on the web; left pending).","Gujarat Victory Forging card is a web stub (RHP not read)."]}
