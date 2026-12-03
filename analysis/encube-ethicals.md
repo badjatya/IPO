@@ -28,7 +28,8 @@ FY26 EPS ₹14.36 → ~45.8x at ₹657. Peers (RHP): Rubicon 120.9x, Glenmark 56
 None for the company — pure OFS; money goes to sellers.
 
 ## Anchor book
-**Pending** — anchor bidding 2 Dec 2026. Lock-in 50% 30 days, 50% 90 days.
+Total ₹846.6 Cr from 86 anchors at ₹657 (anchor day 2 Dec 2026; per NewsBytes, single source, not verified against the exchange filing). Names reported: SBI Balanced Hybrid Fund, Magnum Equity Ex-Top 100 Long Short Fund. Grade: **Strong** (large book, SBI MF). Lock-in: 50% 30 days, 50% 90 days.
+
 
 ## Red flags
 100% OFS incl. PE exit; ~71% of H1 revenue US-linked (tariff, price erosion, USFDA risk); receivables up ~35% in six months with negative H1 cash flow; top customers 12.6% and 8.7%; related-party links (Confira, leased premises).

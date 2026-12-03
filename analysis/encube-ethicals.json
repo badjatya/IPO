@@ -7,10 +7,18 @@
   "summary": "Topical and transdermal pharma maker (US generics, CDMO, Soframycin brand in India) with plants in Goa and Indore; US is ~71% of H1 FY27 revenue.",
   "financials": "FY26 revenue ₹1,848.7 Cr (+37%), EBITDA ~35.9%, PAT ₹436.7 Cr (23.6%); RoNW 25.2%, debt ~₹213 Cr. ~46x FY26 EPS of ₹14.36 at ₹657.",
   "quota": "QIB ≤50% · NII ≥15% (sNII 1/3, bNII 2/3) · Retail ≥35% (RHP Offer Structure); 100% OFS of ₹2,830 Cr",
-  "positives": ["Revenue +37% and PAT ~2.8x over FY24–26 with ~36% EBITDA margin and low debt", "Second-largest US topical generics player by volume; 54 ANDAs, clean USFDA record at Goa plant", "ROCE 32% and RoNW 25% in FY26"],
-  "red_flags": ["100% OFS (₹1,830 Cr promoter, ₹1,000 Cr Quadria): company gets nothing; ~46x P/E", "~71% of H1 FY27 revenue is US-linked; receivables up ~35% in six months and H1 operating cash flow was negative", "Top two customers 21% of FY26 revenue; related-party leases and supply arrangements with promoter group"],
-  "anchor": "Pending — anchor bidding on 2 Dec 2026",
-  "anchor_grade": "pending",
+  "positives": [
+    "Revenue +37% and PAT ~2.8x over FY24–26 with ~36% EBITDA margin and low debt",
+    "Second-largest US topical generics player by volume; 54 ANDAs, clean USFDA record at Goa plant",
+    "ROCE 32% and RoNW 25% in FY26"
+  ],
+  "red_flags": [
+    "100% OFS (₹1,830 Cr promoter, ₹1,000 Cr Quadria): company gets nothing; ~46x P/E",
+    "~71% of H1 FY27 revenue is US-linked; receivables up ~35% in six months and H1 operating cash flow was negative",
+    "Top two customers 21% of FY26 revenue; related-party leases and supply arrangements with promoter group"
+  ],
+  "anchor": "₹846.6 Cr from 86 anchors at ₹657 (2 Dec; incl. SBI Balanced Hybrid, Magnum Equity Ex-Top 100 LS) — single news source; 50% locked 30 days, 50% 90 days",
+  "anchor_grade": "strong",
   "ai_model": "claude-sonnet-5-5",
   "ai_prompt_version": "1",
   "ai_written_at": "2026-12-01T04:10:00Z"
