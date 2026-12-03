@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-03",
+ "session": "PM",
+ "headline": "Matangi closed today: web reports show ~200x+ subscribed, GMP ₹40 (23%) rising; Swara and Monomark GMP falling",
+ "ipos": {
+  "matangi-rubber": {
+   "best_category": "Retail",
+   "category_note": "Bids closed. Web reports (not NSE) say ~200x+ overall, retail ~116x, NII ~527x, QIB ~143-166x; GMP rising ₹27 → ₹40. Allotment 4 Dec; retail odds low, 1 lot per family PAN."
+  },
+  "monomark-engineering": {
+   "best_category": "Retail",
+   "category_note": "Closes 4 Dec. GMP ₹18 (~28%) but falling from ₹24 since 26 Nov — apply only if you'd hold. No subscription data."
+  },
+  "swara-baby-products": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid for listing gains",
+   "best_category": null,
+   "category_note": "GMP ₹0.5 (0.45%), falling since 27 Nov — no listing gain. Closes 4 Dec; only for long-term holders."
+  },
+  "encube-ethicals": {
+   "best_category": "Retail",
+   "category_note": "Open, closes 7 Dec. GMP rising ₹161 → ₹203 (~31%) but ~46x P/E — listing gains only. No subscription data."
+  },
+  "integris-medtech": {
+   "category_note": "GMP falling ₹60 → ₹34 since 30 Nov (~7%). Opens 4 Dec; analysis pending."
+  },
+  "foodlink-f-and-b-holdings": {
+   "category_note": "Listed today; GMP had been only ~₹1.5 (0.8%)."
+  },
+  "milestone-gears": {
+   "verdict": "pending",
+   "verdict_text": "Analysis pending",
+   "category_note": "Opens 8 Dec; GMP ₹20 (9%) at ~60x P/E. Analysis pending."
+  }
+ },
+ "notes": [
+  "NSE blocked by proxy: no live subscription or odds; Matangi subscription is from web reports (HDFC Sky, ScanX) and varies by source.",
+  "Foodlink listing prices not found yet; outcome not recorded (no NSE symbol) — record with outcomes --set once found."
+ ]
+}
