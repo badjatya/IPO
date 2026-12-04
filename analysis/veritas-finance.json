@@ -1,0 +1,17 @@
+{
+ "name": "Veritas Finance",
+ "source": "web",
+ "analysed": "2026-12-04",
+ "verdict": "pending",
+ "verdict_text": "Analysis pending",
+ "summary": "Non-deposit-taking NBFC lending small-business loans to MSMEs and the self-employed, >94% secured; AUM ~₹10,547 Cr (30 Sep 2026); ₹1,183.57 Cr IPO = ₹900 Cr fresh + ₹283.57 Cr OFS for onward lending.",
+ "financials": "FY26 revenue ~₹1,844 Cr, PAT ~₹330 Cr (web; RHP not read)",
+ "quota": "not found",
+ "positives": [],
+ "red_flags": [],
+ "anchor": "Pending — anchor bidding not yet held",
+ "anchor_grade": "pending",
+ "ai_model": "claude-sonnet-5-5",
+ "ai_prompt_version": "1",
+ "ai_written_at": "2026-12-04T13:45:00Z"
+}

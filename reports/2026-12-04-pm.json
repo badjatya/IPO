@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-04",
+ "session": "PM",
+ "headline": "Monomark closed ~140x (Retail ~87x), GMP ₹20 (31%); Swara ~0.7x, GMP ~0 — avoid; Encube GMP up to ₹215",
+ "ipos": {
+  "monomark-engineering": {
+   "best_category": "Retail",
+   "category_note": "Bids closed: ~139.8x overall (QIB 133x, NII 271x, Retail ~87x) per web. GMP ₹20 (~31%), steady. Retail odds very low — 1 lot per family PAN; allotment 7 Dec."
+  },
+  "swara-baby-products": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid for listing gains",
+   "best_category": null,
+   "category_note": "Bids closed undersubscribed: ~0.70x overall (QIB 1.69x, Retail 0.30x, NII 0.33x) per web; GMP ₹0.5 and falling since 27 Nov — no listing gain expected."
+  },
+  "encube-ethicals": {
+   "best_category": "Retail",
+   "category_note": "Closes 7 Dec. GMP rising ₹161 → ₹215 (~33%) but ~46x P/E — listing gains only. No subscription data (NSE blocked)."
+  },
+  "integris-medtech": {
+   "verdict": "pending",
+   "verdict_text": "Analysis pending",
+   "category_note": "Opened today, closes 8 Dec. GMP ₹15 (~3%), falling from ₹60 since 30 Nov — weak. Anchors ₹500.67 Cr; RHP analysis still pending."
+  },
+  "travelstack-tech": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid for listing gains",
+   "best_category": null,
+   "category_note": "Opened today, closes 8 Dec. GMP ₹2.5 (~1.4%) at ~59x P/E and mostly OFS — no listing gain expected."
+  },
+  "tmc-transformers": {
+   "best_category": "Retail",
+   "category_note": "Opened today, closes 8 Dec. GMP ₹29 (~4.5%), falling from ₹55 since 1 Dec at ~47x P/E — weak cushion; apply only if you'd hold. Anchor book not found."
+  },
+  "milestone-gears": {
+   "category_note": "Opens 8 Dec. GMP falling ₹20 → ₹13 (~6%) at ~60x P/E; analysis pending."
+  },
+  "matangi-rubber": {
+   "best_category": "Retail",
+   "category_note": "Bids closed (~218x). Allotment today; GMP ₹30 (~17%). Lists 8 Dec."
+  }
+ },
+ "notes": [
+  "NSE blocked by proxy: no live subscription or odds; Monomark/Swara final subscription from web reports and varies by source (Swara figure was taken at 5:08 PM).",
+  "Integris anchor ₹500.67 Cr and Travelstack ₹298 Cr (HDFC MF ~₹75 Cr) from web; TMC anchor not found. Veritas card is a web stub."
+ ]
+}

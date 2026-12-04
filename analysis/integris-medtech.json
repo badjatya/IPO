@@ -1,7 +1,7 @@
 {
  "ai_model": "claude-sonnet-5-5",
  "ai_prompt_version": "1",
- "ai_written_at": "2026-11-20T13:45:00Z",
+ "ai_written_at": "2026-12-04T13:45:00Z",
  "analysed": "2026-11-20",
  "source": "web",
  "verdict": "pending",
@@ -9,7 +9,7 @@
  "quota": "not found",
  "positives": [],
  "red_flags": [],
- "anchor": "Pending — anchor bidding not yet held",
+ "anchor": "Raised ~₹500.67 Cr from anchor investors (4 Dec 2026 filing); investor names not found yet. Lock-in 50% 30 days, 50% 90 days.",
  "anchor_grade": "pending",
  "name": "Integris Medtech",
  "summary": "Everstone-backed medical devices maker (cardiovascular devices, clinical diagnostics, scientific lab solutions) with plants in India, Germany and the Netherlands; fresh issue cut to ₹600 Cr (~₹510 Cr for debt repayment) plus a reduced OFS.",

@@ -32,7 +32,7 @@ RHP says no comparable listed peers. Derived: about 57-61x FY26 EPS (tax-aided),
 Fresh ₹200 Cr: working capital ₹108 Cr, debt repayment ₹36 Cr, general corporate (cap 25%). OFS proceeds go to sellers.
 
 ## Anchor book
-**Pending**. Anchor bidding 3 Dec 2026. Lock-in 50% 30 days, 50% 90 days.
+Anchor round ₹298 Cr (3 Dec 2026); HDFC MF ~₹75 Cr (>25%). Other names not found. Grade: **Average**. Lock-in 50% 30 days, 50% 90 days.
 
 ## Red flags
 - OFS ~70% of issue; promoters and PE funds cashing out.
