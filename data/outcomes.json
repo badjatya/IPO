@@ -496,5 +496,33 @@
   "subscription_source": null,
   "price_source": "manual",
   "recorded_at": "2026-11-27T19:09+05:30"
+ },
+ "foodlink-f-and-b-holdings": {
+  "name": "Foodlink F&B Holdings",
+  "symbol": null,
+  "listing_date": "2026-12-03",
+  "issue_price": 191.0,
+  "listing_price": 192.0,
+  "day_close": null,
+  "day_high": null,
+  "day_low": null,
+  "listing_gain_pct": 0.52,
+  "close_gain_pct": null,
+  "gmp_eve": 1.0,
+  "gmp_eve_pct": 0.52,
+  "gmp_eve_snapshot": "2026-12-02T19:08+05:30",
+  "gmp_eve_updated": "2-Dec 17:02",
+  "gmp_miss_pts": 0.0,
+  "verdict": "avoid",
+  "verdict_text": "Avoid for listing gains",
+  "best_category": null,
+  "verdict_report": "2026-11-30-am.json",
+  "anchor_grade": "average",
+  "pe": 34.29,
+  "size_cr": 360.76,
+  "subscription": {},
+  "subscription_source": null,
+  "price_source": "manual",
+  "recorded_at": "2026-12-04T09:08+05:30"
  }
 }

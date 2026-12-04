@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-04",
+ "session": "AM",
+ "headline": "Swara and Monomark close today — Swara GMP ~0 (avoid), Monomark GMP ₹18 (~28%) but easing; Encube GMP rising to ₹204",
+ "ipos": {
+  "swara-baby-products": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid for listing gains",
+   "best_category": null,
+   "category_note": "Closes today. GMP ₹0.5 (0.45%), falling since 27 Nov; web reports show only ~0.2x subscribed on day 2. No listing gain expected — skip."
+  },
+  "monomark-engineering": {
+   "best_category": "Retail",
+   "category_note": "Closes today. GMP ₹18 (~28%) but down from ₹24 since 26 Nov — apply only if you'd hold. No subscription data (NSE blocked)."
+  },
+  "encube-ethicals": {
+   "best_category": "Retail",
+   "category_note": "Closes 7 Dec. GMP rising ₹161 → ₹204 (~31%) but ~46x P/E — listing gains only. No subscription data."
+  },
+  "integris-medtech": {
+   "verdict": "pending",
+   "verdict_text": "Analysis pending",
+   "category_note": "Opened today, closes 8 Dec. GMP ₹26 (~5.5%), falling from ₹60 since 30 Nov. RHP not available; analysis and anchor book pending."
+  },
+  "tmc-transformers": {
+   "best_category": "Retail",
+   "category_note": "Opened today, closes 8 Dec. GMP ₹35 (~5.5%) at ~47x P/E, down from ₹55 since 1 Dec — weak cushion. Anchor book not found yet."
+  },
+  "travelstack-tech": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid for listing gains",
+   "best_category": null,
+   "category_note": "Opened today, closes 8 Dec. GMP ₹2 (~1%) at ~59x P/E and mostly OFS — no listing gain expected. Anchor book not found yet."
+  },
+  "matangi-rubber": {
+   "best_category": "Retail",
+   "category_note": "Bids closed. Final ~218x overall per web reports (NII ~527x). GMP ₹30 (~17%), off its ₹35 peak. Allotment today; retail odds low, 1 lot per family PAN. Lists 8 Dec."
+  },
+  "foodlink-f-and-b-holdings": {
+   "category_note": "Listed 3 Dec at ₹192 vs ₹191 issue price (+0.5%); GMP had been ~₹1.5."
+  }
+ },
+ "notes": [
+  "NSE blocked by proxy: no live subscription or odds; Swara day-2 and Matangi final subscription are from web reports and vary by source.",
+  "Anchor books for Integris, TMC and Travelstack not found on the web yet; left pending. Integris RHP not retrievable (SEBI 404), so its analysis is still pending.",
+  "Foodlink: listing price ₹192 recorded from web; day-1 close not found."
+ ]
+}
