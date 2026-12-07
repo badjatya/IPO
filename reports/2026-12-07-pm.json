@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-07",
+ "session": "PM",
+ "headline": "Encube closed ~82x (QIB 226x, Retail ~7.9x), GMP ₹234 (~36%) — listing gains only; Integris/Travelstack/TMC weak so far",
+ "ipos": {
+  "encube-ethicals": {
+   "best_category": "Retail",
+   "category_note": "Closed ~82x per web (QIB 226x, NII ~63-66x, Retail ~7.9x); GMP rising ₹161 → ₹234 (~36%) but ~46x P/E — listing gains only. Retail is least subscribed. Allotment 8 Dec, lists 10 Dec."
+  },
+  "integris-medtech": {
+   "verdict": "listing_gains",
+   "verdict_text": "Weak — skip unless you'd hold",
+   "best_category": "Retail",
+   "category_note": "Closes 8 Dec. Day 2 0.23x (Retail 0.78x, QIB 0.01x per web). GMP falling since 30 Nov ₹60 → ₹7 (~1.5%) — no listing gain expected; skip. Anchors ₹500.67 Cr (ICICI Pru MF, Tata MF, IFC)."
+  },
+  "travelstack-tech": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid for listing gains",
+   "best_category": null,
+   "category_note": "Closes 8 Dec. Day 2 0.26x per web (NII 0.02x). GMP ~₹2.5 (~1.4%) at ~59x P/E and mostly OFS — no listing gain expected."
+  },
+  "tmc-transformers": {
+   "best_category": "Retail",
+   "category_note": "Closes 8 Dec. Day 2 ~0.5x (Retail 1.8x per web). GMP falling ₹55 → ₹27 (~4%) since 1 Dec at ~47x P/E — apply only if you'd hold. Anchors ₹246.6 Cr (Carnelian Small Cap largest), average quality."
+  },
+  "gujarat-victory-forging": {
+   "best_category": "Retail",
+   "category_note": "Opened today, closes 9 Dec; Day 1 ~0.63x per web. GMP falling since 3 Dec (peak ₹21) to ₹10 (~6.6%) — apply only if you'd hold. Anchors ₹84.4 Cr (Nippon Life AIF ₹25 Cr), average."
+  },
+  "milestone-gears": {
+   "category_note": "Opens 8 Dec. GMP falling ₹20 → ₹5 (~2%) at ~60x P/E — weak."
+  },
+  "incred-holdings": {
+   "category_note": "Opens 9 Dec. GMP falling ₹4 → ₹2.5 (~2%) — weak."
+  },
+  "swara-baby-products": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid for listing gains",
+   "best_category": null,
+   "category_note": "GMP ~₹1 (~1%) — no listing gain expected. Lists 9 Dec."
+  },
+  "monomark-engineering": {
+   "best_category": "Retail",
+   "category_note": "Closed ~140x; GMP ₹17 (~26%). Lists 9 Dec."
+  },
+  "matangi-rubber": {
+   "category_note": "GMP falling from peak ₹35 to ₹13 (~7.6%). Lists 8 Dec."
+  }
+ },
+ "notes": [
+  "NSE blocked (403): no live subscription/odds; subscription figures are from web search (intraday, may differ from final).",
+  "Atomberg price band not announced yet; OYO analysis pending (card from web)."
+ ]
+}

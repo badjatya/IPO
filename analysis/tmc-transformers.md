@@ -31,7 +31,7 @@ Peer table: not found (Basis of Offer Price empty in extract). Derived: about 45
 All to the company. Greenfield EHV plant at Halol ₹243.40 Cr (total ₹317.40 Cr); working capital ₹165.95 Cr; general corporate up to 25%. No debt repayment.
 
 ## Anchor book
-**Pending**. Anchor bidding 3 Dec 2026. Lock-in 50% 30 days, 50% 90 days.
+₹246.6 Cr raised from 25 anchors at the upper band (₹642); largest is Carnelian Small Cap Fund (₹30 Cr). Mostly small-cap funds/AIFs, full name list not found. Grade: **Average**. Lock-in: 50% 30 days (6 Jan 2027), 50% 90 days.
 
 ## Red flags
 - Top-10 customers 74.65% of FY26 and 96.71% of Q1 FY27 revenue; customer 1 alone 31.92% in Q1.

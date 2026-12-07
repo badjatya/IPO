@@ -7,10 +7,18 @@
   "summary": "Vadodara maker of oil-filled (up to 160 MVA/220 kV) and dry-type transformers and compact sub-stations, RDSO-certified for railway traction; ₹550 Cr IPO is 100% fresh, mainly for a ₹243 Cr EHV plant at Halol.",
   "financials": "FY26 revenue ₹417 Cr (+54%), EBITDA 32%, PAT ₹95.7 Cr; but operating cash flow -₹9.8 Cr and working-capital days 136.",
   "quota": "QIB ≥75% · NII ≤15% (sNII 1/3, bNII 2/3) · Retail ≤10% · employee ₹2 Cr",
-  "positives": ["Revenue +54% and EBITDA margin 32% in FY26; order book ₹1,064 Cr (~2.5x FY26 revenue)", "Only RDSO-certified maker across all 2x25 kV traction transformer classes (company-commissioned CRISIL report)", "100% fresh issue; proceeds stay in the company"],
-  "red_flags": ["Top-10 customers 97% of Q1 FY27 revenue; railways 88% of order book", "Negative operating cash flow in FY26 and Q1 FY27, receivables ₹165 Cr, debt rising", "~46x FY26 EPS, only ~7% above the ₹600 pre-IPO round of Jun 2026"],
-  "anchor": "Pending — anchor bidding 3 Dec 2026",
-  "anchor_grade": "pending",
+  "positives": [
+    "Revenue +54% and EBITDA margin 32% in FY26; order book ₹1,064 Cr (~2.5x FY26 revenue)",
+    "Only RDSO-certified maker across all 2x25 kV traction transformer classes (company-commissioned CRISIL report)",
+    "100% fresh issue; proceeds stay in the company"
+  ],
+  "red_flags": [
+    "Top-10 customers 97% of Q1 FY27 revenue; railways 88% of order book",
+    "Negative operating cash flow in FY26 and Q1 FY27, receivables ₹165 Cr, debt rising",
+    "~46x FY26 EPS, only ~7% above the ₹600 pre-IPO round of Jun 2026"
+  ],
+  "anchor": "₹246.6 Cr from 25 anchors at ₹642; largest Carnelian Small Cap Fund (₹30 Cr), mostly small-cap funds",
+  "anchor_grade": "average",
   "ai_model": "claude-sonnet-5-5",
   "ai_prompt_version": "1",
   "ai_written_at": "2026-12-01T13:45:00Z"

@@ -1,0 +1,22 @@
+{
+  "name": "PRISM (OYO parent, formerly Oravel Stays) Limited",
+  "source": "web",
+  "analysed": "2026-12-07",
+  "verdict": "pending",
+  "verdict_text": "Analysis pending",
+  "summary": "Parent of the OYO hotel and homes chain (rebranded from Oravel Stays in Sept 2025); ₹3,350 Cr 100% fresh issue, band ₹12–13, ~₹22,957 Cr market cap at the upper band (per web).",
+  "financials": "Not yet analysed from the RHP.",
+  "quota": "Not yet analysed from the RHP.",
+  "positives": [
+    "Large recognised consumer brand; fresh issue only, no OFS (per web)"
+  ],
+  "red_flags": [
+    "75% of proceeds (₹2,512.5 Cr) repay borrowings of Oravel Stays Singapore, not growth capex (per web)",
+    "Pending Zostel Hospitality appeal that could require transfer of up to 7% equity (per web)"
+  ],
+  "anchor": "Pending — anchor bidding 10 Dec 2026",
+  "anchor_grade": "pending",
+  "ai_model": "claude-sonnet-5-5",
+  "ai_prompt_version": "1",
+  "ai_written_at": "2026-12-07T13:45:00Z"
+}

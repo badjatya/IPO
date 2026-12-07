@@ -41,7 +41,7 @@ Growth is fast but earnings quality is weak: FY26 PAT ₹49.92 Cr vs operating c
 Fresh issue: ₹32.92 Cr cathode capacity expansion at Unit III; ₹40.00 Cr debt repayment/prepayment (penalty risk); balance general corporate purposes (cap 25%). OFS money goes to the promoter.
 
 ## Anchor book
-**Pending** - anchor allocation not searched or confirmed. Lock-in 50% 30 days, 50% 90 days.
+₹84.36 Cr raised from 6-7 anchors at ₹152 (55.5 lakh shares, ~30% of issue); largest is Nippon Life India AIF (₹25 Cr). Other names not found. Grade: **Average**. Lock-in: 50% 30 days, 50% 90 days.
 
 ## Red flags
 - FY26 operating cash flow -₹32.81 Cr vs PAT ₹49.92 Cr; receivables tripled and stay high.
