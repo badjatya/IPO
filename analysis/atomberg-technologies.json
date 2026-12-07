@@ -1,0 +1,25 @@
+{
+  "name": "Atomberg Technologies Limited",
+  "source": "rhp",
+  "analysed": "2026-12-07",
+  "verdict": "neutral",
+  "verdict_text": "Neutral (price band awaited)",
+  "summary": "IIT-Bombay-born BLDC fan and appliance maker (₹1,294 Cr FY26 revenue), still loss-making; ₹425 Cr fresh issue plus a 7.12 crore-share OFS by PE/VC holders.",
+  "financials": "FY26 revenue ₹1,293.77 Cr (FY24 ₹796.98 Cr), PAT ₹(148.88) Cr; H1 FY27 revenue ₹963.61 Cr (+48%), PAT ₹15.90 Cr only from exceptional income; net worth ₹264.74 Cr.",
+  "quota": "QIB not less than 75% · NII not more than 15% (sNII one-third, bNII two-thirds) · Retail not more than 10% of Net Offer (RHP Offer Structure); employee reservation ₹4.00 Cr",
+  "positives": [
+    "Revenue CAGR 27.4% FY24-26 and +47.8% in H1 FY27; product margin ~40-43%",
+    "Premium-fans leader (~46% share per company-commissioned Redseer report), R&D 6.7% of revenue",
+    "Adjusted EBITDA margin improved from (19.1%) in FY24 to (0.7%) in H1 FY27"
+  ],
+  "red_flags": [
+    "Never profitable; H1 FY27 PAT is only from ₹93 Cr exceptional income; FY26 operating cash flow ₹(248) Cr",
+    "Large OFS by PE/VC holders; 54% of fresh issue goes to marketing and R&D, only ₹90 Cr to debt",
+    "No listed peers and negative EPS, so valuation is unanchored; fans are 82% of revenue"
+  ],
+  "anchor": "Pending — anchor bidding 10 Dec 2026",
+  "anchor_grade": "pending",
+  "ai_model": "claude-sonnet-5-5",
+  "ai_prompt_version": "1",
+  "ai_written_at": "2026-12-07T14:00:00Z"
+}
