@@ -1,0 +1,17 @@
+{
+  "name": "Lalbaba Engineering Limited",
+  "verdict_text": "Watchlist",
+  "summary": "Maker of seamless steel tubes, precision forgings and rail systems with three plants in West Bengal; DRHP size ~₹1,000 Cr (₹630 Cr fresh, mainly debt repayment, plus OFS), FY25 revenue ₹771.6 Cr and PAT ₹42.4 Cr (per web).",
+  "source": "web",
+  "analysed": "2026-12-07",
+  "verdict": "pending",
+  "positives": [],
+  "red_flags": [],
+  "anchor": "Pending",
+  "anchor_grade": "pending",
+  "quota": "Not found",
+  "financials": "Not yet analysed — RHP not filed",
+  "ai_model": "claude-sonnet-5-5",
+  "ai_prompt_version": "1",
+  "ai_written_at": "2026-12-07T04:00:00Z"
+}

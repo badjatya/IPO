@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-07",
+ "session": "AM",
+ "headline": "Encube closes today (GMP ₹220, ~33%, rising) — listing gains only; Integris/TMC/Travelstack GMPs weak",
+ "ipos": {
+  "encube-ethicals": {
+   "best_category": "Retail",
+   "category_note": "Closes today. GMP rising ₹161 → ₹220 (~33%) but ~46x P/E — listing gains only. Day 2 ~2.3x per web; final subscription not available (NSE blocked)."
+  },
+  "integris-medtech": {
+   "verdict": "pending",
+   "verdict_text": "Analysis pending",
+   "category_note": "Closes 8 Dec. GMP falling ₹60 → ₹14 (~3%) — weak. Anchors ₹500.67 Cr (strong names: ICICI Pru MF, Tata MF, IFC)."
+  },
+  "travelstack-tech": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid for listing gains",
+   "best_category": null,
+   "category_note": "Closes 8 Dec. GMP ₹2.5 (~1.4%) at ~59x P/E and mostly OFS — no listing gain expected."
+  },
+  "tmc-transformers": {
+   "best_category": "Retail",
+   "category_note": "Closes 8 Dec. GMP ₹32 (~5%), falling from ₹55 since 1 Dec at ~47x P/E — apply only if you'd hold."
+  },
+  "gujarat-victory-forging": {
+   "best_category": "Retail",
+   "category_note": "Opened today, closes 9 Dec. GMP ₹17 (~11%) falling from peak ₹21 — apply only if you'd hold."
+  },
+  "milestone-gears": {
+   "category_note": "Opens 8 Dec. GMP falling ₹20 → ₹4 (~2%) at ~60x P/E — weak."
+  },
+  "incred-holdings": {
+   "category_note": "Opens 9 Dec. GMP falling ₹4 → ₹2.5 (~2%) — weak."
+  },
+  "swara-baby-products": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid for listing gains",
+   "best_category": null,
+   "category_note": "Undersubscribed (~0.7x); GMP ₹1 (~1%) — no listing gain expected. Lists 9 Dec."
+  },
+  "monomark-engineering": {
+   "best_category": "Retail",
+   "category_note": "Closed ~140x; GMP ₹18 (~28%). Lists 9 Dec."
+  }
+ },
+ "notes": [
+  "NSE blocked (403): no live subscription/odds; figures from web search.",
+  "Anchor books for TMC Transformers and Gujarat Victory Forging not found."
+ ]
+}

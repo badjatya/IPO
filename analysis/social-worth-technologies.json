@@ -1,0 +1,17 @@
+{
+  "name": "Social Worth Technologies Limited",
+  "verdict_text": "Watchlist",
+  "summary": "Digital lender behind the Fibe brand, offering personal loans to middle-income borrowers through RBI-registered NBFC subsidiary EarlySalary Services; ₹750 Cr fresh issue plus OFS of ~4.0 crore shares (per web).",
+  "source": "web",
+  "analysed": "2026-12-07",
+  "verdict": "pending",
+  "positives": [],
+  "red_flags": [],
+  "anchor": "Pending",
+  "anchor_grade": "pending",
+  "quota": "Not found",
+  "financials": "Not yet analysed — RHP not filed",
+  "ai_model": "claude-sonnet-5-5",
+  "ai_prompt_version": "1",
+  "ai_written_at": "2026-12-07T04:00:00Z"
+}
