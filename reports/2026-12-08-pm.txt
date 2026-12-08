@@ -14,7 +14,7 @@ AT A GLANCE
 • Matangi Rubber — Lists today — Neutral — GMP +8% ↓
 • InCred Holdings — Opens tomorrow — Watchlist — GMP +2% ↓
 • Veritas Finance — Opens tomorrow — Analysis pending — GMP +1% →
-• Social Worth Technologies — Opens Thu 10 Dec — Watchlist — GMP +4% →
+• Social Worth Technologies — Opens Thu 10 Dec — Listing gains only — GMP +4% →
 • Lalbaba Engineering — Opens Thu 10 Dec — Watchlist — GMP +10% ↑
 • Atomberg Technologies — Opens Fri 11 Dec — Neutral (price band awaited) — GMP +19%
 • OYO — Opens Fri 11 Dec — Analysis pending — GMP +3% ↓
@@ -208,20 +208,26 @@ Anchor book: Pending · Pending — anchor bidding not yet held
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 SOCIAL WORTH TECHNOLOGIES
-Opens Thu 10 Dec  |  Watchlist
+Opens Thu 10 Dec  |  Listing gains only
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Digital lender behind the Fibe brand, offering personal loans to middle-income borrowers through RBI-registered NBFC subsidiary EarlySalary Services; ₹750 Cr fresh issue plus OFS of ~4.0 crore shares (per web).
-Financials: Not yet analysed — RHP not filed
+Fibe, a digital consumer lender (76% personal loans, 24% embedded purpose-driven finance), raises ~₹1,418 Cr (₹750 Cr fresh + ~₹668 Cr OFS) at ~2.3x book.
+Financials: FY26 revenue ₹1,585 Cr (+31%), PAT ₹257 Cr, RoNW 14.95%; H1 FY27 PAT ₹225 Cr, AUM ₹10,854 Cr (+69% YoY).
 Bidding: Thu 10 Dec – Mon 14 Dec   Listing: Thu 17 Dec
 Price band: ₹179   Lot: 83   Size: ₹1,419 Cr
 P/E: 23.49x   GMP: ₹7 (+3.9%)
 GMP ₹8.5 → ₹7 since 7 Dec, steady
-Quota: Not found
+Quota: QIB up to 50% / NII at least 15% / Retail at least 35%; employee reservation up to ₹4 Cr
 Where to apply:
    Retail              1 lot     ₹14,857  odds –
    Small HNI (sNII)   14 lot     ₹2.08 L  odds –
    Big HNI (bNII)     68 lot    ₹10.10 L  odds –
-Anchor book: Pending · Pending
+  ✓ AUM +68.7% YoY and H1 FY27 PAT +78%
+  ✓ ~2.3x book and ~21x FY26 EPS vs peer averages 3.4x and 36.6x
+  ✓ Stage 3 1.56%, collection efficiency 99.4%, ESPL Tier I 21.7%
+  ⚠ 98.7% of AUM unsecured; operating cash flow negative; 58% of borrowings current
+  ⚠ ~47% of issue is OFS by PE/VC; ESPL is 94% of H1 FY27 revenue
+  ⚠ Default guarantees on 42.6% off-book AUM cost ₹206 Cr in FY25
+Anchor book: Pending · Pending — anchor bidding 9 Dec 2026
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 LALBABA ENGINEERING
