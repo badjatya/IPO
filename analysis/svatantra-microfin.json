@@ -1,0 +1,14 @@
+{
+  "name": "Svatantra Microfin Limited",
+  "source": "web",
+  "analysed": "2026-12-08",
+  "verdict": "pending",
+  "verdict_text": "Watchlist",
+  "summary": "Ananya Birla-led microfinance NBFC (2nd largest NBFC-MFI by AUM; 2,123 branches, 20 states, 4.2 million borrowers); ₹3,000 Cr IPO = ₹1,500 Cr fresh + ₹1,500 Cr OFS (per web); SEBI nod received, dates not announced.",
+  "financials": "FY26 net profit ₹649.4 Cr, up 45.8% (per web DRHP coverage).",
+  "quota": "Not yet analysed from the RHP.",
+  "positives": ["Second-largest NBFC-MFI by microfinance AUM (per web)", "FY26 profit up ~46% (per web)"],
+  "red_flags": ["Half the issue is OFS", "Microfinance asset-quality and regulatory cyclicality"],
+  "anchor": "Pending — dates not announced",
+  "anchor_grade": "pending"
+}
