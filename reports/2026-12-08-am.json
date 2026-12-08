@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-08",
+ "session": "AM",
+ "headline": "Integris, Travelstack, TMC close today — all weak (GMP ₹7 / ₹2.5 / ₹14); Encube GMP ₹239 (~36%) lists 10 Dec",
+ "ipos": {
+  "integris-medtech": {"verdict": "listing_gains", "verdict_text": "Weak — skip unless you'd hold", "best_category": null,
+   "category_note": "Closes today. Day 2 ~0.18x overall, Retail ~0.67x per web. GMP ₹7 (~1.5%), falling from peak ₹26 — no listing gain expected; skip."},
+  "travelstack-tech": {"verdict": "avoid", "verdict_text": "Avoid for listing gains", "best_category": null,
+   "category_note": "Closes today. Day 2 ~0.17x overall per web. GMP ~₹2.5 (~1.4%) at ~59x P/E, mostly OFS — skip."},
+  "tmc-transformers": {"best_category": "Retail",
+   "category_note": "Closes today. Day 2 ~0.42x overall, Retail ~1.6x per web. GMP falling ₹55 → ₹14 (~2%) since 1 Dec at ~48x P/E — apply only if you'd hold."},
+  "gujarat-victory-forging": {"best_category": "Retail",
+   "category_note": "Closes 9 Dec. GMP falling since 3 Dec (peak ₹21) to ₹8 (~5%) — apply only if you'd hold."},
+  "mehta-hitech": {"best_category": "Retail",
+   "category_note": "Open, closes 10 Dec. GMP steady ~₹28.5 (~12%) but anchors only ₹45 Cr from small AIFs, FY26 PAT down 35% — recheck subscription on 10 Dec."},
+  "milestone-gears": {"verdict": "listing_gains", "verdict_text": "Weak — skip unless you'd hold", "best_category": null,
+   "category_note": "Open, closes 10 Dec. GMP falling ₹20 → ₹5 (~2%) at ~60x P/E despite strong anchors (₹292.5 Cr, Kotak Small Cap ₹60 Cr) — no listing gain expected."},
+  "incred-holdings": {"category_note": "Opens 9 Dec. GMP falling ₹4 → ₹2.5 (~2%) — weak."},
+  "matangi-rubber": {"category_note": "Lists today; GMP fell from peak ₹35 to ₹13 (~7.6%). Listing prices not out yet."},
+  "encube-ethicals": {"best_category": "Retail",
+   "category_note": "Closed ~82x (Retail ~7.9x). GMP rising to ₹239 (~36%) but ~46x P/E — listing gains only. Lists 10 Dec."},
+  "monomark-engineering": {"best_category": "Retail", "category_note": "Closed ~140x; GMP down to ₹10 (~15%) from ₹20 peak. Lists 9 Dec."},
+  "swara-baby-products": {"verdict": "avoid", "verdict_text": "Avoid for listing gains", "best_category": null,
+   "category_note": "GMP ~₹1 (~1%) — no listing gain expected. Lists 9 Dec."}
+ },
+ "notes": [
+  "NSE blocked (403): no live subscription/odds or RHP links; subscription figures are web-search Day 2 numbers (intraday, may differ).",
+  "Matangi Rubber lists today; listing price/close not published yet — outcome to be recorded next run (needs NSE symbol via --set).",
+  "Analysis pending for Integris, Milestone, InCred, Veritas, Social Worth, Lalbaba, OYO (RHP link unavailable while NSE is blocked)."
+ ]
+}

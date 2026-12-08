@@ -9,9 +9,9 @@
   "quota": "not found (RHP not yet analysed)",
   "positives": [],
   "red_flags": [],
-  "anchor": "Pending — anchor bidding not yet held",
-  "anchor_grade": "pending",
+  "anchor": "₹292.5 Cr from 25 anchors at ₹222 (Kotak Small Cap Fund ₹60 Cr; Invesco India Manufacturing Fund, Clarus Capital, Kotak Mahindra Life)",
+  "anchor_grade": "strong",
   "ai_model": "claude-sonnet-5-5",
   "ai_prompt_version": "1",
-  "ai_written_at": "2026-12-03T13:40:00Z"
+  "ai_written_at": "2026-12-08T03:45:00Z"
 }

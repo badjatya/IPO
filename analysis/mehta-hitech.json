@@ -16,9 +16,9 @@
     "All units on leased land (most leases under a year), all in Gujarat; Sanand project not bank-appraised",
     "Placements at ₹190 per share shortly before the IPO; promoters hold 92.78%"
   ],
-  "anchor": "Pending — anchor bidding not yet held",
-  "anchor_grade": "pending",
+  "anchor": "₹45.19 Cr from 8 anchors at ₹240 (largest Aarth AIF ₹9.17 Cr; Finavenue, Ashika Global, SB Opportunities etc.); mostly small AIFs/trusts",
+  "anchor_grade": "weak",
   "ai_model": "claude-sonnet-5-5",
   "ai_prompt_version": "1",
-  "ai_written_at": "2026-12-02T14:00:00Z"
+  "ai_written_at": "2026-12-08T03:45:00Z"
 }

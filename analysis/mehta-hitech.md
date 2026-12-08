@@ -35,7 +35,8 @@ Basis of Offer Price not in the extract; band not announced, so not found. At th
 ₹75.00 Cr for a new Sanand plant (project cost ₹110.50 Cr, not bank-appraised; ₹32.05 Cr already deployed); ₹30.00 Cr working capital; rest general corporate purposes (cap 25%). All fresh money goes to the company.
 
 ## Anchor book
-**Pending**. Not public yet. Lock-in 50% 30 days, 50% 90 days.
+₹45.19 Cr from 8 anchors at ₹240 (anchor bidding 7 Dec). Largest: Aarth AIF Growth Fund ₹9.17 Cr; others Finavenue Capital Trust, Ashika Global Finance, SB Opportunities Fund, Sunrise Investment Trust, Chhattisgarh Investments, Compact Structure Fund, Finwave Global Opportunities Fund. Grade: **Weak** (small AIFs/trusts, no major MF/FII). Lock-in 50% 30 days, 50% 90 days.
+
 
 ## Red flags
 - FY26 EBITDA margin 11.54% to 6.04%, PAT down ~35%, ROE 57.8% to 21.7%.
