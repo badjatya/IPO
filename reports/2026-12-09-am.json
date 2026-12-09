@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-09",
+ "session": "AM",
+ "headline": "Gujarat Victory closes today (~1.1–1.9x, GMP ₹5.5 falling) — skip unless you'd hold; InCred & Veritas open, GMPs ~1–2%",
+ "ipos": {
+  "gujarat-victory-forging": {
+   "best_category": "Small HNI",
+   "category_note": "Closes today. Day 2 end ~1.1–1.9x (sources differ), QIB ~0.7x, Retail ~1x per web. GMP falling ₹21 → ₹5.5 (~3.6%) — apply only if you'd hold."
+  },
+  "mehta-hitech": {
+   "best_category": "Retail",
+   "category_note": "Closes 10 Dec. Day 1 ~1.3x, Retail ~1.1x per web. GMP falling ₹30 → ₹24.5 (~10%); anchors weak, FY26 PAT down — recheck on close."
+  },
+  "milestone-gears": {
+   "verdict": "listing_gains",
+   "verdict_text": "Weak — skip unless you'd hold",
+   "best_category": null,
+   "category_note": "Closes 10 Dec. GMP fell ₹20 → ₹5 (~2%) at ~60x P/E despite strong anchors — no listing gain expected."
+  },
+  "incred-holdings": {
+   "anchor": "₹445 Cr from 18–19 anchors at ₹130: SBI MF, Quant MF, BlackRock, SBI Life, ADIA, Goldman",
+   "anchor_grade": "strong",
+   "category_note": "Opens today, closes 11 Dec. Anchors strong but GMP only ₹2 (~1.5%), falling — no listing gain expected; analysis pending."
+  },
+  "veritas-finance": {
+   "category_note": "Opens today, closes 11 Dec. GMP ₹5 (~1.4%), steady — weak; analysis pending."
+  },
+  "lalbaba-engineering": {
+   "category_note": "Opens 10 Dec. GMP rising ₹25 → ₹50.5 (~12%); analysis pending."
+  },
+  "oyo": {
+   "category_note": "Opens 11 Dec at ₹13. GMP ₹0.3 (~2%), falling — analysis pending."
+  },
+  "integris-medtech": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid",
+   "best_category": null,
+   "category_note": "Closed 8 Dec, weak demand (~0.3x midday, retail covered). GMP ₹4 (~0.9%). Allotment today, lists 11 Dec."
+  },
+  "travelstack-tech": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid for listing gains",
+   "best_category": null,
+   "category_note": "Closed ~96% subscribed per Inc42; GMP ~₹2.5 (~1.4%) at ~59x P/E. Lists 11 Dec."
+  },
+  "tmc-transformers": {
+   "verdict": "listing_gains",
+   "verdict_text": "Weak — skip unless you'd hold",
+   "best_category": null,
+   "category_note": "Closed; GMP crashed to ₹5 (~0.8%) at ~48x P/E. Lists 11 Dec."
+  },
+  "encube-ethicals": {
+   "best_category": "Retail",
+   "category_note": "Lists 10 Dec. GMP ₹224 (~34%) but ~46x P/E — listing gains only."
+  },
+  "monomark-engineering": {
+   "best_category": "Retail",
+   "category_note": "Lists today. GMP ₹12.75 (~20%) vs ₹20 peak; closed ~140x."
+  },
+  "swara-baby-products": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid for listing gains",
+   "best_category": null,
+   "category_note": "Lists today. GMP ₹1.3 (~1.2%) — no listing gain expected."
+  },
+  "matangi-rubber": {
+   "category_note": "Listed 8 Dec flat at ₹172, hit 5% upper circuit ₹180.6 intraday; close not confirmed."
+  }
+ },
+ "notes": [
+  "NSE blocked (403): no live subscription/odds; subscription figures are web-search numbers and may differ from final.",
+  "Outcomes not recorded (no NSE symbol): Monomark, Swara (list today), Matangi (close unconfirmed).",
+  "Analysis pending (RHP link unavailable while NSE is blocked): Milestone, InCred, Veritas, Lalbaba, OYO, Integris, Svatantra.",
+  "Veritas Finance anchor book not found."
+ ]
+}

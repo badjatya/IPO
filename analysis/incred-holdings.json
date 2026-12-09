@@ -4,11 +4,11 @@
   "analysed": "2026-12-03",
   "verdict": "pending",
   "verdict_text": "Watchlist",
-  "summary": "Financial-services holding company (lending via RBI-registered NBFC InCred Financial Services, plus wealth, investment banking and digital distribution); IPO trimmed to ₹750 Cr fresh issue plus a smaller OFS, dates not announced.",
+  "summary": "Financial-services holding company (lending via RBI-registered NBFC InCred Financial Services, plus wealth, investment banking and digital distribution); ₹1,494 Cr IPO.",
   "financials": "Not yet analysed — RHP not filed",
   "quota": "Not found",
   "positives": [],
   "red_flags": [],
-  "anchor": "Pending",
-  "anchor_grade": "pending"
+  "anchor": "₹445 Cr from 18–19 anchors at ₹130 (8 Dec): SBI MF ₹77.5 Cr, Quant MF ₹60 Cr, BlackRock ₹57 Cr, SBI Life, ADIA, Goldman Sachs, Norway GPFG",
+  "anchor_grade": "strong"
 }
