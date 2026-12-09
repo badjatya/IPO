@@ -1,10 +1,10 @@
-# IPO numbers – 2026-12-09 (as of 09:07 IST)
+# IPO numbers – 2026-12-09 (as of 19:07 IST)
 
 ## Gujarat Victory Forging — closing today
 - Dates: open 2026-12-07 · close 2026-12-09 · allotment 2026-12-10 · listing 2026-12-14
 - Price band: ₹152 (upper) · lot 98 shares · size ₹281.2 Cr · P/E 20.54
-- GMP: ₹5.5 (3.62%) · anchor allocation: unknown (not on NSE yet)
-- GMP ₹19 → ₹21 → ₹10 → ₹5.5 → ₹5.5 since 3 Dec, falling (peak ₹21)
+- GMP: ₹0.5 (0.33%) · anchor allocation: unknown (not on NSE yet)
+- GMP ₹19 → ₹21 → ₹10 → ₹5.5 → ₹0.5 since 3 Dec, falling (peak ₹21)
 - Cached call (rhp, 2026-12-02): Neutral · anchor average · Vadodara copper-scrap recycler (cathodes 52% of FY26 revenue, master alloys, copper products) serving power, EV/auto, construction and renewables; 185 customers.
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
@@ -15,9 +15,9 @@
 
 ## Mehta Hitech — open
 - Dates: open 2026-12-08 · close 2026-12-10 · allotment 2026-12-11 · listing 2026-12-15
-- Price band: ₹240 (upper) · lot 60 shares · size ₹153.5 Cr · P/E 35.4
-- GMP: ₹24.5 (10.21%) · anchor allocation: unknown (not on NSE yet)
-- GMP ₹28 → ₹30 → ₹28.5 → ₹25 → ₹24.5 since 3 Dec, falling (peak ₹30)
+- Price band: ₹240 (upper) · lot 60 shares · size ₹153.24 Cr · P/E 35.4
+- GMP: ₹24 (10%) · anchor allocation: unknown (not on NSE yet)
+- GMP ₹28 → ₹30 → ₹28.5 → ₹25 → ₹24 since 3 Dec, falling (peak ₹30)
 - Cached call (rhp, 2026-12-02): Neutral (price band awaited) · anchor weak · Ahmedabad maker of CO2/fiber laser machines, CNC routers and digital printers plus consumables; 100% fresh issue of 63.96 lakh shares for a Sanand plant and working capital.
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
@@ -44,7 +44,7 @@
 - Price band: ₹130 (upper) · lot 115 shares · size ₹1494.05 Cr · P/E 20.97
 - GMP: ₹2 (1.54%) · anchor allocation: unknown (not on NSE yet)
 - GMP ₹4 → ₹2.5 → ₹2.5 → ₹2 since 4 Dec, falling
-- Cached call (web, 2026-12-03): Watchlist · anchor pending · Financial-services holding company (lending via RBI-registered NBFC InCred Financial Services, plus wealth, investment banking and digital distribution); IPO trimmed to ₹750 Cr fresh issue plus a smaller OFS, dates not announced.
+- Cached call (web, 2026-12-03): Watchlist · anchor strong · Financial-services holding company (lending via RBI-registered NBFC InCred Financial Services, plus wealth, investment banking and digital distribution); ₹1,494 Cr IPO.
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
 |---|---|---|---|---|---|
@@ -55,8 +55,8 @@
 ## Veritas Finance — open
 - Dates: open 2026-12-09 · close 2026-12-11 · allotment 2026-12-14 · listing 2026-12-16
 - Price band: ₹351 (upper) · lot 42 shares · size ₹1183.57 Cr · P/E 13.95
-- GMP: ₹5 (1.42%) · anchor allocation: unknown (not on NSE yet)
-- GMP ₹5 → ₹5 → ₹5 since 7 Dec, steady
+- GMP: ₹3 (0.85%) · anchor allocation: unknown (not on NSE yet)
+- GMP ₹5 → ₹5 → ₹3 since 7 Dec, steady
 - Cached call (web, 2026-12-04): Analysis pending · anchor pending · Non-deposit-taking NBFC lending small-business loans to MSMEs and the self-employed, >94% secured; AUM ~₹10,547 Cr (30 Sep 2026); ₹1,183.57 Cr IPO = ₹900 Cr fresh + ₹283.57 Cr OFS for onward lending.
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
@@ -107,8 +107,8 @@
 ## Lalbaba Engineering — upcoming
 - Dates: open 2026-12-10 · close 2026-12-14 · allotment 2026-12-15 · listing 2026-12-17
 - Price band: ₹422 (upper) · lot 35 shares · size ₹967 Cr · P/E -
-- GMP: ₹50.5 (11.97%) · anchor allocation: unknown (not on NSE yet)
-- GMP ₹25 → ₹43 → ₹50.5 since 7 Dec, rising
+- GMP: ₹66 (15.64%) · anchor allocation: unknown (not on NSE yet)
+- GMP ₹25 → ₹43 → ₹66 since 7 Dec, rising
 - Cached call (web, 2026-12-07): Watchlist · anchor pending · Maker of seamless steel tubes, precision forgings and rail systems with three plants in West Bengal; DRHP size ~₹1,000 Cr (₹630 Cr fresh, mainly debt repayment, plus OFS), FY25 revenue ₹771.6 Cr and PAT ₹42.4 Cr (per web).
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
@@ -120,8 +120,8 @@
 ## Atomberg Technologies — upcoming
 - Dates: open 2026-12-11 · close 2026-12-15 · allotment 2026-12-16 · listing 2026-12-18
 - Price band: ₹127 (upper) · lot 118 shares · size ₹1329.57 Cr · P/E -43.94
-- GMP: ₹26.5 (20.87%) · anchor allocation: unknown (not on NSE yet)
-- GMP ₹24 → ₹26.5 since 8 Dec, rising
+- GMP: ₹25 (19.69%) · anchor allocation: unknown (not on NSE yet)
+- GMP ₹24 → ₹25 since 8 Dec, steady
 - Cached call (rhp, 2026-12-07): Neutral (price band awaited) · anchor pending · IIT-Bombay-born BLDC fan and appliance maker (₹1,294 Cr FY26 revenue), still loss-making; ₹425 Cr fresh issue plus a 7.12 crore-share OFS by PE/VC holders.
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
@@ -133,8 +133,8 @@
 ## OYO — upcoming
 - Dates: open 2026-12-11 · close 2026-12-15 · allotment 2026-12-16 · listing 2026-12-18
 - Price band: ₹13 (upper) · lot 1153 shares · size ₹3350 Cr · P/E 19.7
-- GMP: ₹0.3 (2.31%) · anchor allocation: unknown (not on NSE yet)
-- GMP ₹0.6 → ₹0.4 → ₹0.3 since 7 Dec, falling
+- GMP: ₹0.35 (2.69%) · anchor allocation: unknown (not on NSE yet)
+- GMP ₹0.6 → ₹0.4 → ₹0.35 since 7 Dec, falling
 - Cached call (web, 2026-12-07): Analysis pending · anchor pending · Parent of the OYO hotel and homes chain (rebranded from Oravel Stays in Sept 2025); ₹3,350 Cr 100% fresh issue, band ₹12–13, ~₹22,957 Cr market cap at the upper band (per web).
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
@@ -146,8 +146,8 @@
 ## Encube Ethicals — awaiting listing
 - Dates: open 2026-12-03 · close 2026-12-07 · allotment 2026-12-08 · listing 2026-12-10
 - Price band: ₹657 (upper) · lot 22 shares · size ₹2830.79 Cr · P/E 45.88
-- GMP: ₹224 (34.09%) · anchor allocation: unknown (not on NSE yet)
-- GMP ₹170 → … → ₹234 → ₹230 → ₹224 since 2 Dec, rising
+- GMP: ₹223 (33.94%) · anchor allocation: unknown (not on NSE yet)
+- GMP ₹170 → … → ₹234 → ₹230 → ₹223 since 2 Dec, rising
 - Cached call (rhp, 2026-12-01): Listing gains only · anchor strong · Topical and transdermal pharma maker (US generics, CDMO, Soframycin brand in India) with plants in Goa and Indore; US is ~71% of H1 FY27 revenue.
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
@@ -172,8 +172,8 @@
 ## Integris Medtech — awaiting listing
 - Dates: open 2026-12-04 · close 2026-12-08 · allotment 2026-12-09 · listing 2026-12-11
 - Price band: ₹473 (upper) · lot 31 shares · size ₹1112.6 Cr · P/E 17.57
-- GMP: ₹4 (0.85%) · anchor allocation: unknown (not on NSE yet)
-- GMP ₹15 → … → ₹7 → ₹4 → ₹4 since 2 Dec, falling (peak ₹26)
+- GMP: ₹3.25 (0.69%) · anchor allocation: unknown (not on NSE yet)
+- GMP ₹15 → … → ₹7 → ₹4 → ₹3.25 since 2 Dec, falling (peak ₹26)
 - Cached call (web, 2026-11-20): Analysis pending · anchor strong · Everstone-backed medical devices maker (cardiovascular devices, clinical diagnostics, scientific lab solutions) with plants in India, Germany and the Netherlands; fresh issue cut to ₹600 Cr (~₹510 Cr for debt repayment) plus a reduced OFS.
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
