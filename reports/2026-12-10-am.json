@@ -1,0 +1,18 @@
+{"date":"2026-12-10","session":"AM",
+"headline":"Mehta Hitech & Milestone Gears close today with GMP fading (10% / 2%); Lalbaba GMP ~15% is the only strong grey-market signal — analysis pending",
+"ipos":{
+"mehta-hitech":{"verdict":"listing_gains","verdict_text":"Listing gains only","best_category":"Retail","category_note":"Closes today. GMP falling ₹30 → ₹24 (10%); anchors weak — apply only if you'd hold. No live subscription (NSE blocked)."},
+"milestone-gears":{"verdict":"avoid","verdict_text":"Avoid for listing gains","best_category":null,"category_note":"Closes today. GMP falling ₹20 → ₹5 (~2%) at ~60x P/E despite strong anchors — skip for listing gains."},
+"incred-holdings":{"category_note":"Closes 11 Dec. GMP falling ₹4 → ₹2 (~1.5%); no listing gain expected. Analysis pending (RHP link unavailable)."},
+"veritas-finance":{"category_note":"Closes 11 Dec. GMP steady ₹3 (~0.9%) — weak; anchor book not found; analysis pending."},
+"social-worth-technologies":{"category_note":"Opened 10 Dec, closes 14 Dec. GMP steady ~₹7 (~4%) at ~2.3x book — listing gains only."},
+"lalbaba-engineering":{"category_note":"Opened 10 Dec, closes 14 Dec. GMP rising ₹25 → ₹65 (~15%); analysis pending (RHP unavailable) — watchlist, check RHP before applying."},
+"encube-ethicals":{"best_category":"Retail","category_note":"Lists today. GMP ₹213 (~32%), off peak ₹234 — listing gains only."},
+"gujarat-victory-forging":{"verdict":"avoid","verdict_text":"Avoid","best_category":null,"category_note":"Closed 9 Dec. GMP ₹21 → ₹0.5 (~0.3%) — no listing gain expected. Lists 14 Dec."},
+"atomberg-technologies":{"category_note":"Opens 11 Dec. GMP rising ₹24 → ₹29 (~23%) but loss-making — neutral."},
+"oyo":{"category_note":"Opens 11 Dec at ₹13. GMP ₹0.6 (~4.6%), steady — analysis pending."},
+"integris-medtech":{"verdict":"avoid","verdict_text":"Avoid","best_category":null,"category_note":"Closed 8 Dec. GMP ₹4 (~0.9%), falling. Lists 11 Dec."},
+"travelstack-tech":{"verdict":"avoid","verdict_text":"Avoid for listing gains","best_category":null,"category_note":"Closed 8 Dec. GMP ~₹2.5 at ~59x P/E. Lists 11 Dec."},
+"tmc-transformers":{"verdict":"listing_gains","verdict_text":"Weak — skip unless you'd hold","best_category":null,"category_note":"Closed. GMP ₹35 → ₹4 (~0.6%) at ~48x P/E. Lists 11 Dec."}
+},
+"notes":["NSE blocked (403) and SEBI listing 404: no live subscription/odds; web search found no subscription figures.","Outcomes not recorded (no NSE symbol, listing prices not found): Monomark, Matangi, Swara, Encube (lists today).","Analysis pending (RHP link unavailable): Milestone, InCred, Veritas, Lalbaba, OYO, Integris, Svatantra."]}
