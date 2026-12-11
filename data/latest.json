@@ -1,258 +1,7 @@
 {
- "generated_at": "2026-12-10T19:07+05:30",
- "date": "2026-12-10",
+ "generated_at": "2026-12-11T09:07+05:30",
+ "date": "2026-12-11",
  "ipos": [
-  {
-   "key": "milestone-gears",
-   "name": "Milestone Gears",
-   "open": "2026-12-08",
-   "close": "2026-12-10",
-   "allotment": "2026-12-11",
-   "listing": "2026-12-15",
-   "price": 222.0,
-   "lot": 67,
-   "size_cr": 975.0,
-   "gmp": 1.0,
-   "gmp_pct": 0.45,
-   "gmp_low": 1.0,
-   "gmp_high": 20.0,
-   "pe": 59.68,
-   "gmp_updated": "10-Dec 18:37",
-   "url": "https://www.investorgain.com/gmp/milestone-gears-ipo/2053/",
-   "nse": null,
-   "rhp_url": null,
-   "rhp_source": null,
-   "phase": "closing_today",
-   "price_high": 222.0,
-   "subscription": null,
-   "anchor_done": null,
-   "categories": [
-    {
-     "category": "retail",
-     "label": "Retail",
-     "min_lots": 1,
-     "min_shares": 67,
-     "min_amount": 14874,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": 67,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    },
-    {
-     "category": "snii",
-     "label": "Small HNI (sNII)",
-     "min_lots": 14,
-     "min_shares": 938,
-     "min_amount": 208236,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": 938,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    },
-    {
-     "category": "bnii",
-     "label": "Big HNI (bNII)",
-     "min_lots": 68,
-     "min_shares": 4556,
-     "min_amount": 1011432,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": 4556,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    }
-   ],
-   "best_category": null,
-   "analysis_file": "analysis/milestone-gears.md",
-   "needs_analysis": true,
-   "card_file": "analysis/milestone-gears.json",
-   "needs_card": false,
-   "card": {
-    "name": "Milestone Gears Limited",
-    "source": "web",
-    "analysed": "2026-12-03",
-    "verdict": "pending",
-    "verdict_text": "Analysis pending",
-    "summary": "Precision gears and transmission components for tractors, EVs, heavy machinery and construction equipment; nine plants in Punjab, Haryana and Himachal Pradesh.",
-    "financials": "FY26 revenue ₹728.10 Cr (+37% from ₹530.17 Cr). Issue ₹975 Cr: ₹800 Cr fresh (₹375 Cr debt repayment, ₹318 Cr Solan plant) plus ₹175 Cr OFS; band ₹211-222.",
-    "quota": "not found (RHP not yet analysed)",
-    "positives": [],
-    "red_flags": [],
-    "anchor": "₹292.5 Cr from 25 anchors at ₹222 (Kotak Small Cap Fund ₹60 Cr; Invesco India Manufacturing Fund, Clarus Capital, Kotak Mahindra Life)",
-    "anchor_grade": "strong",
-    "ai_model": "claude-sonnet-5-5",
-    "ai_prompt_version": "1",
-    "ai_written_at": "2026-12-08T03:45:00Z"
-   },
-   "needs_anchor_update": false,
-   "trend": {
-    "gmp": {
-     "points": [
-      {
-       "date": "2026-12-03",
-       "gmp": 20.0
-      },
-      {
-       "date": "2026-12-04",
-       "gmp": 13.0
-      },
-      {
-       "date": "2026-12-07",
-       "gmp": 5.0
-      },
-      {
-       "date": "2026-12-08",
-       "gmp": 5.0
-      },
-      {
-       "date": "2026-12-09",
-       "gmp": 5.0
-      },
-      {
-       "date": "2026-12-10",
-       "gmp": 1.0
-      }
-     ],
-     "direction": "down",
-     "text": "GMP ₹20 → … → ₹5 → ₹5 → ₹1 since 3 Dec, falling"
-    },
-    "subscription": null
-   }
-  },
-  {
-   "key": "mehta-hitech",
-   "name": "Mehta Hitech",
-   "open": "2026-12-08",
-   "close": "2026-12-10",
-   "allotment": "2026-12-11",
-   "listing": "2026-12-15",
-   "price": 240.0,
-   "lot": 60,
-   "size_cr": 153.24,
-   "gmp": 23.0,
-   "gmp_pct": 9.58,
-   "gmp_low": 23.0,
-   "gmp_high": 30.0,
-   "pe": 35.4,
-   "gmp_updated": "10-Dec 18:37",
-   "url": "https://www.investorgain.com/gmp/mehta-hitech-ipo/2086/",
-   "nse": null,
-   "rhp_url": null,
-   "rhp_source": null,
-   "phase": "closing_today",
-   "price_high": 240.0,
-   "subscription": null,
-   "anchor_done": null,
-   "categories": [
-    {
-     "category": "retail",
-     "label": "Retail",
-     "min_lots": 1,
-     "min_shares": 60,
-     "min_amount": 14400,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": 1380,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    },
-    {
-     "category": "snii",
-     "label": "Small HNI (sNII)",
-     "min_lots": 14,
-     "min_shares": 840,
-     "min_amount": 201600,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": 19320,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    },
-    {
-     "category": "bnii",
-     "label": "Big HNI (bNII)",
-     "min_lots": 70,
-     "min_shares": 4200,
-     "min_amount": 1008000,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": 96600,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    }
-   ],
-   "best_category": null,
-   "analysis_file": "analysis/mehta-hitech.md",
-   "needs_analysis": false,
-   "card_file": "analysis/mehta-hitech.json",
-   "needs_card": false,
-   "card": {
-    "name": "Mehta Hitech Industries Limited",
-    "source": "rhp",
-    "analysed": "2026-12-02",
-    "verdict": "neutral",
-    "verdict_text": "Neutral (price band awaited)",
-    "summary": "Ahmedabad maker of CO2/fiber laser machines, CNC routers and digital printers plus consumables; 100% fresh issue of 63.96 lakh shares for a Sanand plant and working capital.",
-    "financials": "FY26 revenue ₹329.15 Cr (+28.5%), EBITDA margin 6.0% (11.5% in FY25), PAT ₹11.98 Cr (down 35%), ROE 21.7%; Q1 FY27 operating cash flow -₹3.47 Cr.",
-    "quota": "QIB not more than 50% · NII not less than 15% (sNII one-third, bNII two-thirds) · Retail not less than 35% (RHP Issue Structure); employee reservation up to 1,20,000 shares",
-    "positives": [
-     "Revenue ₹195 Cr to ₹329 Cr in two years; top 10 customers only 16% of FY26 revenue",
-     "Fresh issue only: ₹75 Cr to a Sanand plant and ₹30 Cr to working capital, with recurring consumables sales"
-    ],
-    "red_flags": [
-     "FY26 EBITDA margin halved to 6.0% and PAT fell about 35%; operating cash flow negative in FY25 and Q1 FY27",
-     "All units on leased land (most leases under a year), all in Gujarat; Sanand project not bank-appraised",
-     "Placements at ₹190 per share shortly before the IPO; promoters hold 92.78%"
-    ],
-    "anchor": "₹45.19 Cr from 8 anchors at ₹240 (largest Aarth AIF ₹9.17 Cr; Finavenue, Ashika Global, SB Opportunities etc.); mostly small AIFs/trusts",
-    "anchor_grade": "weak",
-    "ai_model": "claude-sonnet-5-5",
-    "ai_prompt_version": "1",
-    "ai_written_at": "2026-12-08T03:45:00Z"
-   },
-   "needs_anchor_update": false,
-   "trend": {
-    "gmp": {
-     "points": [
-      {
-       "date": "2026-12-03",
-       "gmp": 28.0
-      },
-      {
-       "date": "2026-12-04",
-       "gmp": 30.0
-      },
-      {
-       "date": "2026-12-07",
-       "gmp": 28.5
-      },
-      {
-       "date": "2026-12-08",
-       "gmp": 25.0
-      },
-      {
-       "date": "2026-12-09",
-       "gmp": 24.0
-      },
-      {
-       "date": "2026-12-10",
-       "gmp": 23.0
-      }
-     ],
-     "direction": "down",
-     "text": "GMP ₹28 → … → ₹25 → ₹24 → ₹23 since 3 Dec, falling (peak ₹30)"
-    },
-    "subscription": null
-   }
-  },
   {
    "key": "veritas-finance",
    "name": "Veritas Finance",
@@ -268,12 +17,12 @@
    "gmp_low": 3.0,
    "gmp_high": 7.0,
    "pe": 13.95,
-   "gmp_updated": "10-Dec 18:37",
+   "gmp_updated": "11-Dec 7:37",
    "url": "https://www.investorgain.com/gmp/veritas-finance-ipo/1614/",
    "nse": null,
    "rhp_url": null,
    "rhp_source": null,
-   "phase": "open",
+   "phase": "closing_today",
    "price_high": 351.0,
    "subscription": null,
    "anchor_done": null,
@@ -359,10 +108,14 @@
       {
        "date": "2026-12-10",
        "gmp": 3.0
+      },
+      {
+       "date": "2026-12-11",
+       "gmp": 3.0
       }
      ],
      "direction": "flat",
-     "text": "GMP ₹5 → ₹5 → ₹3 → ₹3 since 7 Dec, steady"
+     "text": "GMP ₹5 → ₹5 → ₹3 → ₹3 → ₹3 since 7 Dec, steady"
     },
     "subscription": null
    }
@@ -382,12 +135,12 @@
    "gmp_low": 1.25,
    "gmp_high": 4.0,
    "pe": 20.97,
-   "gmp_updated": "10-Dec 18:37",
+   "gmp_updated": "11-Dec 7:37",
    "url": "https://www.investorgain.com/gmp/incred-holdings-ipo/2051/",
    "nse": null,
    "rhp_url": null,
    "rhp_source": null,
-   "phase": "open",
+   "phase": "closing_today",
    "price_high": 130.0,
    "subscription": null,
    "anchor_done": null,
@@ -474,10 +227,14 @@
       {
        "date": "2026-12-10",
        "gmp": 1.25
+      },
+      {
+       "date": "2026-12-11",
+       "gmp": 1.25
       }
      ],
      "direction": "down",
-     "text": "GMP ₹4 → ₹2.5 → ₹2.5 → ₹2 → ₹1.25 since 4 Dec, falling"
+     "text": "GMP ₹4 → … → ₹2 → ₹1.25 → ₹1.25 since 4 Dec, falling"
     },
     "subscription": null
    }
@@ -497,7 +254,7 @@
    "gmp_low": 2.0,
    "gmp_high": 8.0,
    "pe": 23.49,
-   "gmp_updated": "10-Dec 18:37",
+   "gmp_updated": "11-Dec 7:37",
    "url": "https://www.investorgain.com/gmp/social-worth-technologies-ipo/2319/",
    "nse": null,
    "rhp_url": null,
@@ -593,10 +350,14 @@
       {
        "date": "2026-12-10",
        "gmp": 2.0
+      },
+      {
+       "date": "2026-12-11",
+       "gmp": 2.0
       }
      ],
      "direction": "down",
-     "text": "GMP ₹8.5 → ₹7 → ₹7 → ₹2 since 7 Dec, falling"
+     "text": "GMP ₹8.5 → ₹7 → ₹7 → ₹2 → ₹2 since 7 Dec, falling"
     },
     "subscription": null
    }
@@ -611,12 +372,12 @@
    "price": 422.0,
    "lot": 35,
    "size_cr": 967.0,
-   "gmp": 72.0,
-   "gmp_pct": 17.06,
+   "gmp": 83.0,
+   "gmp_pct": 19.67,
    "gmp_low": 29.0,
-   "gmp_high": 72.0,
+   "gmp_high": 83.0,
    "pe": null,
-   "gmp_updated": "10-Dec 18:37",
+   "gmp_updated": "11-Dec 7:37",
    "url": "https://www.investorgain.com/gmp/lalbaba-engineering-ipo/1929/",
    "nse": null,
    "rhp_url": null,
@@ -635,7 +396,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 2520,
+     "gain_if_allotted": 2905,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -648,7 +409,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 35280,
+     "gain_if_allotted": 40670,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -661,7 +422,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 171360,
+     "gain_if_allotted": 197540,
      "expected_gain": null,
      "return_on_blocked_pct": null
     }
@@ -707,140 +468,14 @@
       {
        "date": "2026-12-10",
        "gmp": 72.0
+      },
+      {
+       "date": "2026-12-11",
+       "gmp": 83.0
       }
      ],
      "direction": "up",
-     "text": "GMP ₹25 → ₹43 → ₹66 → ₹72 since 7 Dec, rising"
-    },
-    "subscription": null
-   }
-  },
-  {
-   "key": "encube-ethicals",
-   "name": "Encube Ethicals",
-   "open": "2026-12-03",
-   "close": "2026-12-07",
-   "allotment": "2026-12-08",
-   "listing": "2026-12-10",
-   "price": 657.0,
-   "lot": 22,
-   "size_cr": 2830.79,
-   "gmp": 213.0,
-   "gmp_pct": 32.42,
-   "gmp_low": 166.0,
-   "gmp_high": 239.0,
-   "pe": 45.88,
-   "gmp_updated": "10-Dec 9:37",
-   "url": "https://www.investorgain.com/gmp/encube-ethicals-ipo/2365/",
-   "nse": null,
-   "rhp_url": null,
-   "rhp_source": null,
-   "phase": "listing_today",
-   "price_high": 657.0,
-   "subscription": null,
-   "anchor_done": null,
-   "categories": [
-    {
-     "category": "retail",
-     "label": "Retail",
-     "min_lots": 1,
-     "min_shares": 22,
-     "min_amount": 14454,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": 4686,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    },
-    {
-     "category": "snii",
-     "label": "Small HNI (sNII)",
-     "min_lots": 14,
-     "min_shares": 308,
-     "min_amount": 202356,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": 65604,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    },
-    {
-     "category": "bnii",
-     "label": "Big HNI (bNII)",
-     "min_lots": 70,
-     "min_shares": 1540,
-     "min_amount": 1011780,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": 328020,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    }
-   ],
-   "best_category": null,
-   "analysis_file": "analysis/encube-ethicals.md",
-   "needs_analysis": false,
-   "card_file": "analysis/encube-ethicals.json",
-   "needs_card": false,
-   "card": {
-    "name": "Encube Ethicals Limited",
-    "source": "rhp",
-    "analysed": "2026-12-01",
-    "verdict": "listing_gains",
-    "verdict_text": "Listing gains only",
-    "summary": "Topical and transdermal pharma maker (US generics, CDMO, Soframycin brand in India) with plants in Goa and Indore; US is ~71% of H1 FY27 revenue.",
-    "financials": "FY26 revenue ₹1,848.7 Cr (+37%), EBITDA ~35.9%, PAT ₹436.7 Cr (23.6%); RoNW 25.2%, debt ~₹213 Cr. ~46x FY26 EPS of ₹14.36 at ₹657.",
-    "quota": "QIB ≤50% · NII ≥15% (sNII 1/3, bNII 2/3) · Retail ≥35% (RHP Offer Structure); 100% OFS of ₹2,830 Cr",
-    "positives": [
-     "Revenue +37% and PAT ~2.8x over FY24–26 with ~36% EBITDA margin and low debt",
-     "Second-largest US topical generics player by volume; 54 ANDAs, clean USFDA record at Goa plant",
-     "ROCE 32% and RoNW 25% in FY26"
-    ],
-    "red_flags": [
-     "100% OFS (₹1,830 Cr promoter, ₹1,000 Cr Quadria): company gets nothing; ~46x P/E",
-     "~71% of H1 FY27 revenue is US-linked; receivables up ~35% in six months and H1 operating cash flow was negative",
-     "Top two customers 21% of FY26 revenue; related-party leases and supply arrangements with promoter group"
-    ],
-    "anchor": "₹846.6 Cr from 86 anchors at ₹657 (2 Dec; incl. SBI Balanced Hybrid, Magnum Equity Ex-Top 100 LS) — single news source; 50% locked 30 days, 50% 90 days",
-    "anchor_grade": "strong",
-    "ai_model": "claude-sonnet-5-5",
-    "ai_prompt_version": "1",
-    "ai_written_at": "2026-12-01T04:10:00Z"
-   },
-   "needs_anchor_update": false,
-   "trend": {
-    "gmp": {
-     "points": [
-      {
-       "date": "2026-12-03",
-       "gmp": 204.0
-      },
-      {
-       "date": "2026-12-04",
-       "gmp": 215.0
-      },
-      {
-       "date": "2026-12-07",
-       "gmp": 234.0
-      },
-      {
-       "date": "2026-12-08",
-       "gmp": 230.0
-      },
-      {
-       "date": "2026-12-09",
-       "gmp": 223.0
-      },
-      {
-       "date": "2026-12-10",
-       "gmp": 213.0
-      }
-     ],
-     "direction": "down",
-     "text": "GMP ₹204 → … → ₹230 → ₹223 → ₹213 since 3 Dec, falling (peak ₹234)"
+     "text": "GMP ₹25 → ₹43 → ₹66 → ₹72 → ₹83 since 7 Dec, rising"
     },
     "subscription": null
    }
@@ -855,17 +490,17 @@
    "price": 13.0,
    "lot": 1153,
    "size_cr": 3350.0,
-   "gmp": 0.7,
-   "gmp_pct": 5.38,
-   "gmp_low": 0.7,
-   "gmp_high": 0.7,
+   "gmp": 0.6,
+   "gmp_pct": 4.62,
+   "gmp_low": 0.6,
+   "gmp_high": 0.6,
    "pe": 19.7,
-   "gmp_updated": "10-Dec 18:28",
+   "gmp_updated": "11-Dec 7:28",
    "url": "https://www.investorgain.com/gmp/oyo-ipo/2095/",
    "nse": null,
    "rhp_url": null,
    "rhp_source": null,
-   "phase": "upcoming",
+   "phase": "open",
    "price_high": 13.0,
    "subscription": null,
    "anchor_done": null,
@@ -879,7 +514,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 807,
+     "gain_if_allotted": 692,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -892,7 +527,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 11299,
+     "gain_if_allotted": 9685,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -905,7 +540,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 54076,
+     "gain_if_allotted": 46351,
      "expected_gain": null,
      "return_on_blocked_pct": null
     }
@@ -937,7 +572,7 @@
     "ai_prompt_version": "1",
     "ai_written_at": "2026-12-07T13:45:00Z"
    },
-   "needs_anchor_update": false,
+   "needs_anchor_update": true,
    "trend": {
     "gmp": {
      "points": [
@@ -956,10 +591,14 @@
       {
        "date": "2026-12-10",
        "gmp": 0.7
+      },
+      {
+       "date": "2026-12-11",
+       "gmp": 0.6
       }
      ],
      "direction": "flat",
-     "text": "GMP ₹0.6 → ₹0.4 → ₹0.35 → ₹0.7 since 7 Dec, steady"
+     "text": "GMP ₹0.6 → ₹0.4 → ₹0.35 → ₹0.7 → ₹0.6 since 7 Dec, steady"
     },
     "subscription": null
    }
@@ -974,17 +613,17 @@
    "price": 127.0,
    "lot": 118,
    "size_cr": 1329.57,
-   "gmp": 36.0,
-   "gmp_pct": 28.35,
+   "gmp": 40.0,
+   "gmp_pct": 31.5,
    "gmp_low": 25.5,
-   "gmp_high": 36.0,
+   "gmp_high": 40.0,
    "pe": -43.94,
-   "gmp_updated": "10-Dec 18:37",
+   "gmp_updated": "11-Dec 7:37",
    "url": "https://www.investorgain.com/gmp/atomberg-technologies-ipo/2381/",
    "nse": null,
    "rhp_url": null,
    "rhp_source": null,
-   "phase": "upcoming",
+   "phase": "open",
    "price_high": 127.0,
    "subscription": null,
    "anchor_done": null,
@@ -998,7 +637,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 4248,
+     "gain_if_allotted": 4720,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -1011,7 +650,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 59472,
+     "gain_if_allotted": 66080,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -1024,7 +663,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 284616,
+     "gain_if_allotted": 316240,
      "expected_gain": null,
      "return_on_blocked_pct": null
     }
@@ -1059,7 +698,7 @@
     "ai_prompt_version": "1",
     "ai_written_at": "2026-12-07T14:00:00Z"
    },
-   "needs_anchor_update": false,
+   "needs_anchor_update": true,
    "trend": {
     "gmp": {
      "points": [
@@ -1074,10 +713,14 @@
       {
        "date": "2026-12-10",
        "gmp": 36.0
+      },
+      {
+       "date": "2026-12-11",
+       "gmp": 40.0
       }
      ],
      "direction": "up",
-     "text": "GMP ₹24 → ₹25 → ₹36 since 8 Dec, rising"
+     "text": "GMP ₹24 → ₹25 → ₹36 → ₹40 since 8 Dec, rising"
     },
     "subscription": null
    }
@@ -1092,17 +735,17 @@
    "price": 642.0,
    "lot": 23,
    "size_cr": 550.0,
-   "gmp": 10.0,
-   "gmp_pct": 1.56,
+   "gmp": 14.0,
+   "gmp_pct": 2.18,
    "gmp_low": 5.0,
    "gmp_high": 80.0,
    "pe": 47.52,
-   "gmp_updated": "10-Dec 18:37",
+   "gmp_updated": "11-Dec 7:37",
    "url": "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/",
    "nse": null,
    "rhp_url": null,
    "rhp_source": null,
-   "phase": "awaiting_listing",
+   "phase": "listing_today",
    "price_high": 642.0,
    "subscription": null,
    "anchor_done": null,
@@ -1116,7 +759,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 230,
+     "gain_if_allotted": 322,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -1129,7 +772,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 3220,
+     "gain_if_allotted": 4508,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -1142,7 +785,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 15640,
+     "gain_if_allotted": 21896,
      "expected_gain": null,
      "return_on_blocked_pct": null
     }
@@ -1182,10 +825,6 @@
     "gmp": {
      "points": [
       {
-       "date": "2026-12-03",
-       "gmp": 35.0
-      },
-      {
        "date": "2026-12-04",
        "gmp": 29.0
       },
@@ -1204,10 +843,14 @@
       {
        "date": "2026-12-10",
        "gmp": 10.0
+      },
+      {
+       "date": "2026-12-11",
+       "gmp": 14.0
       }
      ],
      "direction": "down",
-     "text": "GMP ₹35 → … → ₹5 → ₹5 → ₹10 since 3 Dec, falling"
+     "text": "GMP ₹29 → … → ₹5 → ₹10 → ₹14 since 4 Dec, falling"
     },
     "subscription": null
    }
@@ -1222,17 +865,17 @@
    "price": 473.0,
    "lot": 31,
    "size_cr": 1112.6,
-   "gmp": 11.5,
-   "gmp_pct": 2.43,
+   "gmp": 12.0,
+   "gmp_pct": 2.54,
    "gmp_low": 3.75,
    "gmp_high": 45.0,
    "pe": 17.57,
-   "gmp_updated": "10-Dec 18:37",
+   "gmp_updated": "11-Dec 7:37",
    "url": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
    "nse": null,
    "rhp_url": null,
    "rhp_source": "sebi",
-   "phase": "awaiting_listing",
+   "phase": "listing_today",
    "price_high": 473.0,
    "subscription": null,
    "anchor_done": null,
@@ -1246,7 +889,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 356,
+     "gain_if_allotted": 372,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -1259,7 +902,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 4991,
+     "gain_if_allotted": 5208,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -1272,7 +915,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 24598,
+     "gain_if_allotted": 25668,
      "expected_gain": null,
      "return_on_blocked_pct": null
     }
@@ -1304,10 +947,6 @@
     "gmp": {
      "points": [
       {
-       "date": "2026-12-03",
-       "gmp": 26.0
-      },
-      {
        "date": "2026-12-04",
        "gmp": 15.0
       },
@@ -1326,10 +965,14 @@
       {
        "date": "2026-12-10",
        "gmp": 11.5
+      },
+      {
+       "date": "2026-12-11",
+       "gmp": 12.0
       }
      ],
-     "direction": "down",
-     "text": "GMP ₹26 → … → ₹4 → ₹3.25 → ₹11.5 since 3 Dec, falling"
+     "direction": "flat",
+     "text": "GMP ₹15 → … → ₹3.25 → ₹11.5 → ₹12 since 4 Dec, steady"
     },
     "subscription": null
    }
@@ -1349,12 +992,12 @@
    "gmp_low": 0.0,
    "gmp_high": 2.5,
    "pe": 59.12,
-   "gmp_updated": "10-Dec 18:37",
+   "gmp_updated": "11-Dec 7:37",
    "url": "https://www.investorgain.com/gmp/travelstack-tech-ipo/2065/",
    "nse": null,
    "rhp_url": null,
    "rhp_source": null,
-   "phase": "awaiting_listing",
+   "phase": "listing_today",
    "price_high": 175.0,
    "subscription": null,
    "anchor_done": null,
@@ -1467,7 +1110,7 @@
    "gmp_low": 0.5,
    "gmp_high": 19.0,
    "pe": 20.54,
-   "gmp_updated": "10-Dec 18:37",
+   "gmp_updated": "11-Dec 7:37",
    "url": "https://www.investorgain.com/gmp/gujarat-victory-forging-ipo/2237/",
    "nse": null,
    "rhp_url": null,
@@ -1551,10 +1194,6 @@
     "gmp": {
      "points": [
       {
-       "date": "2026-12-03",
-       "gmp": 19.0
-      },
-      {
        "date": "2026-12-04",
        "gmp": 21.0
       },
@@ -1573,10 +1212,265 @@
       {
        "date": "2026-12-10",
        "gmp": 0.5
+      },
+      {
+       "date": "2026-12-11",
+       "gmp": 0.5
       }
      ],
      "direction": "down",
-     "text": "GMP ₹19 → … → ₹5.5 → ₹0.5 → ₹0.5 since 3 Dec, falling (peak ₹21)"
+     "text": "GMP ₹21 → … → ₹0.5 → ₹0.5 → ₹0.5 since 4 Dec, falling"
+    },
+    "subscription": null
+   }
+  },
+  {
+   "key": "milestone-gears",
+   "name": "Milestone Gears",
+   "open": "2026-12-08",
+   "close": "2026-12-10",
+   "allotment": "2026-12-11",
+   "listing": "2026-12-15",
+   "price": 222.0,
+   "lot": 67,
+   "size_cr": 975.0,
+   "gmp": 1.0,
+   "gmp_pct": 0.45,
+   "gmp_low": 1.0,
+   "gmp_high": 20.0,
+   "pe": 59.68,
+   "gmp_updated": "11-Dec 7:37",
+   "url": "https://www.investorgain.com/gmp/milestone-gears-ipo/2053/",
+   "nse": null,
+   "rhp_url": null,
+   "rhp_source": null,
+   "phase": "awaiting_listing",
+   "price_high": 222.0,
+   "subscription": null,
+   "anchor_done": null,
+   "categories": [
+    {
+     "category": "retail",
+     "label": "Retail",
+     "min_lots": 1,
+     "min_shares": 67,
+     "min_amount": 14874,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": 67,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "snii",
+     "label": "Small HNI (sNII)",
+     "min_lots": 14,
+     "min_shares": 938,
+     "min_amount": 208236,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": 938,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "bnii",
+     "label": "Big HNI (bNII)",
+     "min_lots": 68,
+     "min_shares": 4556,
+     "min_amount": 1011432,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": 4556,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    }
+   ],
+   "best_category": null,
+   "analysis_file": "analysis/milestone-gears.md",
+   "needs_analysis": true,
+   "card_file": "analysis/milestone-gears.json",
+   "needs_card": false,
+   "card": {
+    "name": "Milestone Gears Limited",
+    "source": "web",
+    "analysed": "2026-12-03",
+    "verdict": "pending",
+    "verdict_text": "Analysis pending",
+    "summary": "Precision gears and transmission components for tractors, EVs, heavy machinery and construction equipment; nine plants in Punjab, Haryana and Himachal Pradesh.",
+    "financials": "FY26 revenue ₹728.10 Cr (+37% from ₹530.17 Cr). Issue ₹975 Cr: ₹800 Cr fresh (₹375 Cr debt repayment, ₹318 Cr Solan plant) plus ₹175 Cr OFS; band ₹211-222.",
+    "quota": "not found (RHP not yet analysed)",
+    "positives": [],
+    "red_flags": [],
+    "anchor": "₹292.5 Cr from 25 anchors at ₹222 (Kotak Small Cap Fund ₹60 Cr; Invesco India Manufacturing Fund, Clarus Capital, Kotak Mahindra Life)",
+    "anchor_grade": "strong",
+    "ai_model": "claude-sonnet-5-5",
+    "ai_prompt_version": "1",
+    "ai_written_at": "2026-12-08T03:45:00Z"
+   },
+   "needs_anchor_update": false,
+   "trend": {
+    "gmp": {
+     "points": [
+      {
+       "date": "2026-12-04",
+       "gmp": 13.0
+      },
+      {
+       "date": "2026-12-07",
+       "gmp": 5.0
+      },
+      {
+       "date": "2026-12-08",
+       "gmp": 5.0
+      },
+      {
+       "date": "2026-12-09",
+       "gmp": 5.0
+      },
+      {
+       "date": "2026-12-10",
+       "gmp": 1.0
+      },
+      {
+       "date": "2026-12-11",
+       "gmp": 1.0
+      }
+     ],
+     "direction": "down",
+     "text": "GMP ₹13 → … → ₹5 → ₹1 → ₹1 since 4 Dec, falling"
+    },
+    "subscription": null
+   }
+  },
+  {
+   "key": "mehta-hitech",
+   "name": "Mehta Hitech",
+   "open": "2026-12-08",
+   "close": "2026-12-10",
+   "allotment": "2026-12-11",
+   "listing": "2026-12-15",
+   "price": 240.0,
+   "lot": 60,
+   "size_cr": 153.24,
+   "gmp": 21.0,
+   "gmp_pct": 8.75,
+   "gmp_low": 21.0,
+   "gmp_high": 30.0,
+   "pe": 35.4,
+   "gmp_updated": "11-Dec 7:37",
+   "url": "https://www.investorgain.com/gmp/mehta-hitech-ipo/2086/",
+   "nse": null,
+   "rhp_url": null,
+   "rhp_source": null,
+   "phase": "awaiting_listing",
+   "price_high": 240.0,
+   "subscription": null,
+   "anchor_done": null,
+   "categories": [
+    {
+     "category": "retail",
+     "label": "Retail",
+     "min_lots": 1,
+     "min_shares": 60,
+     "min_amount": 14400,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": 1260,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "snii",
+     "label": "Small HNI (sNII)",
+     "min_lots": 14,
+     "min_shares": 840,
+     "min_amount": 201600,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": 17640,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "bnii",
+     "label": "Big HNI (bNII)",
+     "min_lots": 70,
+     "min_shares": 4200,
+     "min_amount": 1008000,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": 88200,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    }
+   ],
+   "best_category": null,
+   "analysis_file": "analysis/mehta-hitech.md",
+   "needs_analysis": false,
+   "card_file": "analysis/mehta-hitech.json",
+   "needs_card": false,
+   "card": {
+    "name": "Mehta Hitech Industries Limited",
+    "source": "rhp",
+    "analysed": "2026-12-02",
+    "verdict": "neutral",
+    "verdict_text": "Neutral (price band awaited)",
+    "summary": "Ahmedabad maker of CO2/fiber laser machines, CNC routers and digital printers plus consumables; 100% fresh issue of 63.96 lakh shares for a Sanand plant and working capital.",
+    "financials": "FY26 revenue ₹329.15 Cr (+28.5%), EBITDA margin 6.0% (11.5% in FY25), PAT ₹11.98 Cr (down 35%), ROE 21.7%; Q1 FY27 operating cash flow -₹3.47 Cr.",
+    "quota": "QIB not more than 50% · NII not less than 15% (sNII one-third, bNII two-thirds) · Retail not less than 35% (RHP Issue Structure); employee reservation up to 1,20,000 shares",
+    "positives": [
+     "Revenue ₹195 Cr to ₹329 Cr in two years; top 10 customers only 16% of FY26 revenue",
+     "Fresh issue only: ₹75 Cr to a Sanand plant and ₹30 Cr to working capital, with recurring consumables sales"
+    ],
+    "red_flags": [
+     "FY26 EBITDA margin halved to 6.0% and PAT fell about 35%; operating cash flow negative in FY25 and Q1 FY27",
+     "All units on leased land (most leases under a year), all in Gujarat; Sanand project not bank-appraised",
+     "Placements at ₹190 per share shortly before the IPO; promoters hold 92.78%"
+    ],
+    "anchor": "₹45.19 Cr from 8 anchors at ₹240 (largest Aarth AIF ₹9.17 Cr; Finavenue, Ashika Global, SB Opportunities etc.); mostly small AIFs/trusts",
+    "anchor_grade": "weak",
+    "ai_model": "claude-sonnet-5-5",
+    "ai_prompt_version": "1",
+    "ai_written_at": "2026-12-08T03:45:00Z"
+   },
+   "needs_anchor_update": false,
+   "trend": {
+    "gmp": {
+     "points": [
+      {
+       "date": "2026-12-04",
+       "gmp": 30.0
+      },
+      {
+       "date": "2026-12-07",
+       "gmp": 28.5
+      },
+      {
+       "date": "2026-12-08",
+       "gmp": 25.0
+      },
+      {
+       "date": "2026-12-09",
+       "gmp": 24.0
+      },
+      {
+       "date": "2026-12-10",
+       "gmp": 23.0
+      },
+      {
+       "date": "2026-12-11",
+       "gmp": 21.0
+      }
+     ],
+     "direction": "down",
+     "text": "GMP ₹30 → … → ₹24 → ₹23 → ₹21 since 4 Dec, falling"
     },
     "subscription": null
    }
@@ -1596,7 +1490,7 @@
    "gmp_low": 0.0,
    "gmp_high": 0.0,
    "pe": null,
-   "gmp_updated": "10-Dec 5:55",
+   "gmp_updated": "11-Dec 5:55",
    "url": "https://www.investorgain.com/gmp/svatantra-microfin-ipo/2374/",
    "nse": null,
    "rhp_url": null,

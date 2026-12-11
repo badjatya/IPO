@@ -1,0 +1,17 @@
+{"date":"2026-12-11","session":"AM",
+"headline":"Veritas & InCred close today with ~1% GMP — skip for listing gains; Atomberg (GMP ~31%, loss-making) and OYO open today; no live subscription (NSE blocked)",
+"ipos":{
+"veritas-finance":{"verdict":"avoid","verdict_text":"Avoid for listing gains","best_category":null,"category_note":"Closes today. GMP steady ₹3 (~0.9%) — no listing gain expected. Anchor book not found; analysis pending (RHP link unavailable)."},
+"incred-holdings":{"verdict":"avoid","verdict_text":"Avoid for listing gains","best_category":null,"category_note":"Closes today. GMP falling ₹4 → ₹1.25 (~1%) — no listing gain expected. Analysis pending (RHP link unavailable)."},
+"social-worth-technologies":{"category_note":"Closes 14 Dec. GMP falling ₹8.5 → ₹2 (~1%) at ~2.3x book — listing gains unlikely; anchor book not found. Recheck on 14 Dec."},
+"lalbaba-engineering":{"category_note":"Closes 14 Dec. GMP rising ₹25 → ₹83 (~20%); analysis pending (RHP unavailable) — watchlist, check RHP and subscription before applying."},
+"oyo":{"category_note":"Opens today at ₹13. GMP ₹0.6 (~5%), steady — thin grey-market gain; analysis pending. Recheck 15 Dec."},
+"atomberg-technologies":{"category_note":"Opens today. GMP rising ₹24 → ₹40 (~31%) but loss-making (negative P/E) — apply only if you'd hold; check subscription on 15 Dec."},
+"tmc-transformers":{"category_note":"Lists today. GMP ₹14 (~2.2%) at ~48x P/E — modest listing expected."},
+"integris-medtech":{"category_note":"Lists today. GMP ₹12 (~2.5%) — modest listing expected."},
+"travelstack-tech":{"category_note":"Lists today. GMP ~₹2.5 at ~59x P/E — flat listing expected."},
+"gujarat-victory-forging":{"category_note":"Closed 9 Dec. GMP ₹0.5 (~0.3%) — no listing gain expected. Lists 14 Dec."},
+"milestone-gears":{"verdict":"avoid","verdict_text":"Avoid for listing gains","best_category":null,"category_note":"Closed 10 Dec. GMP ₹1 (~0.5%) at ~60x P/E — no listing gain expected. Lists 15 Dec."},
+"mehta-hitech":{"verdict":"listing_gains","verdict_text":"Listing gains only","best_category":"Retail","category_note":"Closed 10 Dec. GMP falling ₹30 → ₹21 (~9%); anchors weak. Lists 15 Dec."}
+},
+"notes":["NSE blocked (403): no live subscription or allotment odds; web search found none.","Listing prices for 11 Dec listings (TMC, Integris, Travelstack) not out yet; outcomes for these and Monomark, Matangi, Swara, Encube not recorded (no NSE symbol).","Analysis pending (RHP link unavailable): Veritas, InCred, Lalbaba, OYO, Integris, Milestone, Svatantra. Anchor books not found for Veritas, Social Worth, Lalbaba, OYO, Atomberg."]}
