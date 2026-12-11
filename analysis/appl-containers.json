@@ -1,0 +1,20 @@
+{
+ "name": "APPL Containers Limited",
+ "source": "web",
+ "analysed": "2026-12-11",
+ "verdict": "pending",
+ "verdict_text": "Analysis pending",
+ "summary": "Packaging/containers maker; ~₹307 Cr issue combining a small fresh issue and an OFS (per web DRHP coverage); RHP not yet read.",
+ "financials": "Not found (RHP not read)",
+ "quota": "Not yet analysed from the RHP.",
+ "positives": [],
+ "red_flags": [
+  "Part of issue is OFS",
+  "Financials and valuation not yet checked from the RHP"
+ ],
+ "anchor": "Pending — anchor bidding not yet held",
+ "anchor_grade": "pending",
+ "ai_model": "claude-sonnet-5-5",
+ "ai_prompt_version": "1",
+ "ai_written_at": "2026-12-11T14:00:00Z"
+}

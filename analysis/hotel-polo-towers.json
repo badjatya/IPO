@@ -1,0 +1,17 @@
+{
+ "name": "Hotel Polo Towers",
+ "source": "web",
+ "analysed": "2026-12-11",
+ "verdict": "pending",
+ "verdict_text": "Watchlist",
+ "summary": "Hotel company that has announced an IPO; dates, size and price band not announced.",
+ "financials": "Not found",
+ "quota": "Not yet analysed from the RHP.",
+ "positives": [],
+ "red_flags": [],
+ "anchor": "Pending — anchor bidding not yet held",
+ "anchor_grade": "pending",
+ "ai_model": "claude-sonnet-5-5",
+ "ai_prompt_version": "1",
+ "ai_written_at": "2026-12-11T14:00:00Z"
+}

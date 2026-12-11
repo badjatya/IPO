@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T09:07+05:30",
+ "generated_at": "2026-12-11T19:07+05:30",
  "date": "2026-12-11",
  "ipos": [
   {
@@ -12,16 +12,16 @@
    "price": 351.0,
    "lot": 42,
    "size_cr": 1183.57,
-   "gmp": 3.0,
-   "gmp_pct": 0.85,
-   "gmp_low": 3.0,
+   "gmp": null,
+   "gmp_pct": 0.0,
+   "gmp_low": 0.0,
    "gmp_high": 7.0,
    "pe": 13.95,
-   "gmp_updated": "11-Dec 7:37",
+   "gmp_updated": "11-Dec 18:02",
    "url": "https://www.investorgain.com/gmp/veritas-finance-ipo/1614/",
    "nse": null,
-   "rhp_url": null,
-   "rhp_source": null,
+   "rhp_url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796963161800.pdf",
+   "rhp_source": "sebi",
    "phase": "closing_today",
    "price_high": 351.0,
    "subscription": null,
@@ -36,7 +36,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 126,
+     "gain_if_allotted": null,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -49,7 +49,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 1764,
+     "gain_if_allotted": null,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -62,7 +62,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 8568,
+     "gain_if_allotted": null,
      "expected_gain": null,
      "return_on_blocked_pct": null
     }
@@ -130,12 +130,12 @@
    "price": 130.0,
    "lot": 115,
    "size_cr": 1494.05,
-   "gmp": 1.25,
-   "gmp_pct": 0.96,
-   "gmp_low": 1.25,
+   "gmp": 0.85,
+   "gmp_pct": 0.65,
+   "gmp_low": 0.85,
    "gmp_high": 4.0,
    "pe": 20.97,
-   "gmp_updated": "11-Dec 7:37",
+   "gmp_updated": "11-Dec 18:02",
    "url": "https://www.investorgain.com/gmp/incred-holdings-ipo/2051/",
    "nse": null,
    "rhp_url": null,
@@ -154,7 +154,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 144,
+     "gain_if_allotted": 98,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -167,7 +167,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 2012,
+     "gain_if_allotted": 1368,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -180,7 +180,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 9631,
+     "gain_if_allotted": 6549,
      "expected_gain": null,
      "return_on_blocked_pct": null
     }
@@ -230,11 +230,129 @@
       },
       {
        "date": "2026-12-11",
-       "gmp": 1.25
+       "gmp": 0.85
       }
      ],
      "direction": "down",
-     "text": "GMP ₹4 → … → ₹2 → ₹1.25 → ₹1.25 since 4 Dec, falling"
+     "text": "GMP ₹4 → … → ₹2 → ₹1.25 → ₹0.85 since 4 Dec, falling"
+    },
+    "subscription": null
+   }
+  },
+  {
+   "key": "lalbaba-engineering",
+   "name": "Lalbaba Engineering",
+   "open": "2026-12-10",
+   "close": "2026-12-14",
+   "allotment": "2026-12-15",
+   "listing": "2026-12-17",
+   "price": 422.0,
+   "lot": 35,
+   "size_cr": 967.0,
+   "gmp": 85.0,
+   "gmp_pct": 20.14,
+   "gmp_low": 29.0,
+   "gmp_high": 85.0,
+   "pe": 60.55,
+   "gmp_updated": "11-Dec 18:02",
+   "url": "https://www.investorgain.com/gmp/lalbaba-engineering-ipo/1929/",
+   "nse": null,
+   "rhp_url": null,
+   "rhp_source": null,
+   "phase": "open",
+   "price_high": 422.0,
+   "subscription": null,
+   "anchor_done": null,
+   "categories": [
+    {
+     "category": "retail",
+     "label": "Retail",
+     "min_lots": 1,
+     "min_shares": 35,
+     "min_amount": 14770,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": 2975,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "snii",
+     "label": "Small HNI (sNII)",
+     "min_lots": 14,
+     "min_shares": 490,
+     "min_amount": 206780,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": 41650,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "bnii",
+     "label": "Big HNI (bNII)",
+     "min_lots": 68,
+     "min_shares": 2380,
+     "min_amount": 1004360,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": 202300,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    }
+   ],
+   "best_category": null,
+   "analysis_file": "analysis/lalbaba-engineering.md",
+   "needs_analysis": true,
+   "card_file": "analysis/lalbaba-engineering.json",
+   "needs_card": false,
+   "card": {
+    "name": "Lalbaba Engineering Limited",
+    "verdict_text": "Watchlist",
+    "summary": "Maker of seamless steel tubes, precision forgings and rail systems with three plants in West Bengal; DRHP size ~₹1,000 Cr (₹630 Cr fresh, mainly debt repayment, plus OFS), FY25 revenue ₹771.6 Cr and PAT ₹42.4 Cr (per web).",
+    "source": "web",
+    "analysed": "2026-12-07",
+    "verdict": "pending",
+    "positives": [],
+    "red_flags": [],
+    "anchor": "Pending",
+    "anchor_grade": "pending",
+    "quota": "Not found",
+    "financials": "Not yet analysed — RHP not filed",
+    "ai_model": "claude-sonnet-5-5",
+    "ai_prompt_version": "1",
+    "ai_written_at": "2026-12-07T04:00:00Z"
+   },
+   "needs_anchor_update": true,
+   "trend": {
+    "gmp": {
+     "points": [
+      {
+       "date": "2026-12-07",
+       "gmp": 25.0
+      },
+      {
+       "date": "2026-12-08",
+       "gmp": 43.0
+      },
+      {
+       "date": "2026-12-09",
+       "gmp": 66.0
+      },
+      {
+       "date": "2026-12-10",
+       "gmp": 72.0
+      },
+      {
+       "date": "2026-12-11",
+       "gmp": 85.0
+      }
+     ],
+     "direction": "up",
+     "text": "GMP ₹25 → ₹43 → ₹66 → ₹72 → ₹85 since 7 Dec, rising"
     },
     "subscription": null
    }
@@ -254,7 +372,7 @@
    "gmp_low": 2.0,
    "gmp_high": 8.0,
    "pe": 23.49,
-   "gmp_updated": "11-Dec 7:37",
+   "gmp_updated": "11-Dec 18:02",
    "url": "https://www.investorgain.com/gmp/social-worth-technologies-ipo/2319/",
    "nse": null,
    "rhp_url": null,
@@ -363,124 +481,6 @@
    }
   },
   {
-   "key": "lalbaba-engineering",
-   "name": "Lalbaba Engineering",
-   "open": "2026-12-10",
-   "close": "2026-12-14",
-   "allotment": "2026-12-15",
-   "listing": "2026-12-17",
-   "price": 422.0,
-   "lot": 35,
-   "size_cr": 967.0,
-   "gmp": 83.0,
-   "gmp_pct": 19.67,
-   "gmp_low": 29.0,
-   "gmp_high": 83.0,
-   "pe": null,
-   "gmp_updated": "11-Dec 7:37",
-   "url": "https://www.investorgain.com/gmp/lalbaba-engineering-ipo/1929/",
-   "nse": null,
-   "rhp_url": null,
-   "rhp_source": null,
-   "phase": "open",
-   "price_high": 422.0,
-   "subscription": null,
-   "anchor_done": null,
-   "categories": [
-    {
-     "category": "retail",
-     "label": "Retail",
-     "min_lots": 1,
-     "min_shares": 35,
-     "min_amount": 14770,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": 2905,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    },
-    {
-     "category": "snii",
-     "label": "Small HNI (sNII)",
-     "min_lots": 14,
-     "min_shares": 490,
-     "min_amount": 206780,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": 40670,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    },
-    {
-     "category": "bnii",
-     "label": "Big HNI (bNII)",
-     "min_lots": 68,
-     "min_shares": 2380,
-     "min_amount": 1004360,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": 197540,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    }
-   ],
-   "best_category": null,
-   "analysis_file": "analysis/lalbaba-engineering.md",
-   "needs_analysis": true,
-   "card_file": "analysis/lalbaba-engineering.json",
-   "needs_card": false,
-   "card": {
-    "name": "Lalbaba Engineering Limited",
-    "verdict_text": "Watchlist",
-    "summary": "Maker of seamless steel tubes, precision forgings and rail systems with three plants in West Bengal; DRHP size ~₹1,000 Cr (₹630 Cr fresh, mainly debt repayment, plus OFS), FY25 revenue ₹771.6 Cr and PAT ₹42.4 Cr (per web).",
-    "source": "web",
-    "analysed": "2026-12-07",
-    "verdict": "pending",
-    "positives": [],
-    "red_flags": [],
-    "anchor": "Pending",
-    "anchor_grade": "pending",
-    "quota": "Not found",
-    "financials": "Not yet analysed — RHP not filed",
-    "ai_model": "claude-sonnet-5-5",
-    "ai_prompt_version": "1",
-    "ai_written_at": "2026-12-07T04:00:00Z"
-   },
-   "needs_anchor_update": true,
-   "trend": {
-    "gmp": {
-     "points": [
-      {
-       "date": "2026-12-07",
-       "gmp": 25.0
-      },
-      {
-       "date": "2026-12-08",
-       "gmp": 43.0
-      },
-      {
-       "date": "2026-12-09",
-       "gmp": 66.0
-      },
-      {
-       "date": "2026-12-10",
-       "gmp": 72.0
-      },
-      {
-       "date": "2026-12-11",
-       "gmp": 83.0
-      }
-     ],
-     "direction": "up",
-     "text": "GMP ₹25 → ₹43 → ₹66 → ₹72 → ₹83 since 7 Dec, rising"
-    },
-    "subscription": null
-   }
-  },
-  {
    "key": "oyo",
    "name": "OYO",
    "open": "2026-12-11",
@@ -490,12 +490,12 @@
    "price": 13.0,
    "lot": 1153,
    "size_cr": 3350.0,
-   "gmp": 0.6,
-   "gmp_pct": 4.62,
-   "gmp_low": 0.6,
-   "gmp_high": 0.6,
+   "gmp": 0.4,
+   "gmp_pct": 3.08,
+   "gmp_low": 0.4,
+   "gmp_high": 0.4,
    "pe": 19.7,
-   "gmp_updated": "11-Dec 7:28",
+   "gmp_updated": "11-Dec 18:02",
    "url": "https://www.investorgain.com/gmp/oyo-ipo/2095/",
    "nse": null,
    "rhp_url": null,
@@ -514,7 +514,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 692,
+     "gain_if_allotted": 461,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -527,7 +527,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 9685,
+     "gain_if_allotted": 6457,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -540,7 +540,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 46351,
+     "gain_if_allotted": 30900,
      "expected_gain": null,
      "return_on_blocked_pct": null
     }
@@ -594,11 +594,11 @@
       },
       {
        "date": "2026-12-11",
-       "gmp": 0.6
+       "gmp": 0.4
       }
      ],
-     "direction": "flat",
-     "text": "GMP ₹0.6 → ₹0.4 → ₹0.35 → ₹0.7 → ₹0.6 since 7 Dec, steady"
+     "direction": "down",
+     "text": "GMP ₹0.6 → ₹0.4 → ₹0.35 → ₹0.7 → ₹0.4 since 7 Dec, falling (peak ₹0.7)"
     },
     "subscription": null
    }
@@ -613,12 +613,12 @@
    "price": 127.0,
    "lot": 118,
    "size_cr": 1329.57,
-   "gmp": 40.0,
-   "gmp_pct": 31.5,
+   "gmp": 49.5,
+   "gmp_pct": 38.98,
    "gmp_low": 25.5,
-   "gmp_high": 40.0,
+   "gmp_high": 49.5,
    "pe": -43.94,
-   "gmp_updated": "11-Dec 7:37",
+   "gmp_updated": "11-Dec 18:02",
    "url": "https://www.investorgain.com/gmp/atomberg-technologies-ipo/2381/",
    "nse": null,
    "rhp_url": null,
@@ -637,7 +637,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 4720,
+     "gain_if_allotted": 5841,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -650,7 +650,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 66080,
+     "gain_if_allotted": 81774,
      "expected_gain": null,
      "return_on_blocked_pct": null
     },
@@ -663,7 +663,7 @@
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
-     "gain_if_allotted": 316240,
+     "gain_if_allotted": 391347,
      "expected_gain": null,
      "return_on_blocked_pct": null
     }
@@ -716,11 +716,129 @@
       },
       {
        "date": "2026-12-11",
-       "gmp": 40.0
+       "gmp": 49.5
       }
      ],
      "direction": "up",
-     "text": "GMP ₹24 → ₹25 → ₹36 → ₹40 since 8 Dec, rising"
+     "text": "GMP ₹24 → ₹25 → ₹36 → ₹49.5 since 8 Dec, rising"
+    },
+    "subscription": null
+   }
+  },
+  {
+   "key": "travelstack-tech",
+   "name": "Travelstack Tech",
+   "open": "2026-12-04",
+   "close": "2026-12-08",
+   "allotment": "2026-12-09",
+   "listing": "2026-12-11",
+   "price": 175.0,
+   "lot": 85,
+   "size_cr": 662.65,
+   "gmp": null,
+   "gmp_pct": 0.0,
+   "gmp_low": 0.0,
+   "gmp_high": 2.5,
+   "pe": 59.12,
+   "gmp_updated": "11-Dec 9:37",
+   "url": "https://www.investorgain.com/gmp/travelstack-tech-ipo/2065/",
+   "nse": null,
+   "rhp_url": null,
+   "rhp_source": null,
+   "phase": "listing_today",
+   "price_high": 175.0,
+   "subscription": null,
+   "anchor_done": null,
+   "categories": [
+    {
+     "category": "retail",
+     "label": "Retail",
+     "min_lots": 1,
+     "min_shares": 85,
+     "min_amount": 14875,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": null,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "snii",
+     "label": "Small HNI (sNII)",
+     "min_lots": 14,
+     "min_shares": 1190,
+     "min_amount": 208250,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": null,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "bnii",
+     "label": "Big HNI (bNII)",
+     "min_lots": 68,
+     "min_shares": 5780,
+     "min_amount": 1011500,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": null,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    }
+   ],
+   "best_category": null,
+   "analysis_file": "analysis/travelstack-tech.md",
+   "needs_analysis": false,
+   "card_file": "analysis/travelstack-tech.json",
+   "needs_card": false,
+   "card": {
+    "name": "Travelstack Tech Limited",
+    "source": "rhp",
+    "analysed": "2026-12-01",
+    "verdict": "neutral",
+    "verdict_text": "Neutral",
+    "summary": "Runs TravelPlus, a hotels-focused corporate travel platform (528 enterprise clients, 31,575 hotels, FY26 GTV ₹1,139 Cr) plus FabHotels/Via private-label brands; ₹662.65 Cr IPO is ₹200 Cr fresh plus a ~₹463 Cr OFS.",
+    "financials": "FY26 revenue ₹968 Cr (+35%), PAT ₹43 Cr but pre-tax profit only ₹5.6 Cr (₹37.5 Cr tax credit); operating cash flow negative every period.",
+    "quota": "QIB ≥75% · NII ≤15% (sNII 1/3, bNII 2/3) · Retail ≤10% · employee reservation not found",
+    "positives": [
+     "Revenue +35% in FY26 and profitable for two years after large FY24 losses",
+     "Sticky enterprise clients: net GTV retention 141-201% across cohorts",
+     "Asset-light model with 528 clients and 31,575 hotels"
+    ],
+    "red_flags": [
+     "~70% of the issue is OFS; promoters, Accel, Qualcomm and others are selling",
+     "~57-61x tax-aided FY26 EPS with 1.8-3.2% margins and no listed peers",
+     "Negative operating cash flow in every period; FY26 PAT driven by a deferred tax credit"
+    ],
+    "anchor": "Raised ~₹298 Cr from anchors; HDFC Mutual Fund took ~₹75 Cr (>25% of the book). Other names not found. Lock-in 50% 30 days, 50% 90 days.",
+    "anchor_grade": "average",
+    "ai_model": "claude-sonnet-5-5",
+    "ai_prompt_version": "1",
+    "ai_written_at": "2026-12-04T13:45:00Z"
+   },
+   "needs_anchor_update": false,
+   "trend": {
+    "gmp": {
+     "points": [
+      {
+       "date": "2026-12-03",
+       "gmp": 2.0
+      },
+      {
+       "date": "2026-12-04",
+       "gmp": 2.5
+      },
+      {
+       "date": "2026-12-07",
+       "gmp": 2.5
+      }
+     ],
+     "direction": "flat",
+     "text": "GMP ₹2 → ₹2.5 → ₹2.5 since 3 Dec, steady"
     },
     "subscription": null
    }
@@ -740,7 +858,7 @@
    "gmp_low": 5.0,
    "gmp_high": 80.0,
    "pe": 47.52,
-   "gmp_updated": "11-Dec 7:37",
+   "gmp_updated": "11-Dec 9:37",
    "url": "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/",
    "nse": null,
    "rhp_url": null,
@@ -870,7 +988,7 @@
    "gmp_low": 3.75,
    "gmp_high": 45.0,
    "pe": 17.57,
-   "gmp_updated": "11-Dec 7:37",
+   "gmp_updated": "11-Dec 9:37",
    "url": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
    "nse": null,
    "rhp_url": null,
@@ -978,27 +1096,27 @@
    }
   },
   {
-   "key": "travelstack-tech",
-   "name": "Travelstack Tech",
-   "open": "2026-12-04",
-   "close": "2026-12-08",
-   "allotment": "2026-12-09",
-   "listing": "2026-12-11",
-   "price": 175.0,
-   "lot": 85,
-   "size_cr": 662.65,
+   "key": "sillverton-industries",
+   "name": "Sillverton Industries",
+   "open": "2026-12-16",
+   "close": "2026-12-18",
+   "allotment": "2026-12-21",
+   "listing": "2026-12-23",
+   "price": 72.0,
+   "lot": 208,
+   "size_cr": 425.0,
    "gmp": null,
    "gmp_pct": 0.0,
    "gmp_low": 0.0,
-   "gmp_high": 2.5,
-   "pe": 59.12,
-   "gmp_updated": "11-Dec 7:37",
-   "url": "https://www.investorgain.com/gmp/travelstack-tech-ipo/2065/",
+   "gmp_high": 0.0,
+   "pe": 17.39,
+   "gmp_updated": "11-Dec 17:53",
+   "url": "https://www.investorgain.com/gmp/sillverton-industries-ipo/1814/",
    "nse": null,
-   "rhp_url": null,
-   "rhp_source": null,
-   "phase": "listing_today",
-   "price_high": 175.0,
+   "rhp_url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796988474377.pdf",
+   "rhp_source": "sebi",
+   "phase": "upcoming",
+   "price_high": 72.0,
    "subscription": null,
    "anchor_done": null,
    "categories": [
@@ -1006,8 +1124,8 @@
      "category": "retail",
      "label": "Retail",
      "min_lots": 1,
-     "min_shares": 85,
-     "min_amount": 14875,
+     "min_shares": 208,
+     "min_amount": 14976,
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
@@ -1019,8 +1137,181 @@
      "category": "snii",
      "label": "Small HNI (sNII)",
      "min_lots": 14,
-     "min_shares": 1190,
-     "min_amount": 208250,
+     "min_shares": 2912,
+     "min_amount": 209664,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": null,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "bnii",
+     "label": "Big HNI (bNII)",
+     "min_lots": 67,
+     "min_shares": 13936,
+     "min_amount": 1003392,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": null,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    }
+   ],
+   "best_category": null,
+   "analysis_file": "analysis/sillverton-industries.md",
+   "needs_analysis": true,
+   "card_file": "analysis/sillverton-industries.json",
+   "needs_card": true,
+   "card": null,
+   "needs_anchor_update": false,
+   "trend": {
+    "gmp": null,
+    "subscription": null
+   }
+  },
+  {
+   "key": "svatantra-microfin",
+   "name": "Svatantra Microfin",
+   "open": "2026-12-16",
+   "close": "2026-12-18",
+   "allotment": "2026-12-21",
+   "listing": "2026-12-23",
+   "price": 110.0,
+   "lot": 136,
+   "size_cr": 2116.21,
+   "gmp": null,
+   "gmp_pct": 0.0,
+   "gmp_low": 0.0,
+   "gmp_high": 0.0,
+   "pe": 13.6,
+   "gmp_updated": "11-Dec 18:02",
+   "url": "https://www.investorgain.com/gmp/svatantra-microfin-ipo/2374/",
+   "nse": null,
+   "rhp_url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796980663611.pdf",
+   "rhp_source": "sebi",
+   "phase": "upcoming",
+   "price_high": 110.0,
+   "subscription": null,
+   "anchor_done": null,
+   "categories": [
+    {
+     "category": "retail",
+     "label": "Retail",
+     "min_lots": 1,
+     "min_shares": 136,
+     "min_amount": 14960,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": null,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "snii",
+     "label": "Small HNI (sNII)",
+     "min_lots": 14,
+     "min_shares": 1904,
+     "min_amount": 209440,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": null,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "bnii",
+     "label": "Big HNI (bNII)",
+     "min_lots": 67,
+     "min_shares": 9112,
+     "min_amount": 1002320,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": null,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    }
+   ],
+   "best_category": null,
+   "analysis_file": "analysis/svatantra-microfin.md",
+   "needs_analysis": true,
+   "card_file": "analysis/svatantra-microfin.json",
+   "needs_card": false,
+   "card": {
+    "name": "Svatantra Microfin Limited",
+    "source": "web",
+    "analysed": "2026-12-08",
+    "verdict": "pending",
+    "verdict_text": "Watchlist",
+    "summary": "Ananya Birla-led microfinance NBFC (2nd largest NBFC-MFI by AUM; 2,123 branches, 20 states, 4.2 million borrowers); ₹3,000 Cr IPO = ₹1,500 Cr fresh + ₹1,500 Cr OFS (per web); SEBI nod received, dates not announced.",
+    "financials": "FY26 net profit ₹649.4 Cr, up 45.8% (per web DRHP coverage).",
+    "quota": "Not yet analysed from the RHP.",
+    "positives": [
+     "Second-largest NBFC-MFI by microfinance AUM (per web)",
+     "FY26 profit up ~46% (per web)"
+    ],
+    "red_flags": [
+     "Half the issue is OFS",
+     "Microfinance asset-quality and regulatory cyclicality"
+    ],
+    "anchor": "Pending — dates not announced",
+    "anchor_grade": "pending"
+   },
+   "needs_anchor_update": false,
+   "trend": {
+    "gmp": null,
+    "subscription": null
+   }
+  },
+  {
+   "key": "appl-containers",
+   "name": "Appl Containers",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "allotment": "2026-12-22",
+   "listing": "2026-12-24",
+   "price": 819.0,
+   "lot": 18,
+   "size_cr": 306.72,
+   "gmp": null,
+   "gmp_pct": 0.0,
+   "gmp_low": 0.0,
+   "gmp_high": 0.0,
+   "pe": 71.47,
+   "gmp_updated": "11-Dec 18:00",
+   "url": "https://www.investorgain.com/gmp/appl-containers-ipo/1913/",
+   "nse": null,
+   "rhp_url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796980920845.pdf",
+   "rhp_source": "sebi",
+   "phase": "upcoming",
+   "price_high": 819.0,
+   "subscription": null,
+   "anchor_done": null,
+   "categories": [
+    {
+     "category": "retail",
+     "label": "Retail",
+     "min_lots": 1,
+     "min_shares": 18,
+     "min_amount": 14742,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": null,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "snii",
+     "label": "Small HNI (sNII)",
+     "min_lots": 14,
+     "min_shares": 252,
+     "min_amount": 206388,
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
@@ -1032,8 +1323,8 @@
      "category": "bnii",
      "label": "Big HNI (bNII)",
      "min_lots": 68,
-     "min_shares": 5780,
-     "min_amount": 1011500,
+     "min_shares": 1224,
+     "min_amount": 1002456,
      "subscription_x": null,
      "odds": null,
      "odds_text": "n/a",
@@ -1043,55 +1334,88 @@
     }
    ],
    "best_category": null,
-   "analysis_file": "analysis/travelstack-tech.md",
-   "needs_analysis": false,
-   "card_file": "analysis/travelstack-tech.json",
-   "needs_card": false,
-   "card": {
-    "name": "Travelstack Tech Limited",
-    "source": "rhp",
-    "analysed": "2026-12-01",
-    "verdict": "neutral",
-    "verdict_text": "Neutral",
-    "summary": "Runs TravelPlus, a hotels-focused corporate travel platform (528 enterprise clients, 31,575 hotels, FY26 GTV ₹1,139 Cr) plus FabHotels/Via private-label brands; ₹662.65 Cr IPO is ₹200 Cr fresh plus a ~₹463 Cr OFS.",
-    "financials": "FY26 revenue ₹968 Cr (+35%), PAT ₹43 Cr but pre-tax profit only ₹5.6 Cr (₹37.5 Cr tax credit); operating cash flow negative every period.",
-    "quota": "QIB ≥75% · NII ≤15% (sNII 1/3, bNII 2/3) · Retail ≤10% · employee reservation not found",
-    "positives": [
-     "Revenue +35% in FY26 and profitable for two years after large FY24 losses",
-     "Sticky enterprise clients: net GTV retention 141-201% across cohorts",
-     "Asset-light model with 528 clients and 31,575 hotels"
-    ],
-    "red_flags": [
-     "~70% of the issue is OFS; promoters, Accel, Qualcomm and others are selling",
-     "~57-61x tax-aided FY26 EPS with 1.8-3.2% margins and no listed peers",
-     "Negative operating cash flow in every period; FY26 PAT driven by a deferred tax credit"
-    ],
-    "anchor": "Raised ~₹298 Cr from anchors; HDFC Mutual Fund took ~₹75 Cr (>25% of the book). Other names not found. Lock-in 50% 30 days, 50% 90 days.",
-    "anchor_grade": "average",
-    "ai_model": "claude-sonnet-5-5",
-    "ai_prompt_version": "1",
-    "ai_written_at": "2026-12-04T13:45:00Z"
-   },
+   "analysis_file": "analysis/appl-containers.md",
+   "needs_analysis": true,
+   "card_file": "analysis/appl-containers.json",
+   "needs_card": true,
+   "card": null,
    "needs_anchor_update": false,
    "trend": {
-    "gmp": {
-     "points": [
-      {
-       "date": "2026-12-03",
-       "gmp": 2.0
-      },
-      {
-       "date": "2026-12-04",
-       "gmp": 2.5
-      },
-      {
-       "date": "2026-12-07",
-       "gmp": 2.5
-      }
-     ],
-     "direction": "flat",
-     "text": "GMP ₹2 → ₹2.5 → ₹2.5 since 3 Dec, steady"
-    },
+    "gmp": null,
+    "subscription": null
+   }
+  },
+  {
+   "key": "anjali-labtech",
+   "name": "Anjali Labtech",
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "allotment": "2026-12-23",
+   "listing": "2026-12-28",
+   "price": null,
+   "lot": null,
+   "size_cr": 1225.0,
+   "gmp": null,
+   "gmp_pct": null,
+   "gmp_low": 0.0,
+   "gmp_high": 0.0,
+   "pe": null,
+   "gmp_updated": "11-Dec 11:20",
+   "url": "https://www.investorgain.com/gmp/anjali-labtech-ipo/2040/",
+   "nse": null,
+   "rhp_url": null,
+   "rhp_source": null,
+   "phase": "upcoming",
+   "price_high": null,
+   "subscription": null,
+   "anchor_done": null,
+   "categories": [],
+   "best_category": null,
+   "analysis_file": "analysis/anjali-labtech.md",
+   "needs_analysis": true,
+   "card_file": "analysis/anjali-labtech.json",
+   "needs_card": true,
+   "card": null,
+   "needs_anchor_update": false,
+   "trend": {
+    "gmp": null,
+    "subscription": null
+   }
+  },
+  {
+   "key": "ndr-invit-trust-invit",
+   "name": "NDR InvIT Trust InvIT",
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "allotment": "2026-12-23",
+   "listing": "2026-12-28",
+   "price": null,
+   "lot": null,
+   "size_cr": 750.0,
+   "gmp": null,
+   "gmp_pct": null,
+   "gmp_low": 0.0,
+   "gmp_high": 0.0,
+   "pe": null,
+   "gmp_updated": "11-Dec 11:30",
+   "url": "https://www.investorgain.com/gmp/ndr-invit-trust-invit/2390/",
+   "nse": null,
+   "rhp_url": null,
+   "rhp_source": null,
+   "phase": "upcoming",
+   "price_high": null,
+   "subscription": null,
+   "anchor_done": null,
+   "categories": [],
+   "best_category": null,
+   "analysis_file": "analysis/ndr-invit-trust-invit.md",
+   "needs_analysis": true,
+   "card_file": "analysis/ndr-invit-trust-invit.json",
+   "needs_card": true,
+   "card": null,
+   "needs_anchor_update": false,
+   "trend": {
+    "gmp": null,
     "subscription": null
    }
   },
@@ -1110,7 +1434,7 @@
    "gmp_low": 0.5,
    "gmp_high": 19.0,
    "pe": 20.54,
-   "gmp_updated": "11-Dec 7:37",
+   "gmp_updated": "11-Dec 18:02",
    "url": "https://www.investorgain.com/gmp/gujarat-victory-forging-ipo/2237/",
    "nse": null,
    "rhp_url": null,
@@ -1225,128 +1549,6 @@
    }
   },
   {
-   "key": "milestone-gears",
-   "name": "Milestone Gears",
-   "open": "2026-12-08",
-   "close": "2026-12-10",
-   "allotment": "2026-12-11",
-   "listing": "2026-12-15",
-   "price": 222.0,
-   "lot": 67,
-   "size_cr": 975.0,
-   "gmp": 1.0,
-   "gmp_pct": 0.45,
-   "gmp_low": 1.0,
-   "gmp_high": 20.0,
-   "pe": 59.68,
-   "gmp_updated": "11-Dec 7:37",
-   "url": "https://www.investorgain.com/gmp/milestone-gears-ipo/2053/",
-   "nse": null,
-   "rhp_url": null,
-   "rhp_source": null,
-   "phase": "awaiting_listing",
-   "price_high": 222.0,
-   "subscription": null,
-   "anchor_done": null,
-   "categories": [
-    {
-     "category": "retail",
-     "label": "Retail",
-     "min_lots": 1,
-     "min_shares": 67,
-     "min_amount": 14874,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": 67,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    },
-    {
-     "category": "snii",
-     "label": "Small HNI (sNII)",
-     "min_lots": 14,
-     "min_shares": 938,
-     "min_amount": 208236,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": 938,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    },
-    {
-     "category": "bnii",
-     "label": "Big HNI (bNII)",
-     "min_lots": 68,
-     "min_shares": 4556,
-     "min_amount": 1011432,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": 4556,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    }
-   ],
-   "best_category": null,
-   "analysis_file": "analysis/milestone-gears.md",
-   "needs_analysis": true,
-   "card_file": "analysis/milestone-gears.json",
-   "needs_card": false,
-   "card": {
-    "name": "Milestone Gears Limited",
-    "source": "web",
-    "analysed": "2026-12-03",
-    "verdict": "pending",
-    "verdict_text": "Analysis pending",
-    "summary": "Precision gears and transmission components for tractors, EVs, heavy machinery and construction equipment; nine plants in Punjab, Haryana and Himachal Pradesh.",
-    "financials": "FY26 revenue ₹728.10 Cr (+37% from ₹530.17 Cr). Issue ₹975 Cr: ₹800 Cr fresh (₹375 Cr debt repayment, ₹318 Cr Solan plant) plus ₹175 Cr OFS; band ₹211-222.",
-    "quota": "not found (RHP not yet analysed)",
-    "positives": [],
-    "red_flags": [],
-    "anchor": "₹292.5 Cr from 25 anchors at ₹222 (Kotak Small Cap Fund ₹60 Cr; Invesco India Manufacturing Fund, Clarus Capital, Kotak Mahindra Life)",
-    "anchor_grade": "strong",
-    "ai_model": "claude-sonnet-5-5",
-    "ai_prompt_version": "1",
-    "ai_written_at": "2026-12-08T03:45:00Z"
-   },
-   "needs_anchor_update": false,
-   "trend": {
-    "gmp": {
-     "points": [
-      {
-       "date": "2026-12-04",
-       "gmp": 13.0
-      },
-      {
-       "date": "2026-12-07",
-       "gmp": 5.0
-      },
-      {
-       "date": "2026-12-08",
-       "gmp": 5.0
-      },
-      {
-       "date": "2026-12-09",
-       "gmp": 5.0
-      },
-      {
-       "date": "2026-12-10",
-       "gmp": 1.0
-      },
-      {
-       "date": "2026-12-11",
-       "gmp": 1.0
-      }
-     ],
-     "direction": "down",
-     "text": "GMP ₹13 → … → ₹5 → ₹1 → ₹1 since 4 Dec, falling"
-    },
-    "subscription": null
-   }
-  },
-  {
    "key": "mehta-hitech",
    "name": "Mehta Hitech",
    "open": "2026-12-08",
@@ -1361,7 +1563,7 @@
    "gmp_low": 21.0,
    "gmp_high": 30.0,
    "pe": 35.4,
-   "gmp_updated": "11-Dec 7:37",
+   "gmp_updated": "11-Dec 18:02",
    "url": "https://www.investorgain.com/gmp/mehta-hitech-ipo/2086/",
    "nse": null,
    "rhp_url": null,
@@ -1476,22 +1678,144 @@
    }
   },
   {
-   "key": "svatantra-microfin",
-   "name": "Svatantra Microfin",
+   "key": "milestone-gears",
+   "name": "Milestone Gears",
+   "open": "2026-12-08",
+   "close": "2026-12-10",
+   "allotment": "2026-12-11",
+   "listing": "2026-12-15",
+   "price": 222.0,
+   "lot": 67,
+   "size_cr": 975.0,
+   "gmp": 1.0,
+   "gmp_pct": 0.45,
+   "gmp_low": 1.0,
+   "gmp_high": 20.0,
+   "pe": 59.68,
+   "gmp_updated": "11-Dec 18:02",
+   "url": "https://www.investorgain.com/gmp/milestone-gears-ipo/2053/",
+   "nse": null,
+   "rhp_url": null,
+   "rhp_source": null,
+   "phase": "awaiting_listing",
+   "price_high": 222.0,
+   "subscription": null,
+   "anchor_done": null,
+   "categories": [
+    {
+     "category": "retail",
+     "label": "Retail",
+     "min_lots": 1,
+     "min_shares": 67,
+     "min_amount": 14874,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": 67,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "snii",
+     "label": "Small HNI (sNII)",
+     "min_lots": 14,
+     "min_shares": 938,
+     "min_amount": 208236,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": 938,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "bnii",
+     "label": "Big HNI (bNII)",
+     "min_lots": 68,
+     "min_shares": 4556,
+     "min_amount": 1011432,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": 4556,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    }
+   ],
+   "best_category": null,
+   "analysis_file": "analysis/milestone-gears.md",
+   "needs_analysis": true,
+   "card_file": "analysis/milestone-gears.json",
+   "needs_card": false,
+   "card": {
+    "name": "Milestone Gears Limited",
+    "source": "web",
+    "analysed": "2026-12-03",
+    "verdict": "pending",
+    "verdict_text": "Analysis pending",
+    "summary": "Precision gears and transmission components for tractors, EVs, heavy machinery and construction equipment; nine plants in Punjab, Haryana and Himachal Pradesh.",
+    "financials": "FY26 revenue ₹728.10 Cr (+37% from ₹530.17 Cr). Issue ₹975 Cr: ₹800 Cr fresh (₹375 Cr debt repayment, ₹318 Cr Solan plant) plus ₹175 Cr OFS; band ₹211-222.",
+    "quota": "not found (RHP not yet analysed)",
+    "positives": [],
+    "red_flags": [],
+    "anchor": "₹292.5 Cr from 25 anchors at ₹222 (Kotak Small Cap Fund ₹60 Cr; Invesco India Manufacturing Fund, Clarus Capital, Kotak Mahindra Life)",
+    "anchor_grade": "strong",
+    "ai_model": "claude-sonnet-5-5",
+    "ai_prompt_version": "1",
+    "ai_written_at": "2026-12-08T03:45:00Z"
+   },
+   "needs_anchor_update": false,
+   "trend": {
+    "gmp": {
+     "points": [
+      {
+       "date": "2026-12-04",
+       "gmp": 13.0
+      },
+      {
+       "date": "2026-12-07",
+       "gmp": 5.0
+      },
+      {
+       "date": "2026-12-08",
+       "gmp": 5.0
+      },
+      {
+       "date": "2026-12-09",
+       "gmp": 5.0
+      },
+      {
+       "date": "2026-12-10",
+       "gmp": 1.0
+      },
+      {
+       "date": "2026-12-11",
+       "gmp": 1.0
+      }
+     ],
+     "direction": "down",
+     "text": "GMP ₹13 → … → ₹5 → ₹1 → ₹1 since 4 Dec, falling"
+    },
+    "subscription": null
+   }
+  },
+  {
+   "key": "hotel-polo-towers",
+   "name": "Hotel Polo Towers",
    "open": null,
    "close": null,
    "allotment": null,
    "listing": null,
    "price": null,
    "lot": null,
-   "size_cr": 3000.0,
+   "size_cr": null,
    "gmp": null,
-   "gmp_pct": 0.0,
+   "gmp_pct": null,
    "gmp_low": 0.0,
    "gmp_high": 0.0,
    "pe": null,
-   "gmp_updated": "11-Dec 5:55",
-   "url": "https://www.investorgain.com/gmp/svatantra-microfin-ipo/2374/",
+   "gmp_updated": "11-Dec 14:30",
+   "url": "https://www.investorgain.com/gmp/hotel-polo-towers-ipo/1918/",
    "nse": null,
    "rhp_url": null,
    "rhp_source": null,
@@ -1501,30 +1825,11 @@
    "anchor_done": null,
    "categories": [],
    "best_category": null,
-   "analysis_file": "analysis/svatantra-microfin.md",
+   "analysis_file": "analysis/hotel-polo-towers.md",
    "needs_analysis": true,
-   "card_file": "analysis/svatantra-microfin.json",
-   "needs_card": false,
-   "card": {
-    "name": "Svatantra Microfin Limited",
-    "source": "web",
-    "analysed": "2026-12-08",
-    "verdict": "pending",
-    "verdict_text": "Watchlist",
-    "summary": "Ananya Birla-led microfinance NBFC (2nd largest NBFC-MFI by AUM; 2,123 branches, 20 states, 4.2 million borrowers); ₹3,000 Cr IPO = ₹1,500 Cr fresh + ₹1,500 Cr OFS (per web); SEBI nod received, dates not announced.",
-    "financials": "FY26 net profit ₹649.4 Cr, up 45.8% (per web DRHP coverage).",
-    "quota": "Not yet analysed from the RHP.",
-    "positives": [
-     "Second-largest NBFC-MFI by microfinance AUM (per web)",
-     "FY26 profit up ~46% (per web)"
-    ],
-    "red_flags": [
-     "Half the issue is OFS",
-     "Microfinance asset-quality and regulatory cyclicality"
-    ],
-    "anchor": "Pending — dates not announced",
-    "anchor_grade": "pending"
-   },
+   "card_file": "analysis/hotel-polo-towers.json",
+   "needs_card": true,
+   "card": null,
    "needs_anchor_update": false,
    "trend": {
     "gmp": null,

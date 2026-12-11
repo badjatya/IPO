@@ -1,0 +1,20 @@
+{
+ "name": "Sillverton Industries Limited",
+ "source": "web",
+ "analysed": "2026-12-11",
+ "verdict": "pending",
+ "verdict_text": "Analysis pending",
+ "summary": "Muzaffarnagar-based maker of eco-friendly specialty paper; ~₹425 Cr issue, proceeds mainly for debt repayment and general corporate purposes (per web); Pantomath is lead manager.",
+ "financials": "Not found (RHP not read)",
+ "quota": "Not yet analysed from the RHP.",
+ "positives": [],
+ "red_flags": [
+  "Small-cap with leveraged balance sheet likely (debt repayment is a key use, per web)",
+  "Financials not yet checked from the RHP"
+ ],
+ "anchor": "Pending — anchor bidding not yet held",
+ "anchor_grade": "pending",
+ "ai_model": "claude-sonnet-5-5",
+ "ai_prompt_version": "1",
+ "ai_written_at": "2026-12-11T14:00:00Z"
+}

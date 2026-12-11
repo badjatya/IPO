@@ -9,9 +9,9 @@
  "quota": "not found",
  "positives": [],
  "red_flags": [],
- "anchor": "Pending — anchor bidding not yet held",
- "anchor_grade": "pending",
+ "anchor": "₹355.07 Cr raised from anchors at ₹351 on 8 Dec; domestic mutual funds took 65.77% (per web; names not found)",
+ "anchor_grade": "strong",
  "ai_model": "claude-sonnet-5-5",
  "ai_prompt_version": "1",
- "ai_written_at": "2026-12-04T13:45:00Z"
+ "ai_written_at": "2026-12-11T14:00:00Z"
 }
