@@ -1,0 +1,22 @@
+{
+ "name": "Carlsberg India Limited",
+ "summary": "Beer maker (Tuborg, Carlsberg, 1664 Blanc), India subsidiary of Denmark's Carlsberg A/S with ~20% market share; 100% offer for sale (86.42 M shares, up to ~$700 M per reports); SEBI-approved, dates unconfirmed by sources.",
+ "positives": [
+  "No. 2 player in Indian beer with ~20% share (per web)"
+ ],
+ "red_flags": [
+  "100% OFS: no money to the company (per web)",
+  "RHP not yet read"
+ ],
+ "source": "web",
+ "analysed": "2026-12-14",
+ "ai_model": "claude-sonnet-5-5",
+ "ai_prompt_version": "1",
+ "ai_written_at": "2026-12-14T04:10:00Z",
+ "financials": "Not yet analysed from the RHP.",
+ "quota": "Not yet analysed from the RHP.",
+ "anchor": "Pending",
+ "anchor_grade": "pending",
+ "verdict": "pending",
+ "verdict_text": "Watchlist"
+}

@@ -1,20 +1,25 @@
 {
  "name": "APPL Containers Limited",
- "source": "web",
- "analysed": "2026-12-11",
- "verdict": "pending",
- "verdict_text": "Analysis pending",
- "summary": "Packaging/containers maker; ~₹307 Cr issue combining a small fresh issue and an OFS (per web DRHP coverage); RHP not yet read.",
- "financials": "Not found (RHP not read)",
- "quota": "Not yet analysed from the RHP.",
- "positives": [],
- "red_flags": [
-  "Part of issue is OFS",
-  "Financials and valuation not yet checked from the RHP"
+ "verdict": "avoid",
+ "verdict_text": "Avoid",
+ "summary": "Bhavnagar (Gujarat) shipping-container maker (15,000/yr capacity) with a plastic-machinery subsidiary; order book ₹236 Cr.",
+ "financials": "FY26 revenue ₹117.6 Cr (-64%), PAT ₹15.7 Cr (-70%); Q1 FY27 revenue ₹27.5 Cr, PAT ₹3.3 Cr.",
+ "quota": "QIB ≤50% · NII ≥15% (sNII 1/3, bNII 2/3) · Retail ≥35%",
+ "positives": [
+  "Order book ₹235.8 Cr plus ₹51.5 Cr lease book",
+  "EBITDA margin 15–22%, low debt (D/E 0.23)",
+  "Positive operating cash flow every period"
  ],
- "anchor": "Pending — anchor bidding not yet held",
+ "red_flags": [
+  "One customer (JSW) 60.6% of Q1 revenue; top 10 = 90%",
+  "~70x P/E vs peers ~45x on lumpy, shrunken earnings",
+  "67% of issue is promoter OFS at costs of ₹12–44"
+ ],
+ "anchor": "Pending — anchor bidding ~16 Dec 2026",
  "anchor_grade": "pending",
+ "source": "rhp",
+ "analysed": "2026-12-14",
  "ai_model": "claude-sonnet-5-5",
  "ai_prompt_version": "1",
- "ai_written_at": "2026-12-11T14:00:00Z"
+ "ai_written_at": "2026-12-14T04:00:00Z"
 }

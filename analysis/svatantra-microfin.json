@@ -1,14 +1,25 @@
 {
-  "name": "Svatantra Microfin Limited",
-  "source": "web",
-  "analysed": "2026-12-08",
-  "verdict": "pending",
-  "verdict_text": "Watchlist",
-  "summary": "Ananya Birla-led microfinance NBFC (2nd largest NBFC-MFI by AUM; 2,123 branches, 20 states, 4.2 million borrowers); ₹3,000 Cr IPO = ₹1,500 Cr fresh + ₹1,500 Cr OFS (per web); SEBI nod received, dates not announced.",
-  "financials": "FY26 net profit ₹649.4 Cr, up 45.8% (per web DRHP coverage).",
-  "quota": "Not yet analysed from the RHP.",
-  "positives": ["Second-largest NBFC-MFI by microfinance AUM (per web)", "FY26 profit up ~46% (per web)"],
-  "red_flags": ["Half the issue is OFS", "Microfinance asset-quality and regulatory cyclicality"],
-  "anchor": "Pending — dates not announced",
-  "anchor_grade": "pending"
+ "name": "Svatantra Microfin Limited",
+ "verdict": "listing_gains",
+ "verdict_text": "Listing gains only",
+ "summary": "Ananya Birla-promoted NBFC-MFI, second-largest by microfinance AUM; ₹25,933 Cr AUM, 4.4 M borrowers, 2,267 branches in 20 states.",
+ "financials": "FY26 revenue ₹4,121 Cr, PAT ₹649 Cr (+46%), RoNW 15.6%, GNPA 1.37%; H1 FY27 PAT ₹695 Cr.",
+ "quota": "QIB ≤50% · NII ≥15% (sNII ~5%, bNII ~10%) · Retail ≥35% · employee ₹12.1 Cr",
+ "positives": [
+  "P/E ~12x vs peer average 14.5x; RoNW above peers",
+  "Asset quality improving (GNPA 2.34% → 1.12%)",
+  "OFS only 35.5%; CRAR 22%"
+ ],
+ "red_flags": [
+  "88% unsecured microfinance; sector credit-cycle risk; ₹635 Cr FY26 write-offs",
+  "H1 FY27 profit flattered by low credit cost; AUM +43.6% fast",
+  "P/B ~1.9x vs peers 1.3x; D/E 3.5x, negative operating cash flow"
+ ],
+ "anchor": "Pending — anchor bidding expected 15 Dec 2026",
+ "anchor_grade": "pending",
+ "source": "rhp",
+ "analysed": "2026-12-14",
+ "ai_model": "claude-sonnet-5-5",
+ "ai_prompt_version": "1",
+ "ai_written_at": "2026-12-14T04:00:00Z"
 }

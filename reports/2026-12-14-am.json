@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-14",
+ "session": "AM",
+ "headline": "Lalbaba & Social Worth close today; Atomberg GMP +51% and OYO GMP thin — NSE blocked, subscription from web",
+ "ipos": {
+  "lalbaba-engineering": {
+   "verdict": "listing_gains",
+   "verdict_text": "Listing gains only",
+   "best_category": "Retail",
+   "category_note": "GMP ₹82 (19%) rising since 7 Dec; strong MF-led anchors (₹290 Cr) but P/E ~60 — apply 1 lot per family PAN only for the listing pop. Web day-2 subscription ~1.1–1.6x (NSE data unavailable)."
+  },
+  "social-worth-technologies": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral",
+   "best_category": null,
+   "category_note": "GMP only ₹6 (3%) and falling since 7 Dec; web day-2 subscription 0.39x (retail 0.07x, NII 0.05x, QIB 1.2x). Skip unless you want it long-term."
+  },
+  "oyo": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral",
+   "best_category": null,
+   "category_note": "GMP ₹0.5 (3.9%) falling; day-1 subscription ~0.43x ex-anchor (web). Strong anchors (₹1,507 Cr, LIC/GIC/Khazanah) but 75% of proceeds repay group debt; RHP analysis pending. Recheck on 15 Dec close."
+  },
+  "atomberg-technologies": {
+   "verdict": "listing_gains",
+   "verdict_text": "Listing gains only",
+   "best_category": "Retail",
+   "category_note": "GMP ₹65 (51%) and rising; day-1 subscription ~2.4x (retail ~4.9x, QIB ex-anchor ~0.97x per web). Loss-making, so a listing-gain play; recheck on 15 Dec close."
+  },
+  "sillverton-industries": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral",
+   "best_category": null,
+   "category_note": "Opens 16 Dec; GMP ₹7 (9.7%). CCI probe and flat FY26 profit — wait for anchors."
+  },
+  "svatantra-microfin": {
+   "verdict": "listing_gains",
+   "verdict_text": "Listing gains only",
+   "best_category": null,
+   "category_note": "Opens 16 Dec; GMP ₹9 (8%); P/E ~12x vs peers 14.5x. Wait for anchors."
+  },
+  "appl-containers": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid",
+   "best_category": null,
+   "category_note": "Opens 17 Dec; ~70x P/E, one customer 60% of revenue."
+  }
+ },
+ "notes": [
+  "NSE was blocked this run (HTTP 403): live subscription and odds are missing; subscription figures above come from web search and may differ.",
+  "Anchor details for Lalbaba, Social Worth, OYO and Atomberg come from web reports, not the exchange filing.",
+  "Veritas Finance and Lalbaba/OYO RHP analyses not done: SEBI download timed out / no RHP link. Veritas, InCred and Milestone Gears list on 15–16 Dec.",
+  "Listing outcomes for 8 recent IPOs could not be fetched from NSE and are still unrecorded."
+ ]
+}

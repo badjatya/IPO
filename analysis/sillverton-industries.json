@@ -1,20 +1,25 @@
 {
  "name": "Sillverton Industries Limited",
- "source": "web",
- "analysed": "2026-12-11",
- "verdict": "pending",
- "verdict_text": "Analysis pending",
- "summary": "Muzaffarnagar-based maker of eco-friendly specialty paper; ~₹425 Cr issue, proceeds mainly for debt repayment and general corporate purposes (per web); Pantomath is lead manager.",
- "financials": "Not found (RHP not read)",
- "quota": "Not yet analysed from the RHP.",
- "positives": [],
- "red_flags": [
-  "Small-cap with leveraged balance sheet likely (debt repayment is a key use, per web)",
-  "Financials not yet checked from the RHP"
+ "verdict": "neutral",
+ "verdict_text": "Neutral",
+ "summary": "Muzaffarnagar (UP) maker of eco-friendly speciality paper (writing, kraft, cupstock, flexible packaging) with 3.6 lakh MTPA capacity.",
+ "financials": "FY26 revenue ₹1,036 Cr (+3.8%), EBITDA ₹167 Cr, PAT ₹101.6 Cr (-2.2%); debt ₹501 Cr, ROE 18.9%.",
+ "quota": "QIB ≤50% · NII ≥15% (sNII 1/3, bNII 2/3) · Retail ≥35%",
+ "positives": [
+  "ROE 18.9% highest in peer set; H1 FY27 EBITDA margin 20.4%",
+  "P/E ~17.4x vs peer average 20.8x",
+  "Mix shifting to speciality/flexible packaging grades"
  ],
- "anchor": "Pending — anchor bidding not yet held",
+ "red_flags": [
+  "CCI search and summons; penalty up to 10% of turnover possible",
+  "Flat FY26 profit, weak cash conversion (inventory 120 days), debt doubled",
+  "~40% OFS by promoter family; P/B ~3.3x vs peers ~1x"
+ ],
+ "anchor": "Pending — anchor bidding expected 15 Dec 2026",
  "anchor_grade": "pending",
+ "source": "rhp",
+ "analysed": "2026-12-14",
  "ai_model": "claude-sonnet-5-5",
  "ai_prompt_version": "1",
- "ai_written_at": "2026-12-11T14:00:00Z"
+ "ai_written_at": "2026-12-14T04:00:00Z"
 }
