@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-14",
+ "session": "PM",
+ "headline": "Lalbaba & Social Worth closed today — Lalbaba GMP ₹88 (21%) rising, Social Worth GMP fading to ₹1.8; Atomberg & OYO close 15 Dec",
+ "ipos": {
+  "lalbaba-engineering": {
+   "verdict": "listing_gains",
+   "verdict_text": "Listing gains only",
+   "best_category": "Retail",
+   "category_note": "Bids closed 14 Dec. GMP ₹88 (21%) rising since 7 Dec; strong MF anchors but P/E ~60. Web day-2 subscription ~1.6x (NII 2.8x, retail 2.0x, QIB 0.07x); final figures unavailable (NSE blocked). Allotment 15 Dec."
+  },
+  "social-worth-technologies": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid",
+   "best_category": null,
+   "category_note": "Bids closed 14 Dec. GMP ₹1.8 (1%) falling since 7 Dec — no listing gain on offer; web day-2 subscription 0.39x (retail 0.07x). Skip."
+  },
+  "atomberg-technologies": {
+   "verdict": "listing_gains",
+   "verdict_text": "Listing gains only",
+   "best_category": "Retail",
+   "category_note": "Closes 15 Dec. GMP ₹58 (46%) rising since 8 Dec, though off the AM figure of ₹65; day-1 ~2.4x (retail ~4.9x, web). Loss-making: a listing-gain play only."
+  },
+  "oyo": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid",
+   "best_category": null,
+   "category_note": "Closes 15 Dec. GMP ₹0.25 (1.9%) falling since 7 Dec; day-1 ~0.4x (web). 75% of proceeds repay group debt — little listing upside."
+  },
+  "gujarat-victory-forging": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral",
+   "best_category": null,
+   "category_note": "Listed 14 Dec; GMP the night before ₹0.5 (0.3%). Listing price not recorded (NSE blocked)."
+  }
+ },
+ "notes": [
+  "NSE was blocked this run (HTTP 403): live subscription and odds are missing; subscription figures come from web search (day 2 at latest) and may differ.",
+  "Listing outcomes for 8 recent IPOs (Integris, Monomark, Matangi, Swara, Encube, TMC Transformers, Travelstack, Gujarat Victory) could not be fetched and are still unrecorded.",
+  "RHP deep analyses for Hotel Polo Towers, Ujin Pharma, Carlsberg and Veritas Finance not done this run (NSE blocked); their cards remain web stubs. Their IPOs open 17 Dec or are listing 16 Dec."
+ ]
+}
