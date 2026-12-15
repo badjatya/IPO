@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-15",
+ "session": "AM",
+ "headline": "Atomberg & OYO close today — Atomberg GMP ₹52 (41%) off its ₹58 peak, a listing-gain play; OYO GMP ₹0.25, avoid",
+ "ipos": {
+  "atomberg-technologies": {
+   "verdict": "listing_gains",
+   "verdict_text": "Listing gains only",
+   "best_category": "Retail",
+   "category_note": "Closes today. GMP ₹52 (41%), falling from ₹58 peak on 14 Dec. Web day-1 ~2.4x (retail ~4.9x, QIB ~1x); live figures unavailable (NSE blocked). Loss-making, so apply only if you'd sell on listing; 1 lot per family PAN."
+  },
+  "oyo": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid",
+   "best_category": null,
+   "category_note": "Closes today. GMP ₹0.25 (1.9%) falling since 8 Dec; web day-1 ~0.4x. 75% of proceeds repay group debt — little listing upside."
+  },
+  "svatantra-microfin": {
+   "verdict": "listing_gains",
+   "verdict_text": "Listing gains only",
+   "best_category": null,
+   "category_note": "Opens 16 Dec. GMP falling: ₹9 → ₹5 since 14 Dec — apply only if you'd hold."
+  },
+  "carlsberg": {
+   "verdict": "pending",
+   "verdict_text": "Watchlist",
+   "best_category": null,
+   "category_note": "Opens 17 Dec. GMP falling: ₹125 → ₹99 since 14 Dec; RHP analysis pending."
+  },
+  "lalbaba-engineering": {
+   "verdict": "listing_gains",
+   "verdict_text": "Listing gains only",
+   "best_category": null,
+   "category_note": "Bids closed 14 Dec; allotment today, listing 17 Dec. GMP ₹97 (23%) rising since 8 Dec."
+  },
+  "social-worth-technologies": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid",
+   "best_category": null,
+   "category_note": "Bids closed 14 Dec; allotment today, listing 17 Dec. GMP ₹2.25 (1.3%) — no listing gain on offer."
+  },
+  "mehta-hitech": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral",
+   "best_category": null,
+   "category_note": "Lists today; GMP ₹26 (10.8%) steady. Listing price not yet recorded."
+  },
+  "milestone-gears": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral",
+   "best_category": null,
+   "category_note": "Lists today; GMP ₹6 (2.7%) steady. Listing price not yet recorded."
+  }
+ },
+ "notes": [
+  "NSE was blocked this run (HTTP 403): live subscription and odds are missing; subscription figures come from web search (day 1) and may differ.",
+  "Listing outcomes for 10 recent IPOs (Integris, Monomark, Matangi, Swara, Encube, TMC Transformers, Travelstack, Gujarat Victory, Mehta Hitech, Milestone Gears) could not be fetched and are still unrecorded.",
+  "RHP deep analyses for Hotel Polo Towers, Ujin Pharma, Carlsberg and Veritas Finance not done this run; their cards remain web stubs."
+ ]
+}

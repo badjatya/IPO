@@ -1,36 +1,10 @@
-# IPO numbers – 2026-12-14 (as of 19:07 IST)
+# IPO numbers – 2026-12-15 (as of 09:07 IST)
 
-## Lalbaba Engineering — closing today
-- Dates: open 2026-12-10 · close 2026-12-14 · allotment 2026-12-15 · listing 2026-12-17
-- Price band: ₹422 (upper) · lot 35 shares · size ₹967 Cr · P/E 60.55
-- GMP: ₹88 (20.85%) · anchor allocation: unknown (not on NSE yet)
-- GMP ₹25 → … → ₹72 → ₹85 → ₹88 since 7 Dec, rising
-- Cached call (web, 2026-12-07): Watchlist · anchor strong · Maker of seamless steel tubes, precision forgings and rail systems with three plants in West Bengal; DRHP size ~₹1,000 Cr (₹630 Cr fresh, mainly debt repayment, plus OFS), FY25 revenue ₹771.6 Cr and PAT ₹42.4 Cr (per web).
-
-| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
-|---|---|---|---|---|---|
-| Retail | 1 lot (35 sh) | ₹14,770 | n/a | - | - |
-| Small HNI (sNII) | 14 lot (490 sh) | ₹2.07 L | n/a | - | - |
-| Big HNI (bNII) | 68 lot (2380 sh) | ₹10.04 L | n/a | - | - |
-
-## Social Worth Technologies — closing today
-- Dates: open 2026-12-10 · close 2026-12-14 · allotment 2026-12-15 · listing 2026-12-17
-- Price band: ₹179 (upper) · lot 83 shares · size ₹1418.39 Cr · P/E 23.49
-- GMP: ₹1.8 (1.01%) · anchor allocation: unknown (not on NSE yet)
-- GMP ₹8.5 → … → ₹2 → ₹2 → ₹1.8 since 7 Dec, falling
-- Cached call (rhp, 2026-12-08): Listing gains only · anchor average · Fibe, a digital consumer lender (76% personal loans, 24% embedded purpose-driven finance), raises ~₹1,418 Cr (₹750 Cr fresh + ~₹668 Cr OFS) at ~2.3x book.
-
-| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
-|---|---|---|---|---|---|
-| Retail | 1 lot (83 sh) | ₹14,857 | n/a | - | - |
-| Small HNI (sNII) | 14 lot (1162 sh) | ₹2.08 L | n/a | - | - |
-| Big HNI (bNII) | 68 lot (5644 sh) | ₹10.10 L | n/a | - | - |
-
-## Atomberg Technologies — open
+## Atomberg Technologies — closing today
 - Dates: open 2026-12-11 · close 2026-12-15 · allotment 2026-12-16 · listing 2026-12-18
 - Price band: ₹127 (upper) · lot 118 shares · size ₹1329.26 Cr · P/E -43.94
-- GMP: ₹58 (45.67%) · anchor allocation: unknown (not on NSE yet)
-- GMP ₹24 → ₹25 → ₹36 → ₹49.5 → ₹58 since 8 Dec, rising
+- GMP: ₹52 (40.94%) · anchor allocation: unknown (not on NSE yet)
+- GMP ₹24 → … → ₹49.5 → ₹58 → ₹52 since 8 Dec, falling (peak ₹58)
 - Cached call (rhp, 2026-12-07): Neutral (price band awaited) · anchor strong · IIT-Bombay-born BLDC fan and appliance maker (₹1,294 Cr FY26 revenue), still loss-making; ₹425 Cr fresh issue plus a 7.12 crore-share OFS by PE/VC holders.
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
@@ -39,11 +13,11 @@
 | Small HNI (sNII) | 14 lot (1652 sh) | ₹2.10 L | n/a | - | - |
 | Big HNI (bNII) | 67 lot (7906 sh) | ₹10.04 L | n/a | - | - |
 
-## OYO — open
+## OYO — closing today
 - Dates: open 2026-12-11 · close 2026-12-15 · allotment 2026-12-16 · listing 2026-12-18
 - Price band: ₹13 (upper) · lot 1153 shares · size ₹3350 Cr · P/E 19.7
 - GMP: ₹0.25 (1.92%) · anchor allocation: unknown (not on NSE yet)
-- GMP ₹0.6 → … → ₹0.7 → ₹0.4 → ₹0.25 since 7 Dec, falling (peak ₹0.7)
+- GMP ₹0.4 → … → ₹0.4 → ₹0.25 → ₹0.25 since 8 Dec, falling (peak ₹0.7)
 - Cached call (web, 2026-12-07): Analysis pending · anchor strong · Parent of the OYO hotel and homes chain (rebranded from Oravel Stays in Sept 2025); ₹3,350 Cr 100% fresh issue, band ₹12–13, ~₹22,957 Cr market cap at the upper band (per web).
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
@@ -52,23 +26,37 @@
 | Small HNI (sNII) | 14 lot (16142 sh) | ₹2.10 L | n/a | - | - |
 | Big HNI (bNII) | 67 lot (77251 sh) | ₹10.04 L | n/a | - | - |
 
-## Gujarat Victory Forging — listing today
-- Dates: open 2026-12-07 · close 2026-12-09 · allotment 2026-12-10 · listing 2026-12-14
-- Price band: ₹152 (upper) · lot 98 shares · size ₹281.2 Cr · P/E 20.54
-- GMP: ₹0.5 (0.33%) · anchor allocation: unknown (not on NSE yet)
-- GMP ₹10 → … → ₹0.5 → ₹0.5 → ₹0.5 since 7 Dec, falling
-- Cached call (rhp, 2026-12-02): Neutral · anchor average · Vadodara copper-scrap recycler (cathodes 52% of FY26 revenue, master alloys, copper products) serving power, EV/auto, construction and renewables; 185 customers.
+## Mehta Hitech — listing today
+- Dates: open 2026-12-08 · close 2026-12-10 · allotment 2026-12-11 · listing 2026-12-15
+- Price band: ₹240 (upper) · lot 60 shares · size ₹153.24 Cr · P/E 35.4
+- GMP: ₹26 (10.83%) · anchor allocation: unknown (not on NSE yet)
+- GMP ₹25 → … → ₹21 → ₹25 → ₹26 since 8 Dec, steady
+- Cached call (rhp, 2026-12-02): Neutral (price band awaited) · anchor weak · Ahmedabad maker of CO2/fiber laser machines, CNC routers and digital printers plus consumables; 100% fresh issue of 63.96 lakh shares for a Sanand plant and working capital.
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
 |---|---|---|---|---|---|
-| Retail | 1 lot (98 sh) | ₹14,896 | n/a | - | - |
-| Small HNI (sNII) | 14 lot (1372 sh) | ₹2.09 L | n/a | - | - |
-| Big HNI (bNII) | 68 lot (6664 sh) | ₹10.13 L | n/a | - | - |
+| Retail | 1 lot (60 sh) | ₹14,400 | n/a | - | - |
+| Small HNI (sNII) | 14 lot (840 sh) | ₹2.02 L | n/a | - | - |
+| Big HNI (bNII) | 70 lot (4200 sh) | ₹10.08 L | n/a | - | - |
+
+## Milestone Gears — listing today
+- Dates: open 2026-12-08 · close 2026-12-10 · allotment 2026-12-11 · listing 2026-12-15
+- Price band: ₹222 (upper) · lot 67 shares · size ₹975 Cr · P/E 59.68
+- GMP: ₹6 (2.7%) · anchor allocation: unknown (not on NSE yet)
+- GMP ₹5 → … → ₹1 → ₹8 → ₹6 since 8 Dec, steady
+- Cached call (web, 2026-12-03): Analysis pending · anchor strong · Precision gears and transmission components for tractors, EVs, heavy machinery and construction equipment; nine plants in Punjab, Haryana and Himachal Pradesh.
+
+| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
+|---|---|---|---|---|---|
+| Retail | 1 lot (67 sh) | ₹14,874 | n/a | - | - |
+| Small HNI (sNII) | 14 lot (938 sh) | ₹2.08 L | n/a | - | - |
+| Big HNI (bNII) | 68 lot (4556 sh) | ₹10.11 L | n/a | - | - |
 
 ## Sillverton Industries — upcoming
 - Dates: open 2026-12-16 · close 2026-12-18 · allotment 2026-12-21 · listing 2026-12-23
 - Price band: ₹72 (upper) · lot 208 shares · size ₹425 Cr · P/E 17.39
-- GMP: ₹8 (11.11%) · anchor allocation: unknown (not on NSE yet)
+- GMP: ₹9 (12.5%) · anchor allocation: unknown (not on NSE yet)
+- GMP ₹8 → ₹9 since 14 Dec, rising
 - Cached call (rhp, 2026-12-14): Neutral · anchor pending · Muzaffarnagar (UP) maker of eco-friendly speciality paper (writing, kraft, cupstock, flexible packaging) with 3.6 lakh MTPA capacity.
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
@@ -80,7 +68,8 @@
 ## Svatantra Microfin — upcoming
 - Dates: open 2026-12-16 · close 2026-12-18 · allotment 2026-12-21 · listing 2026-12-23
 - Price band: ₹110 (upper) · lot 136 shares · size ₹2116.21 Cr · P/E 13.6
-- GMP: ₹9 (8.18%) · anchor allocation: unknown (not on NSE yet)
+- GMP: ₹5 (4.55%) · anchor allocation: unknown (not on NSE yet)
+- GMP ₹9 → ₹5 since 14 Dec, falling
 - Cached call (rhp, 2026-12-14): Listing gains only · anchor pending · Ananya Birla-promoted NBFC-MFI, second-largest by microfinance AUM; ₹25,933 Cr AUM, 4.4 M borrowers, 2,267 branches in 20 states.
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
@@ -104,7 +93,8 @@
 ## Appl Containers — upcoming
 - Dates: open 2026-12-17 · close 2026-12-21 · allotment 2026-12-22 · listing 2026-12-24
 - Price band: ₹819 (upper) · lot 18 shares · size ₹306.72 Cr · P/E 71.47
-- GMP: ₹18 (2.2%) · anchor allocation: unknown (not on NSE yet)
+- GMP: ₹24 (2.93%) · anchor allocation: unknown (not on NSE yet)
+- GMP ₹18 → ₹24 since 14 Dec, steady
 - Cached call (rhp, 2026-12-14): Avoid · anchor pending · Bhavnagar (Gujarat) shipping-container maker (15,000/yr capacity) with a plastic-machinery subsidiary; order book ₹236 Cr.
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
@@ -117,6 +107,7 @@
 - Dates: open 2026-12-17 · close 2026-12-21 · allotment 2026-12-22 · listing 2026-12-24
 - Price band: ₹153 (upper) · lot 90 shares · size ₹293.02 Cr · P/E 18.64
 - GMP: ₹5 (3.27%) · anchor allocation: unknown (not on NSE yet)
+- GMP ₹5 → ₹5 since 14 Dec, steady
 - Cached call (web, 2026-12-14): Watchlist · anchor pending · Mumbai distributor and processor of solvents, speciality chemicals, pharma raw materials and nutraceuticals; 1.91 crore shares (1.18 crore fresh + 72.8 lakh OFS); lead managers SMC Capitals and Marwadi Chandarana.
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
@@ -128,7 +119,8 @@
 ## Carlsberg India — upcoming
 - Dates: open 2026-12-17 · close 2026-12-21 · allotment 2026-12-22 · listing 2026-12-24
 - Price band: ₹425 (upper) · lot 35 shares · size ₹3672.8 Cr · P/E 45.8
-- GMP: ₹125 (29.41%) · anchor allocation: unknown (not on NSE yet)
+- GMP: ₹99 (23.29%) · anchor allocation: unknown (not on NSE yet)
+- GMP ₹125 → ₹99 since 14 Dec, falling
 - Cached call (web, 2026-12-14): Watchlist · anchor pending · Beer maker (Tuborg, Carlsberg, 1664 Blanc), India subsidiary of Denmark's Carlsberg A/S with ~20% market share; 100% offer for sale (86.42 M shares, up to ~$700 M per reports); SEBI-approved, dates unconfirmed by sources.
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
@@ -140,7 +132,8 @@
 ## Anjali Labtech — upcoming
 - Dates: open 2026-12-18 · close 2026-12-22 · allotment 2026-12-23 · listing 2026-12-28
 - Price band: not announced · lot ? shares · size ₹1225 Cr · P/E -
-- GMP: ₹203 (0%) · anchor allocation: unknown (not on NSE yet)
+- GMP: ₹210 (0%) · anchor allocation: unknown (not on NSE yet)
+- GMP ₹203 → ₹210 since 14 Dec, steady
 - Cached call (web, 2026-12-11): Watchlist · anchor pending · Mainboard IPO of about ₹1,225 Cr; price band not announced; business details not yet researched.
 
 ## NDR InvIT Trust InvIT — upcoming
@@ -149,37 +142,11 @@
 - GMP: - · anchor allocation: unknown (not on NSE yet)
 - Cached call (web, 2026-12-11): Watchlist · anchor pending · Infrastructure investment trust (InvIT) raising about ₹750 Cr; price band not announced. Not a conventional equity IPO.
 
-## Mehta Hitech — awaiting listing
-- Dates: open 2026-12-08 · close 2026-12-10 · allotment 2026-12-11 · listing 2026-12-15
-- Price band: ₹240 (upper) · lot 60 shares · size ₹153.24 Cr · P/E 35.4
-- GMP: ₹25 (10.42%) · anchor allocation: unknown (not on NSE yet)
-- GMP ₹28.5 → … → ₹23 → ₹21 → ₹25 since 7 Dec, falling
-- Cached call (rhp, 2026-12-02): Neutral (price band awaited) · anchor weak · Ahmedabad maker of CO2/fiber laser machines, CNC routers and digital printers plus consumables; 100% fresh issue of 63.96 lakh shares for a Sanand plant and working capital.
-
-| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
-|---|---|---|---|---|---|
-| Retail | 1 lot (60 sh) | ₹14,400 | n/a | - | - |
-| Small HNI (sNII) | 14 lot (840 sh) | ₹2.02 L | n/a | - | - |
-| Big HNI (bNII) | 70 lot (4200 sh) | ₹10.08 L | n/a | - | - |
-
-## Milestone Gears — awaiting listing
-- Dates: open 2026-12-08 · close 2026-12-10 · allotment 2026-12-11 · listing 2026-12-15
-- Price band: ₹222 (upper) · lot 67 shares · size ₹975 Cr · P/E 59.68
-- GMP: ₹8 (3.6%) · anchor allocation: unknown (not on NSE yet)
-- GMP ₹5 → … → ₹1 → ₹1 → ₹8 since 7 Dec, rising
-- Cached call (web, 2026-12-03): Analysis pending · anchor strong · Precision gears and transmission components for tractors, EVs, heavy machinery and construction equipment; nine plants in Punjab, Haryana and Himachal Pradesh.
-
-| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
-|---|---|---|---|---|---|
-| Retail | 1 lot (67 sh) | ₹14,874 | n/a | - | - |
-| Small HNI (sNII) | 14 lot (938 sh) | ₹2.08 L | n/a | - | - |
-| Big HNI (bNII) | 68 lot (4556 sh) | ₹10.11 L | n/a | - | - |
-
 ## InCred Holdings — awaiting listing
 - Dates: open 2026-12-09 · close 2026-12-11 · allotment 2026-12-14 · listing 2026-12-16
 - Price band: ₹130 (upper) · lot 115 shares · size ₹1494.05 Cr · P/E 20.97
 - GMP: ₹0.5 (0.38%) · anchor allocation: unknown (not on NSE yet)
-- GMP ₹2.5 → … → ₹1.25 → ₹0.85 → ₹0.5 since 7 Dec, falling
+- GMP ₹2.5 → … → ₹0.85 → ₹0.5 → ₹0.5 since 8 Dec, falling
 - Cached call (web, 2026-12-03): Watchlist · anchor strong · Financial-services holding company (lending via RBI-registered NBFC InCred Financial Services, plus wealth, investment banking and digital distribution); ₹1,494 Cr IPO.
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
@@ -200,6 +167,32 @@
 | Retail | 1 lot (42 sh) | ₹14,742 | n/a | - | - |
 | Small HNI (sNII) | 14 lot (588 sh) | ₹2.06 L | n/a | - | - |
 | Big HNI (bNII) | 68 lot (2856 sh) | ₹10.02 L | n/a | - | - |
+
+## Lalbaba Engineering — awaiting listing
+- Dates: open 2026-12-10 · close 2026-12-14 · allotment 2026-12-15 · listing 2026-12-17
+- Price band: ₹422 (upper) · lot 35 shares · size ₹967 Cr · P/E 60.55
+- GMP: ₹97 (22.99%) · anchor allocation: unknown (not on NSE yet)
+- GMP ₹43 → … → ₹85 → ₹88 → ₹97 since 8 Dec, rising
+- Cached call (web, 2026-12-07): Watchlist · anchor strong · Maker of seamless steel tubes, precision forgings and rail systems with three plants in West Bengal; DRHP size ~₹1,000 Cr (₹630 Cr fresh, mainly debt repayment, plus OFS), FY25 revenue ₹771.6 Cr and PAT ₹42.4 Cr (per web).
+
+| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
+|---|---|---|---|---|---|
+| Retail | 1 lot (35 sh) | ₹14,770 | n/a | - | - |
+| Small HNI (sNII) | 14 lot (490 sh) | ₹2.07 L | n/a | - | - |
+| Big HNI (bNII) | 68 lot (2380 sh) | ₹10.04 L | n/a | - | - |
+
+## Social Worth Technologies — awaiting listing
+- Dates: open 2026-12-10 · close 2026-12-14 · allotment 2026-12-15 · listing 2026-12-17
+- Price band: ₹179 (upper) · lot 83 shares · size ₹1418.39 Cr · P/E 23.49
+- GMP: ₹2.25 (1.26%) · anchor allocation: unknown (not on NSE yet)
+- GMP ₹7 → … → ₹2 → ₹1.8 → ₹2.25 since 8 Dec, falling
+- Cached call (rhp, 2026-12-08): Listing gains only · anchor average · Fibe, a digital consumer lender (76% personal loans, 24% embedded purpose-driven finance), raises ~₹1,418 Cr (₹750 Cr fresh + ~₹668 Cr OFS) at ~2.3x book.
+
+| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
+|---|---|---|---|---|---|
+| Retail | 1 lot (83 sh) | ₹14,857 | n/a | - | - |
+| Small HNI (sNII) | 14 lot (1162 sh) | ₹2.08 L | n/a | - | - |
+| Big HNI (bNII) | 68 lot (5644 sh) | ₹10.10 L | n/a | - | - |
 
 ## Source errors
 - nse.current: URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))
