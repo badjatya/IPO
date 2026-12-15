@@ -1,22 +1,25 @@
 {
  "name": "Ujin Pharma Limited",
- "summary": "Mumbai distributor and processor of solvents, speciality chemicals, pharma raw materials and nutraceuticals; 1.91 crore shares (1.18 crore fresh + 72.8 lakh OFS); lead managers SMC Capitals and Marwadi Chandarana.",
+ "verdict": "neutral",
+ "verdict_text": "Neutral",
+ "summary": "Mumbai chemical distributor (solvents, acids, specialty and pharma raw materials) with a small recycling subsidiary; FY26 revenue ₹2,194 Cr, PAT ₹45 Cr.",
+ "financials": "Revenue ₹1,491 / 1,629 / 2,194 Cr (FY24/25/26); PAT ₹16.0 / 14.3 / 45.2 Cr; FY26 EBITDA margin 3.3%, RoNW 29%.",
+ "quota": "QIB ≤50% · NII ≥15% (sNII 1/3, bNII 2/3) · Retail ≥35%",
  "positives": [
-  "Fresh issue funds subsidiaries' expansion plus ₹25 Cr debt repayment (per web)"
+  "Revenue +47% FY24–FY26; PAT roughly tripled in FY26",
+  "3,116 customers, 100+ products, 22-state reach",
+  "Promoters keep ~70%+ after the offer; no full exit"
  ],
  "red_flags": [
-  "Trading/distribution model, low-margin by nature",
-  "RHP not yet read; financial figures unverified"
+  "96–100% of sales from distribution at a 3.3% EBITDA margin",
+  "₹83 Cr of fresh proceeds to associate companies vs ₹32 Cr debt repayment; FY26 finance cost ₹32 Cr",
+  "OFS ~38% of offer; promoters sold shares at ₹116 in May 2026"
  ],
- "source": "web",
- "analysed": "2026-12-14",
+ "anchor": "Pending — anchor allocation not yet public",
+ "anchor_grade": "pending",
+ "source": "rhp",
+ "analysed": "2026-12-15",
  "ai_model": "claude-sonnet-5-5",
  "ai_prompt_version": "1",
- "ai_written_at": "2026-12-14T04:10:00Z",
- "financials": "Not yet analysed from the RHP.",
- "quota": "Not yet analysed from the RHP.",
- "anchor": "Pending",
- "anchor_grade": "pending",
- "verdict": "pending",
- "verdict_text": "Watchlist"
+ "ai_written_at": "2026-12-15T14:10:00Z"
 }

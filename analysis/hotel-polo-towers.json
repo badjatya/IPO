@@ -1,17 +1,25 @@
 {
- "name": "Hotel Polo Towers",
- "source": "web",
- "analysed": "2026-12-11",
- "verdict": "pending",
- "verdict_text": "Watchlist",
- "summary": "Hotel company that has announced an IPO; dates, size and price band not announced.",
- "financials": "Not found",
- "quota": "Not yet analysed from the RHP.",
- "positives": [],
- "red_flags": [],
- "anchor": "Pending — anchor bidding not yet held",
+ "name": "Hotel Polo Towers Limited",
+ "verdict": "neutral",
+ "verdict_text": "Neutral — price-dependent",
+ "summary": "Northeast India hotel group (Polo and Max brands): 8 hotels, 459 keys, F&B ~40% of revenue; fresh issue up to ₹250 Cr plus promoter OFS of 62.7 lakh shares.",
+ "financials": "FY26 revenue ₹131.3 Cr (+11%), EBITDA ₹57.8 Cr (42%), PAT ₹21.7 Cr (flat); Q1 FY27 PAT ₹9.6 Cr; net debt ₹63.6 Cr.",
+ "quota": "QIB ≤50% · NII ≥15% (sNII 1/3, bNII 2/3) · Retail ≥35%",
+ "positives": [
+  "Largest hotel group in the Seven Sister States (company-commissioned report); EBITDA margin 42%, RoNW 16.6%",
+  "Diversified F&B revenue (~40%); Q1 FY27 occupancy 79%",
+  "Pipeline of 8 new hotels + 2 upgrades toward 1,200+ keys"
+ ],
+ "red_flags": [
+  "SFIO/ED/CBI inquiries (Rose Valley transaction); ED has frozen two company bank accounts since 2020",
+  "73% of FY26 revenue from Northeast India; two hotels closed; FY26 PAT flat, net debt rising",
+  "Promoter-leased property and promoter guarantees; peers trade at ~46x P/E but are far larger"
+ ],
+ "anchor": "Pending — anchor bidding expected 16 Dec 2026",
  "anchor_grade": "pending",
+ "source": "rhp",
+ "analysed": "2026-12-15",
  "ai_model": "claude-sonnet-5-5",
  "ai_prompt_version": "1",
- "ai_written_at": "2026-12-11T14:00:00Z"
+ "ai_written_at": "2026-12-15T14:00:00Z"
 }

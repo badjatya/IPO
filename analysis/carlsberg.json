@@ -1,22 +1,25 @@
 {
  "name": "Carlsberg India Limited",
- "summary": "Beer maker (Tuborg, Carlsberg, 1664 Blanc), India subsidiary of Denmark's Carlsberg A/S with ~20% market share; 100% offer for sale (86.42 M shares, up to ~$700 M per reports); SEBI-approved, dates unconfirmed by sources.",
+ "verdict": "neutral",
+ "verdict_text": "Neutral",
+ "summary": "Pure-play beer maker (Carlsberg, Tuborg, 1664 Blanc) with 7 owned breweries and 8 co-manufacturers across 21 markets; 100% offer for sale by the Danish parent's Singapore arm.",
+ "financials": "FY26 net revenue ₹3,892 Cr (+13%), PAT ₹535 Cr (+22%), EBITDA margin 20.9%; no borrowings, ~₹1,766 Cr cash (Sep 2026).",
+ "quota": "QIB ≤50% · NII ≥15% (sNII 1/3, bNII 2/3) · Retail ≥35%",
  "positives": [
-  "No. 2 player in Indian beer with ~20% share (per web)"
+  "Net revenue CAGR 14.6% (FY24–26) vs industry 9.5%; adjusted ROCE ~62%",
+  "Debt-free with ~₹1,766 Cr cash; premium mix rising to 27.6%",
+  "Listed beer/spirits peers trade at 60–104x P/E"
  ],
  "red_flags": [
-  "100% OFS: no money to the company (per web)",
-  "RHP not yet read"
+  "100% OFS by foreign parent — nothing to the company; ₹628 Cr dividend taken in FY26",
+  "Royalty to parent suspended at 1.8% vs contract up to 5%; H1 FY27 EBITDA margin fell to 18.2% from 22.1%",
+  "Some corporate records untraceable; no beer sales in one of its 21 markets"
  ],
- "source": "web",
- "analysed": "2026-12-14",
+ "anchor": "Pending — anchor bidding expected 16 Dec 2026",
+ "anchor_grade": "pending",
+ "source": "rhp",
+ "analysed": "2026-12-15",
  "ai_model": "claude-sonnet-5-5",
  "ai_prompt_version": "1",
- "ai_written_at": "2026-12-14T04:10:00Z",
- "financials": "Not yet analysed from the RHP.",
- "quota": "Not yet analysed from the RHP.",
- "anchor": "Pending",
- "anchor_grade": "pending",
- "verdict": "pending",
- "verdict_text": "Watchlist"
+ "ai_written_at": "2026-12-15T14:20:00Z"
 }

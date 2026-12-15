@@ -1,17 +1,25 @@
 {
- "name": "Veritas Finance",
- "source": "web",
- "analysed": "2026-12-04",
- "verdict": "pending",
- "verdict_text": "Analysis pending",
- "summary": "Non-deposit-taking NBFC lending small-business loans to MSMEs and the self-employed, >94% secured; AUM ~₹10,547 Cr (30 Sep 2026); ₹1,183.57 Cr IPO = ₹900 Cr fresh + ₹283.57 Cr OFS for onward lending.",
- "financials": "FY26 revenue ~₹1,844 Cr, PAT ~₹330 Cr (web; RHP not read)",
- "quota": "not found",
- "positives": [],
- "red_flags": [],
- "anchor": "₹355.07 Cr raised from anchors at ₹351 on 8 Dec; domestic mutual funds took 65.77% (per web; names not found)",
+ "name": "Veritas Finance Limited",
+ "verdict": "neutral",
+ "verdict_text": "Neutral",
+ "summary": "NBFC-Middle Layer lending to MSMEs and self-employed borrowers (small business, home, used CV, working capital loans) across 10 states; ₹10,547 Cr AUM at Sep 2026; ₹1,183.57 Cr IPO (₹900 Cr fresh + ₹283.57 Cr OFS).",
+ "financials": "FY26 revenue ₹1,844 Cr (+19%), PAT ₹330 Cr (+12%); H1 FY27 PAT ₹209 Cr; AUM +33.5% YoY; ROE 11.25%, Stage 3 2.34%.",
+ "quota": "QIB ≤50% · NII ≥15% · Retail ≥35%",
+ "positives": [
+  "AUM CAGR 26% (FY24–26), 466 branches, 74.7% in-house sourcing",
+  "H1 FY27 PAT ₹209 Cr as credit cost eased to 1.59% from 3.17%",
+  "~14x P/E and 1.47x P/B at ₹351 vs peer averages 15.5x and 2.2x"
+ ],
+ "red_flags": [
+  "Stage 3 up from 1.79% (FY24) to 2.34%; provision coverage down to 47%; NIM down from 15.8% to 13.7%",
+  "92.5% of AUM in five states; operating cash flow negative every year; D/E 2.67x",
+  "~24% of the issue is an OFS exit by PE investors"
+ ],
+ "anchor": "₹355.07 Cr from ~13 anchors on 8 Dec at ₹351: ICICI Prudential AMC and Axis MF ₹50 Cr each, plus WhiteOak, 360 ONE, Mirae, Quant, Bandhan, ICICI Pru Life",
  "anchor_grade": "strong",
+ "source": "rhp",
+ "analysed": "2026-12-15",
  "ai_model": "claude-sonnet-5-5",
  "ai_prompt_version": "1",
- "ai_written_at": "2026-12-11T14:00:00Z"
+ "ai_written_at": "2026-12-15T14:30:00Z"
 }
