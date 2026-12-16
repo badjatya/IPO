@@ -31,7 +31,7 @@ P/E ~17.4x on FY26 EPS ₹4.14 vs peer avg 20.77x (13.14–27.67). P/B ~3.3x vs 
 Fresh ₹255.8 Cr: ~₹107.5 Cr repays bridge loan for 14 MW waste-to-energy plant, ₹60 Cr debt repayment, CBG plant ₹8.3 Cr, rewinder ₹10.5 Cr, warehouses ₹6.5 Cr, rest GCP (≤25%). Little growth capital. OFS money goes to the family.
 
 ## Anchor book
-**Pending** — anchor bidding expected 15 Dec 2026. Lock-in 50% for 30 days, 50% for 90 days.
+₹127.5 Cr raised on 15 Dec at ₹72 from 9–12 anchors (reports differ): Authum Investment, ITI MF, Taurus MF, Bank of India MF, Sunrise Investment Trust, UNICO Global Opportunities, UNI Growth. Grade: **Average** (a few small MFs, no top-tier names). Lock-in 50% for 30 days, 50% for 90 days.
 
 ## Red flags
 - CCI search 11–12 Nov 2025, MD summoned repeatedly; Delhi HC writ pending; penalty up to 10% of 3-yr avg turnover.

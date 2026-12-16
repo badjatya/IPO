@@ -1,0 +1,1099 @@
+
+===== THE OFFER =====
+[not found]
+
+===== SUMMARY OF RESTATED FINANCIAL INFORMATION =====
+SUMMARY FINANCIAL INFORMATION
+The following tables set out the summary financial information derived from the Restated Financial Information. The summary
+financial information presented below should be read in conjunction with “Restated Financial Information” and
+“Management’s Discussion and Analysis of Financial Condition and Results of Operations” on pages 238 and 305, respectively.
+  The remainder of this page has intentionally been left blank
+  59
+  RESTATED STATEMENT OF ASSETS AND LIABILITIES
+  (in ₹ million, unless otherwise specified)
+  Particulars  For the three  As at March As at March As at March
+  months period  31, 2026  31, 2025  31, 2024
+  ended June 30, 2026
+ASSETS
+Non-Current Assets
+(a) Property, Plant and Equipment  1,745.70  1,761.43  1,423.84  837.79
+(b) Capital Work-In-Progress  122.60  106.58  128.57  Nil
+(c) Right-of-use Assets  302.66  303.90  291.59  62.22
+(d) Other Intangible Assets  0.20  0.24  0.91  1.60
+(e) Financial Assets
+  -  Loans  4.92  4.94  6.32  8.90
+  -  Other Financial Assets  15.11  38.26  32.31  32.78
+(f) Other Non-Current Assets  Nil  Nil  Nil  Nil
+Total Non-Current Assets (A)  2,191.19  2,215.35  1,883.54  943.29
+Current Assets
+(a) Inventories  1,105.64  1,166.46  1,164.70  697.30
+(b) Financial Assets
+  -  Investments  Nil  Nil  Nil  Nil
+  -  Trade Receivables  1,542.62  1,323.67  1,170.92  890.07
+  -  Cash and Cash Equivalents  2.38  1.44  44.06  2.57
+  -  Bank Balances other than above  538.95  820.74  787.92  353.84
+  -  Others  0.76  0.66  2.59  1.03
+(c) Current Tax Assets (Net)  Nil  Nil  Nil  Nil
+(d) Other Current Assets  185.23  205.08  137.75  499.48
+Total Current Assets (B)  3,375.58  3,518.05  3,307.94  2,444.29
+TOTAL ASSETS (A)+(B)  5,566.77  5,733.40  5,191.48  3,387.58
+EQUITY AND LIABILITIES
+Equity
+(a) Equity Share Capital  127.04  127.04  127.04  127.04
+(b) Other Equity  3,066.47  2,814.83  2,245.09  1,737.75
+Total Equity (A)  3,193.51  2,941.87  2,372.13  1,864.79
+Liabilities
+Non-Current Liabilities
+(a) Financial Liabilities
+  -  Borrowings  341.14  369.98  481.11  299.95
+  -  Lease Liability  15.79  15.79  Nil  Nil
+  -  Other financial liabilities  0.28  0.28  0.23  0.23
+(b) Provisions  13.22  11.57  10.29  8.93
+(c) Deferred Tax Liabilities (Net)  53.93  48.23  24.04  14.28
+Total Non-Current Liabilities (B)  424.36  445.85  515.67  323.39
+Current Liabilities
+(a) Financial Liabilities
+  -  Borrowings  1,107.24  1,563.52  1,525.92  508.99
+  -  Lease Liabilities  Nil  Nil  Nil  Nil
+  -  Trade Payables
+  Total Outstanding dues of Micro and Small Enterprises  16.83  18.55  15.18  357.49
+  Total Outstanding dues of other than Micro and Small  614.69  598.70  661.34  208.18
+  Enterprises
+  -  Others Financial Liabilities  54.41  78.38  58.48  106.52
+(b) Other Current Liabilities  16.24  15.08  14.05  12.60
+(c) Provisions  5.04  4.91  3.83  3.77
+(d) Current Tax Liabilities (Net)  134.45  66.54  24.88  1.85
+Total Current Liabilities (C)  1,948.90  2,345.68  2,303.68  1,199.40
+TOTAL EQUITY AND LIABILITIES (A)+(B)+(C)  5,566.77  5,733.40  5,191.48  3,387.58
+  60
+  RESTATED STATEMENT OF PROFIT AND LOSS
+  (in ₹ million, unless otherwise specified)
+  Particulars  For the three  For the year For the year For the year
+  months period  ended March ended March ended March
+  ended June 30, 2026  31, 2026  31, 2025  31, 2024
+CONTINUING OPERATIONS
+INCOME
+(a) Revenue from Operations  1,062.60  4,072.90  3,625.47  2,397.56
+(b) Other income  5.02  90.09  66.03  35.17
+TOTAL INCOME  1,067.62  4,162.99  3,691.50  2,432.73
+EXPENSES
+(a) Cost of materials consumed  424.89  2,226.18  2,335.44  1,257.32
+(b) Purchases of stock in trade  91.62  289.30  257.28  303.19
+(c) Changes in inventories of finished goods, Stock-in-trade &  119.96  2.22  (346.35)  (95.06)
+  work in progress
+(d) Employee benefits expenses  45.61  166.68  166.65  160.37
+(e) Finance cost  22.82  88.47  73.17  40.59
+(f) Depreciation & amortization expenses  36.56  125.19  88.77  49.64
+(g) Other expenses  120.81  467.77  428.24  368.44
+TOTAL EXPENSES  862.27  3,365.81  3,003.20  2,084.49
+Profit / (Loss) before exceptional items and tax  205.35  797.18  688.30  348.24
+Exceptional items  137.10  Nil  Nil  Nil
+Profit / (loss) before tax  342.45  797.18  688.30  348.24
+Tax Expenses of Continuing Operations
+(a) Current tax expense  83.96  190.85  159.65  80.35
+(b) Deferred tax (Income)/Expenses  5.99  24.11  9.47  11.95
+Total Tax Expenses  89.95  214.96  169.12  92.30
+Profit / (Loss) for the year  252.50  582.22  519.18  255.94
+Other Comprehensive Income (‘OCI’)
+(A) Items that will not be reclassified to profit or loss
+  -  Remeasurement Gain / (Loss) on defined benefit plans  (1.15)  0.30  1.15  (0.08)
+  -  Tax Impact on above item  0.29  (0.08)  (0.29)  0.02
+(B) Items that will be reclassified to profit or loss
+Other Comprehensive Income for the year (net of tax)  (0.86)  0.22  0.86  (0.06)
+Total Comprehensive Income for the year  251.64  582.44  520.04  255.88
+Earning Per Equity Share (Face Value of ₹2/- each)
+Basic (in ₹)  3.98  9.17  8.17  4.03
+Diluted (in ₹)  3.98  9.17  8.17  4.03
+  61
+  RESTATED STATEMENT OF CASH FLOWS
+  (in ₹ million, unless otherwise specified)
+  Particulars  For the three  For the year  For the year  For the year
+  months period ended March  ended March  ended March
+  ended June 30,  31, 2026  31, 2025  31, 2024
+  2026
+Net Profit/(loss) before tax  342.45  797.18  688.30  348.24
+Adjustments for:
+Depreciation and amortisation expense  36.56  125.19  88.77  49.64
+Finance costs  22.82  88.47  73.17  40.59
+Unrealized exchange difference (net)  (7.48)  (12.75)  (3.09)  (5.05)
+(Profit)/loss from sale of property, plant and equipment  Nil  9.72  8.64  (6.75)
+Interest income  (4.85)  (54.87)  (50.20)  (20.39)
+Impairment loss  0.00  0.00  0.00  0.00
+Provision for expected credit loss  0.78  0.21  (0.38)  0.56
+Operating profit before working capital changes  390.28  953.15  805.21  406.84
+Changes in Working Capital
+(Increase)/decrease in trade receivables  (212.25)  (140.21)  (277.38)  185.43
+(Increase)/decrease in inventories  60.82  (1.76)  (467.40)  (86.11)
+(Increase)/decrease in other current assets  19.87  (65.95)  364.31  (365.79)
+(Increase)/decrease in financial assets  (0.10)  1.93  (1.56)  0.07
+Increase/(decrease) in trade payables  14.27  (59.27)  110.85  55.95
+Increase/(decrease) in provision  0.63  2.66  2.57  2.14
+Increase/(decrease) in other current liabilities  1.16  1.03  1.45  (2.72)
+Increase/(decrease) in financial liabilities  (2.48)  (1.37)  10.63  (0.37)
+Cash Generated from / (Used in) operations  272.20  690.21  548.68  195.44
+Net income tax paid  (16.05)  (149.19)  (136.62)  (109.04)
+Net cash Generated from / (Used in) operating activities (A)  256.15  541.02  412.06  86.40
+B. Cash flow from investing activities
+Payments for property, plant and equipment (including intangible  (57.06)  (430.52)  (1,226.75)  (482.54)
+assets)
+Proceeds from sale of property, plant & equipment  Nil  6.89  127.37  7.79
+Bank Deposits placed during the period/year not considered as Cash  304.94  (36.18)  (432.58)  (340.38)
+and Cash Equivalents
+Redemption/ (Proceeds) of Security Deposit  Nil  (2.54)  (1.03)  (1.10)
+Interest received  4.85  54.87  50.20  20.39
+Net cash Generated from / (Used in) investing activities (B)  252.73  (407.48)  (1,482.79)  (795.84)
+C. Cash flow from financing activities
+Proceeds/(repayment) of borrowings (net)  (485.12)  (73.53)  1,198.09  762.34
+Dividend paid  Nil  (12.70)  (12.70)  (12.70)
+Interest Paid  (22.45)  (88.47)  (73.17)  (40.59)
+Interest on lease liability  (0.37)  Nil  Nil  Nil
+Repayment of Lease liability  Nil  (1.46)  Nil  Nil
+Net cash Generated from / (Used in) financing activities (C)  (507.94)  (176.16)  1,112.22  709.05
+Net Increase / (decrease) in Cash and Cash Equivalents  0.94  (42.62)  41.49  (0.39)
+(A)+(B)+(C)
+Cash and cash equivalents at the beginning of the period/year  1.44  44.06  2.57  2.96
+Effect of exchange differences on restatement of foreign currency  Nil  Nil  Nil  Nil
+Cash and cash equivalents
+Cash and Cash Equivalents at the end of the period/year  2.38  1.44  44.06  2.57
+  62
+
+===== CAPITAL STRUCTURE =====
+CAPITAL STRUCTURE
+Our Company’s share capital, as of the date of this Red Herring Prospectus, is disclosed below.
+  (In ₹ except share data)
+  S. No.  Particulars  Aggregate value at face value  Aggregate value at Issue
+  (₹)  Price*
+A  AUTHORISED SHARE CAPITAL
+  150,000,000 Equity Shares of face value ₹2 each  300,000,000  -
+B  ISSUED, SUBSCRIBED AND PAID-UP CAPITAL BEFORE
+
+===== OBJECTS OF THE OFFER =====
+OBJECTS OF THE ISSUE
+The Issue consists of the Fresh Issue of up to [●] Equity Shares aggregating up to ₹4,000.00 million.
+Our Company, in consultation with the BRLM, has undertaken a Pre-IPO Placement, as permitted under applicable law,
+aggregating up to ₹ 990.00 million. The Pre-IPO Placement was made at a price of ₹ 142.00 per Equity Share (including a
+premium of ₹ 140.00 per Equity Share) decided by our Company, in consultation with the BRLM. The amount raised pursuant
+to the Pre-IPO Placement was reduced from the Fresh Issue, subject to compliance with Rule 19(2)(b) of the SCRR.
+For further details, see “The Issue” on page 66.
+Fresh Issue
+Requirement of funds
+Our Company proposes to utilize the Net Proceeds and the Pre-IPO Proceeds towards funding the following objects:
+1.  Financing the capital expenditure requirements of our Company towards Manufacturing Facility 4 (the “Proposed
+  Greenfield Project”);
+2.  Repayment or prepayment, in full or in part, of all or a portion of certain outstanding borrowings availed by our
+  Company; and
+3.  General corporate purposes.
+(collectively, the “Objects”)
+Further, our Company expects to receive the benefits of listing of the Equity Shares on the Stock Exchanges, enhancement of
+our Company’s brand name amongst our existing and potential customers and creation of a public market for our Equity Shares
+in India.
+The main objects clause and objects incidental and ancillary to the main objects as set out in the Memorandum of Association
+enables our Company to undertake (i) its existing business activities; and (ii) the activities proposed to be funded from the Net
+Proceeds. We confirm that the activities which we have been carrying out till date are in accordance with the objects clause of
+our Memorandum of Association.
+Net Proceeds
+The details of the proceeds of the Net Proceeds from the Fresh Issue are set out below:
+  Particulars  Estimated Amount (₹ million)
+ Gross Proceeds of the Fresh Issue(1)  4,000.00
+ (Less) Issue related expenses (2)(3)  [●]
+ Net Proceeds(2)  [●]
+(1)
+  Our Company, in consultation with the BRLM, has undertaken a Pre-IPO Placement, aggregating up to ₹ 990.00 million. The Pre-IPO Placement was
+  made at a price of ₹ 142.00 per Equity Share (including a premium of ₹ 140.00 per Equity Share) decided by our Company, in consultation with the
+  BRLM. The amount raised pursuant to the Pre-IPO Placement was reduced from the Fresh Issue, subject to compliance with Rule 19(2)(b) of the SCRR.
+  The Pre-IPO Placement did not exceed 20% of the original size of the Fresh Issue as disclosed in the Draft Red Herring Prospectus. Our Company has
+  appropriately intimated the subscribers to the Pre-IPO Placement, prior to allotment pursuant to the Pre-IPO Placement, that there is no guarantee that
+  our Company will proceed with the Issue or the Issue will be successful and will result into listing of the Equity Shares on the Stock Exchanges. Further,
+  relevant disclosures in relation to such intimation to the subscribers to the Pre-IPO Placement has been appropriately made in the relevant sections of
+  this Red Herring Prospectus and shall be made in the relevant sections of the Prospectus.
+(2)
+  To be finalized upon determination of the Issue Price and updated in the Prospectus prior to filing with the RoC.
+(3)
+  For details of the expenses related to the Issue, see “-Issue Expenses” on page 108.
+Pre-IPO Placement
+Our Company, in consultation with the BRLM, has undertaken a Pre-IPO Placement, as permitted under applicable law,
+aggregating up to ₹ 990.00 million. The amount raised pursuant to the Pre-IPO Placement was reduced from the Fresh Issue,
+subject to compliance with Rule 19(2)(b) of the SCRR. The Pre-IPO Proceeds aggregating to ₹ 964.00 million have been utilised
+towards purchasing certain machineries for financing the capital expenditure requirements of our Company towards the
+Manufacturing Facility 4. The balance amount of ₹ 26.00 million will be utilised towards general corporate purposes and/ or
+towards meeting Pre-IPO Placement related expenses.
+Utilization of Net Proceeds
+  93
+The Net Proceeds are proposed to be utilized in accordance with the details as set out in the table below:
+  Sr.  Particulars  Estimated Amount(3)
+  No.  (₹ million)
+  1.  Financing the capital expenditure requirements of our Company towards Manufacturing Facility 4  2,725.00
+  (“Proposed Greenfield Project”)
+  2.  Repayment or prepayment, in full or in part, of all or a portion of certain outstanding borrowings availed  650.00
+  by our Company
+  3.  General corporate purposes(1)(2)  [●]
+  Net Proceeds(1)  [●]
+(1)
+  To be finalized upon determination of the Issue Price and updated in the Prospectus prior to filing with the RoC.
+(2)
+  The amount utilized for general corporate purposes shall not exceed 25% of the Gross Proceeds, in accordance with the SEBI ICDR Regulations.
+(3)
+  Our Company, in consultation with the BRLM, has undertaken a Pre-IPO Placement, aggregating up to ₹ 990.00 million. The Pre-IPO Placement was
+  made at a price of ₹ 142.00 per Equity Share (including a premium of ₹ 140.00 per Equity Share) decided by our Company, in consultation with the
+  BRLM. The amount raised pursuant to the Pre-IPO Placement was reduced from the Fresh Issue, subject to compliance with Rule 19(2)(b) of the SCRR.
+  The Pre-IPO Placement did not exceed 20% of the original size of the Fresh Issue as disclosed in the Draft Red Herring Prospectus. Our Company has
+  appropriately intimated the subscribers to the Pre-IPO Placement, prior to allotment pursuant to the Pre-IPO Placement, that there is no guarantee that
+  our Company will proceed with the Issue or the Issue will be successful and will result into listing of the Equity Shares on the Stock Exchanges. Further,
+  relevant disclosures in relation to such intimation to the subscribers to the Pre-IPO Placement has been appropriately made in the relevant sections of
+  this Red Herring Prospectus and shall be made in the relevant sections of the Prospectus.
+Proposed schedule of implementation and deployment of Net Proceeds and Pre-IPO Proceeds
+We propose to deploy the Net Proceeds and the Pre-IPO Proceeds towards the Objects in accordance with the estimated schedule
+of implementation and deployment of funds, as set out in the table below:
+  Particulars  Total  Amount Amount utilized  Balance  Estimated  Estimated Estimated
+  estimated deployed  by our  amount to be utilization from schedule of schedule
+  costs (A)  as on  Company from  incurred  Net Proceeds(3) deploymen  of
+  Decembe  the Pre-IPO  from  t of Net deployme
+  r 7, 2026  Proceeds(4) $  internal  Proceeds nt of Net
+  (B)$  accruals  in Fiscal Proceeds
+  2027  in Fiscal
+  2028
+  (₹ million)
+  Financing the capital expenditure  4,639.79  724.70  964.00  226.09  2,725.00  1,698.90  1,026.10
+  requirements of our Company
+  towards Manufacturing Facility 4
+  (“Proposed  Greenfield
+  Project”)
+  Repayment or prepayment, in full  650.00  -  -  -  650.00  650.00  -
+  or in part, of all or a portion of
+  certain outstanding borrowings
+  availed by our Company
+  General corporate purposes(1)(2)  [●]  -  26.00  -  [●]  [●]  [●]
+  Total Net Proceeds and Pre-  [●]  724.70  990.00  226.09  [●]  [●]  [●]
+  IPO Proceeds(3)
+*  As certified by Maheshwari & Co., Chartered Accountants, by way of their certificate dated December 7, 2026.
+(1)
+  To be finalized upon determination of the Issue Price and updated in the Prospectus prior to filing with the RoC.
+(2)
+  The amount utilized for general corporate purposes shall not exceed 25% of the Gross Proceeds.
+(3)
+  Our Company, in consultation with the BRLM, has undertaken a Pre-IPO Placement, aggregating up to ₹ 990.00 million. The Pre-IPO Placement was
+  made at a price of ₹ 142.00 per Equity Share (including a premium of ₹ 140.00 per Equity Share) decided by our Company, in consultation with the
+  BRLM. The amount raised pursuant to the Pre-IPO Placement was reduced from the Fresh Issue, subject to compliance with Rule 19(2)(b) of the SCRR.
+  The Pre-IPO Placement did not exceed 20% of the original size of the Fresh Issue as disclosed in the Draft Red Herring Prospectus. Our Company has
+  appropriately intimated the subscribers to the Pre-IPO Placement, prior to allotment pursuant to the Pre-IPO Placement, that there is no guarantee that
+  our Company will proceed with the Issue or the Issue will be successful and will result into listing of the Equity Shares on the Stock Exchanges. Further,
+  relevant disclosures in relation to such intimation to the subscribers to the Pre-IPO Placement has been appropriately made in the relevant sections of
+  this Red Herring Prospectus and shall be made in the relevant sections of the Prospectus.
+(4)
+  Out of the toral Pre-IPO Proceeds, funds aggregating to ₹ 964.00 million, have already been utilised towards one of our Object, being purchase of
+  certain machineries for financing the capital expenditure requirements of our Company towards the Proposed Greenfield Project and general corporate
+  purpose. Maheshwari & Co., Chartered Accountants, pursuant to their certificate dated December 7, 2026 have certified the utilization of the above-
+  mentioned pre-IPO proceeds. The balance amount of ₹ 26.00 million will be utilised towards general corporate purposes and/ or towards meeting Pre-
+  IPO expenses.
+$
+  Amount deployed as on December 7, 2026 is ₹1,668.70 million. Out of ₹ 1,668.70 million, our Company has utilized ₹ 390.00 million from ICICI Bank
+  term loan, as sanctioned vide letter dated May 18, 2024, (such loan is proposed to be repaid out of the Issue Proceeds, please refer to “Repayment or
+  prepayment, in full or in part, of all or a portion of certain outstanding borrowings availed by our Company” on page 105 for further details) and ₹
+  334.70 million from Internal accruals
+  94
+The estimated schedule of deployment of the Net Proceeds provided above is indicative and our management may vary the
+amount to be utilized in a particular Financial Year at its discretion, subject to compliance with applicable law. Given the nature
+of our business, we may have to revise our funding requirements and deployment of the Net Proceeds from time to time, on
+account of a variety of factors such as our financial condition, business strategies and external factors such as market conditions,
+geopolitical situations, the competitive environment or other external factors, which may not be within the control of our
+management. This may entail rescheduling or revising the proposed utilisation of the Net Proceeds, the implementation and
+deployment schedule provided above and our funding requirements, including the expenditure for a particular purpose, at the
+discretion of our management, subject to compliance with applicable laws. In the event that we are unable to utilize the entire
+amount that we have currently estimated for use out of the Net Proceeds in Fiscals 2027 and 2028, we will utilize such unutilized
+amount in the following Fiscal(s). Any such change in our plans may require rescheduling of our expenditure programs and
+increasing or decreasing expenditure for a particular object vis-à-vis the utilization of Net Proceeds, subject to compliance with
+applicable law. For further details, please see “Risk Factors - Any variation in the utilisation of the Net Proceeds would be
+subject to certain compliance requirements, including prior shareholders’ approval.” Further, interest income, if any, is
+generally reduced from the cost of the project or adjusted against the related capital expenditure, as per Ind AS 16 / Ind AS 23.
+The above fund requirements are based on our current business plan, management estimates, other commercial and technical
+factors including interest rates and other charges, terms of the facility documents for borrowings and quotations received from
+third-party vendors, which are subject to change in the future. These are based on current conditions and ar [...truncated]
+
+===== BASIS OF OFFER PRICE =====
+[not found]
+
+===== OUR BUSINESS =====
+OUR BUSINESS
+Some of the information in this section, including information with respect to our business plans and strategies, contain
+forward-looking statements that involve risks and uncertainties. Prospective investors should read “Forward-Looking
+Statements” on page 17 for a discussion of the risks and uncertainties related to those statements along with “Risk Factors”,
+“Financial Information” and “Management’s Discussion and Analysis of Financial Condition and Results of Operations”
+beginning on pages 18, 238 and 305, respectively, for a discussion of certain factors that may affect our business, financial
+condition or results of operations. Our actual results may differ materially from those expressed in or implied by these forward-
+looking statements.
+Our Company’s financial year commences on April 1 and ends on March 31 of the immediately subsequent year, and references
+to a particular fiscal year are to the 12 months ended March 31 of that particular year. Unless otherwise indicated or the
+context otherwise requires, the financial information for the three months period ended June 30, 2026, Fiscal 2026, 2025 and
+2024, included herein is based on or derived from our Restated Financial Information included in this Red Herring Prospectus.
+For further information, see “Restated Financial Information” beginning on page 238. Additionally, please refer to
+“Definitions and Abbreviations” on page 1 for certain terms used in this section. The Restated Financial Information is based
+on our audited financial statements and is restated in accordance with the Companies Act, 2013, and the SEBI ICDR
+Regulations. Our audited financial statements are prepared in accordance with Indian Accounting Standards, which differs in
+certain material respects with IFRS and U.S. GAAP. For details, see “Risk Factors – Significant differences exist between Ind
+AS used to prepare our financial information and other accounting principles, such as U.S. GAAP and IFRS, which may affect
+investors' assessment of our financial condition” on page 51.
+Unless the context otherwise requires, in this section, references to “we”, “us”, “our” “our Company” or “the Company”
+refers to Supreet Chemicals Limited on a standalone basis.
+Unless otherwise indicated, industry and market data used in this section has been derived from the industry report titled
+“Industry Report on Global and Indian Chemicals and Specialty Chemicals” dated December 7, 2026 (the “F&S Report”)
+which is exclusively prepared for the purpose of the Issue and issued by Frost & Sullivan (“F&S”) and is exclusively
+commissioned for an agreed fee and paid for by the Company in connection with the Issue. F&S was appointed pursuant to an
+engagement letter dated March 24, 2025 and an updated engagement letter dated August 25, 2026 entered into with our
+Company. F&S is not related in any manner to our Company. The data included herein includes excerpts from the F&S Report
+and may have been re-ordered by us for the purposes of presentation. There are no parts, data or information (which may be
+relevant for the proposed Issue), that has been left out or changed in any manner. Further, the F&S Report was prepared on
+the basis of information as of specific dates and opinions in the F&S Report and may be based on estimates, projections,
+forecasts and assumptions that may be as of such dates. F&S has prepared this study in an independent and objective manner,
+and it has taken all reasonable care to ensure its accuracy and has further advised that while it has taken due care and caution
+in preparing the F&S Report based on the information obtained by it from sources which it considers reliable. Unless otherwise
+indicated, financial, operational, industry and other related information derived from the F&S Report and included herein with
+respect to any particular year refers to such information for the relevant calendar year. A copy of the F&S Report is available
+on the website of our Company on https://www.supreetchemicals.com/investor/tab/1, from the date of the Red Herring
+Prospectus until the Bid/ Issue Closing Date. Further, the F&S Report is not a recommendation to invest or disinvest in any
+company covered in the report. Prospective investors are advised not to unduly rely on the F&S Report. The views expressed
+in the F&S Report are that of F&S. For more information and risks in relation to commissioned reports, see “Risk Factors –
+Certain sections of this Red Herring Prospectus contain information from the F&S Report which we commissioned and
+purchased and any reliance on such information for making an investment decision in the Issue is subject to inherent risks.”
+on page 46. Also see, “Certain Conventions, Use of Financial Information and Market Data-Currency and units of Presentation
+– Industry and Market Data” on page 15.
+Overview
+We are a specialty chemical intermediates manufacturer with expertise in handling complex chemistries and multi-step unit
+operations and processes. According to the F&S Report on page 149, we are one of the few specialty chemical intermediates
+companies which has competencies in handling complex reactions including more than 15 chemistries and up to 15 multi-step
+unit operations and processes, which enables us to cater to requirements of a wide range of end-products and applications. Our
+products cater to end-use industries including textiles, pharmaceuticals, performance chemicals, personal care, agro-chemicals
+and others. According to the F&S Report on page 147, we are one of the leading manufacturers, of certain specialty chemical
+intermediates such as MCA, Sulphonamides and NAPSA based on Aromatic Amines and Sulphonamides and Amino Phenols
+families, respectively. Further, according to the F&S Report on page 157, we are also a key supplier of SAMBA, a complex
+molecule manufactured through 15 multi-step unit operations and processes.
+Our business is categorized into product families, namely (a) Aromatic Amines and Sulphonamides which include benzene
+derivative products; (b) Amino Phenols which include phenol derivative products; and (c) Other Specialties. We expanded our
+commercialized product portfolio from 114 products in Fiscal 2024 to 168 products in the three months period ended June 30,
+  167
+2026, leveraging our proprietary in-house processes. Set forth below are the details of our Revenue from Operations from our
+product families for the periods indicated:
+  Product families Three months period  Fiscal 2026  Fiscal 2025  Fiscal 2024
+  ended June 30, 2026
+  Revenue  As a % of  Revenue  As a % of  Revenue  As a % of  Revenue  As a % of
+  from  Revenue  from  Revenue  from  Revenue  from  Revenue
+  Operations  from  Operations  from  Operations  from  Operations  from
+  (in ₹  Operations  (in ₹  Operations  (in ₹  Operations  (in ₹  Operations
+  million)  million)  million)  million)
+Aromatic Amines and  520.77  49.01  1,342.42  32.96  1,308.07  36.08  932.57  38.90
+Sulphonamides
+Amino Phenols  81.23  7.64  619.64  15.21  571.46  15.76  335.41  13.99
+Other Specialties  309.07  29.09  1,626.33  39.93  1,322.65  36.48  670.91  27.98
+Others*  151.53  14.26  484.51  11.90  423.29  11.68  458.67  19.13
+Total  1,062.60  100.00  4,072.90  100.00  3,625.47  100.00  2,397.56  100.00
+*  Others includes contract manufacturing, trading and duty drawback.
+Further, we have consistently diversified our product portfolio with increasing complexities in terms of multi-step unit
+operations and processes. Our products of up to five multi-step unit operations and processes have increased from 67 in Fiscal
+2024 to 85 in the three months period ended June 30, 2026 and products with six to 15 multi-step unit operations and processes
+have increased from 47 in Fiscal 2024 to 83 in the three months period ended June 30, 2026. Our Revenue from Operations is
+derived from the sale of products which involve up to five multi-step unit operations and processes and six to 15 multi-step unit
+operations and processes. The table below sets forth details of our Revenue from Operations derived from different stage
+reactions:
+  Particulars  Three months period  Fiscal 2026  Fiscal 2025  Fiscal 2024
+  ended June 30, 2026
+  Revenue  As a % of  Revenue  As a % of  Revenue  As a % of  Revenue  As a % of
+  from  Revenue  from  Revenue  from  Revenue  from  Revenue
+  Operations  from  Operations  from  Operations  from  Operations  from
+  (in ₹  Operations  (in ₹  Operations  (in ₹  Operations  (in ₹  Operations
+  million)  million)  million)  million)
+Up to five multi-step  489.48  46.06  2,025.79  49.74  1,780.12  49.10  907.00  37.83
+unit operations and
+processes
+Six to 15 multi-step unit  421.59  39.68  1,562.60  38.36  1,422.06  39.22  1,031.89  43.04
+operations  and
+processes
+Others*  151.53  14.26  484.51  11.90  423.29  11.68  458.67  19.13
+Total  1,062.60  100.00  4,072.90  100.00  3,625.47  100.00  2,397.56  100.00
+*  Others includes contract manufacturing, trading and duty drawback.
+According to the F&S Report on page 149, our capabilities include executing complex chemistries and multi-step unit
+operations and processes, comprising more than 15 chemistries and up to 15 multi-step unit operations and processes whereas
+most chemical companies typically specialize in only one or a few chemistry competencies across their entire product portfolio.
+This has resulted in established relationships with our customers and enabled us to build a base of repeat customers across our
+end-use industries over the years. Some of our key global and domestic customers include Colourtex Industries Private Limited,
+Acutaas Chemicals Limited (formerly Ami Organics), IPCA Laboratories Limited, Sudarshan Chemicals Industries Limited,
+Archroma International (I) Private Limited, Cropnosys (India) Private Limited, Star Oxalate Private Limited, Hangzhou Junying
+Technology Co. Limited, Nirchem Dyes & Chemicals Private Limited, Goodway Chemicals Private Limited, Shalini Organics
+Private Limited, KY Enterprises, India Pesticides Limited, Baoyi Group Co. Limited, Dynamic Industries Limited, SB Global,
+Anupam Rasayan India Limited, Apurva Chemicals Private Limited and Panoli Intermediates India Private Limited. The table
+below sets forth details of our Revenue from Operations across diversified end-use industries.
+  168
+  End-use Industries  Three months period ended  Fiscal 2026  Fiscal 2025  Fiscal 2024
+  June 30, 2026
+  Revenue from  As a % of  Revenue As a % of Revenue As a % of Revenue As a % of
+  Operations (in Revenue from  from  Revenue  from  Revenue  from  Revenue
+  ₹ million)  Operations Operations  from  Operations  from  Operations  from
+  (in ₹  Operations  (in ₹  Operations  (in ₹  Operations
+  million)  million)  million)
+Textile  281.90  26.53  1,399.79  34.36  1,287.23  35.51  870.00  36.29
+Pharmaceuticals  235.01  22.12  482.84  11.85  427.99  11.81  456.01  19.02
+Performance  5.65  0.53  259.68  6.38  486.69  13.42  -  0.00
+chemicals
+Personal care  132.30  12.45  819.01  20.11  372.13  10.26  192.54  8.03
+Agro-chemicals  39.07  3.68  47.23  1.16  31.36  0.87  35.07  1.46
+Other  end-use  217.14  20.43  579.84  14.24  596.79  16.45  385.27  16.07
+industries^
+Others*  151.53  14.26  484.51  11.90  423.28  11.68  458.67  19.13
+Total  1,062.60  100.00  4,072.90  100.00  3,625.47  100.00  2,397.56  100.00
+^  Other end-use industries includes optical brighteners, paints and pigments, food colours and electronic chemicals.
+*  Others includes contract manufacturing, trading and duty drawback.
+As of June 30, 2026, Fiscal 2026, Fiscal 2025 and Fiscal 2024 we catered to 276, 264, 215 and 192 customers, respectively. As
+of June 30, 2026, we catered to 244 customers in India and 32 customers globally in 14 countries and as of Fiscal 2026 we
+catered to 233 customers in India and 31 customers globally in 14 countries including China, Mexico and Thailand. The table
+below sets forth details of our Revenue from Operations from domestic and global sales.
+  Particulars  Three months period  Fiscal 2026  Fiscal 2025  Fiscal 2024
+  ended June 30, 2026
+  Revenue  As a % of  Revenue  As a % of  Revenue  As a % of  Revenue  As a % of
+  from  Revenue  from  Revenue  from  Revenue  from  Revenue
+  Operations  from  Operations  from  Operations  from  Operations  from
+  (in ₹  Operations  (in ₹  Operations  (in ₹  Operations  (in ₹  Operations
+  million)  million)  million)  million)
+Revenue from domestic  786.16  73.99  3,191.01  78.35  2,699.42  74.46  1,683.19  70.20
+sales
+Revenue from Exports  276.44  26.01  881.89  21.65  926.05  25.54  714.37  29.80
+Total  1,062.60  100.00  4,072.90  100.00  3,625.47  100.00  2,397.56  100.00
+In addition to direct sales to our domestic and global customers, we also generate revenue through a contract manufacturing
+model, under which we manufacture products for some of our customers. This model allows us to leverage our manufacturing
+capabilities without taking on inventory or marketing risk. In the three months period ended June 30, 2026, Fiscal 2026, Fiscal
+2025 and Fiscal 2024, revenues from our contract manufacturing segment were ₹ 37.76 million, ₹ 164.96 million, ₹ 109.28
+million and ₹ 197.27 million, respectively, which contributed to 3.55%, 4.05%, 3.01% and 8.23%, respectively, of our Revenue
+from Operations. Our key customers in this segment are Anupam Rasayan India Limited, Acutaas Chemicals Limited (formerly
+Ami Organics), India Pesticides Limited, Cropnosys India Private Limited and Sudarshan Chemicals Industries Limited. While
+the contribution of contract manufacturing to our total revenues has varied over the years, it remains an important part of our
+business strategy, enabling us to deepen customer relationships and optimize capacity utilization. We have also been supplying
+some of our own products to these customers thereby, in the end-use industries of agro-chemicals, pharmaceuticals and paints
+and pigments.
+We have manufacturing experience of over 31 years and commenced operations in 1992 with the manufacture of specialty
+chemical intermediates at our Manufacturing Facility 1. In 2001 we began operations at our Manufacturing Facility 2. In 2008,
+we expanded further and commenced operations at Manufacturing Facility 3. All our Manufacturing Facilities are functionally
+integrated and located in Vapi, Gujarat. As of June 30, 2026, we operate three Manufacturing Facilities with an aggregate
+installed capacity of 6,962 metric tonnes per annum covering a total area of 9,688 square metres. For the three months period
+ended June 30, 2026, Fiscal 2026, Fiscal 2025 and Fiscal 2024, the total capacity utilisation of our Manufacturing Facilities,
+calculated on the basis of total production capacity, was 13.37%, 83.38%, 74.29% and 71.27% respectively.
+We are currently in the process of significantly expanding our manufacturing capacity from an aggregate installed capacity of
+6,962 metric tonnes per annum to 12,985 metric tonnes per annum, almost doubling our existing manufacturing capacity, in the
+adjacent land with an area of 19,912.47 square metres. Each of our Manufacturing Facilities are equipped with an R&D
+department and are strategically located with road, rail and port connectivity to our customers. We have a strong focus on
+environment, sustainability, and quality and our manufacturing facilities have received ISO 14001:2015 on Environmental
+Management System for Manufacturing and Export of Intermediates and ISO 9001:2015 on Quality Management System for
+Manufacturing and Export of Intermediates certifications.
+  169
+We are led by our Promoter and Chairman, Harjindersingh Jaswantsingh Sarna, our Promoter and Managing Director,
+Manjeetsingh Gurbirsingh Sarna, who have an average experience of approximately 21 years in the chemicals industry. Further,
+our Chief Financial Officer, Dineshchandra Manubhai Patel and group General Manager, V.P. Shaju, have spent more than 18
+years with our Company. Our R&D team comprises of highly qualified and experienced employees who hold doctorate and
+post graduate degrees. We believe that the combination of our experienced Board of Directors and management team positions
+us well to capitalize on future growth opportunities.
+Key Financial Metrics
+The table below sets out some of our financial performance measures as at the dates and for the periods indicated below.
+  (in ₹ million except percentages)
+  Particulars  Three months period  Fiscal 2026  Fiscal 2025  Fiscal 2024
+  ended June 30, 2026
+  Revenue from Operations(1)  1,062.60  4,072.90  3,625.47  2,397.56
+  EBITDA(2)  259.71  920.75  784.21  403.30
+  EBITDA Margin(3)  24.44%  22.61%  21.63%  16.82%
+  PAT(4)  252.50  582.22  519.18  255.94
+  PAT Margin(5)  23.65%  13.99%  14.06%  10.52%
+  ROCE(6)  5.44%*  19.63%  19.61%  15.26%
+  ROE(7)  8.23%*  21.91%  24.51%  14.68%
+*
+ Not annualised
+Notes:
+(1) Revenue from Operations means the revenue from operations for the year/ period as appearing in Restated Financial Information;
+(2) EBITDA is calculated as aggregate of profit before exceptional item and tax, depreciation and amortisation expense and finance costs, excluding other
+  income;
+(3) EBITDA Margin is calculated as EBITDA divided by revenue from operations expressed as a percentage;
+(4) PAT refers to Profit / (Loss) for the year/ period as appearing in Restated Financial Information;
+(5) PAT Margin is calculated as profit for the year/ period divided by total income expressed as a percentage;
+(6) ROCE (Return on Capital Employed) is calculated as earnings before interest and tax divided by Total Capital Employed expressed as a percentage.
+  Earnings before interest and tax is calculated as the aggregate of profit before exceptional item and tax, and finance costs less other income. Total
+  Capital Employed is calculated as the aggregate of Total Equity, Total Borrowings less cash and cash equivalents and other bank balances as at the end
+  of the fiscal. Total equity is as appearing in Restated Financial Information. Total Borrowings is calculated as non-current borrowings plus current
+  borrowings;
+(7) ROE (Return on Equity) is calculated as profit for the year divided by average of total equity as at the end of the current and previous fiscal expressed
+  as a percentage.
+Our Strengths
+Expertise in handling complex chemistries and multi-step unit operations and processes
+According to the F&S Report on page 149, we have expertise in handling complex chemistries and have successfully
+commercialized products including more than 15 chemistries and up to 15 multi-step unit operations and processes. According
+to the F&S Report on page 149, our expertise in complex chemistries and multi-step unit operations and processes is well poised
+to benefit us from underlying market drivers, both in terms of demand and supply. We have been developing differentiated
+processes in handling complex chemistries, which helps us to optimize raw materials, enhance yields and increase cost
+competitiveness.
+This expertise has been built through years of operational experience, supporting our ability to meet varied process requirements
+across multiple end-use industries. According to the F&S Report on page 149, Chemical companies usually have a single or a
+few chemistry competencies for their entire product portfolio. However, as per the F&S Report on page 149, we are one of the
+few specialty chemical intermediates companies which has competencies in handling complex reactions including more than
+15 chemistries and up to 15 multi-step unit operations and processes, which enables us to cater to the requirements of a wide
+range of end-products and applications. For further details regarding these competencies, see “ - Description of our Business -
+Manufacturing Process” on page 185.
+Further, we have consistently diversified our product portfolio with increasing complexities in terms of multi-step unit
+operations and processes. Our products of up to five multi-step unit operations and processes have increased from 67 in Fiscal
+2024 to 85 in the three months period ended June 30, 2026 and products with six to 15 multi-step unit operations and processes
+have increased from 47 in Fiscal 2024 to 83 in the three months period ended June 30, 2026. Our Revenue from Operations is
+derived from the sale of products which involve up to five multi-step unit operations and processes and six to 15 multi-step unit
+operations and processes.
+The table below sets forth details of our key products involving complex chemistries and multi-step unit operations and
+processes:
+  170
+  Product  Industry Application^  Key customers  Country supplied  Multi-step unit
+  to  operations and
+  processes
+Aromatic Amines and Sulphonamides
+MCA  Agro-chemicals  and Colourtex Industries Private Limited,  India  Up to five multi-step unit
+  Pharmaceuticals  Acutaas Chemicals Limited (formerly Ami  operations and processes
+  Organics Limited), IPCA Laboratories
+  Limited
+Sulphonamide  Food colours  Hangzhou Junying Technology Co.  India, Thailand,  Six to 15 multi-step unit
+  Limited  China  operations and processes
+Sulfone  Optical Brighteners  Archroma International (I) Private  Germany, China  Six to 15 multi-step unit
+  Limited, Baoyi Group Co. Limited  operations and processes
+Amino Phenols
+NAPSA  Textile  Colourtex Industries Private Limited,  India, China,  Six to 15 multi-step unit
+  Dynamic Industries Limited  Taiwan  operations and processes
+Other Specialities
+PTC  Agro-chemicals,  High- Cropnosys (India) Private Limited  India  Up to five multi-step unit
+  Performance Polymers and  operations and processes
+  Cosmetics
+EAH  Textile auxillaries and Archroma International (I) Private  Thailand, India  Six to 15 multi-step unit
+  fishing chemicals  Limited, Colourtex Industries Private  operations and processes
+  Limited
+Biocide  Personal Care formulations Nirchem Dyes & Chemicals Private  India  Up to five multi-step unit
+  Limited, Goodway Chemicals Private  operations and processes
+  Limited
+^  Source: F&S Rep [...truncated]
+
+===== OUR PROMOTERS AND PROMOTER GROUP =====
+OUR PROMOTERS AND PROMOTER GROUP
+Our Promoters
+The Promoters of our Company are Harjindersingh Jaswantsingh Sarna, Narendrakaur H. Sarna and Manjeetsingh Gurbirsingh
+Sarna.
+As on the date of this Red Herring Prospectus, our Promoters cumulatively hold 48,048,927 Equity Shares, representing 68.16%
+of the paid-up Equity Share capital of our Company. For further details, please see the section titled “Capital Structure – Details
+of Build-up, Contribution and Lock-in of Promoters’ Shareholding and Lock-in of other Equity Shares”, on page 80.
+Details of our Promoters
+  Harjindersingh Jaswantsingh Sarna, aged 60 years, is a Promoter, and is also the
+  Chairman and Whole-Time Director of our Company. He is a resident of 311/1 Sarna
+  House Saurabh Soc, Near Gunjan Cinema, G.I.D.C., Vapi, Pardi, Gujarat – 396 195,
+  India.
+  Permanent account number: AEQPS7490L
+  For the complete profile of Harjindersingh Jaswantsingh Sarna, along with details of
+  his educational qualifications, professional experience, position/posts held in the past
+  and directorships held, see “Our Management – Board of Directors” on page 216.
+  Narendrakaur H. Sarna born on November 6, 1968, aged 57 years, is a citizen of India.
+  She resides at 311/1 Sarna House Saurabh Soc, Near Gunjan Cinema, G.I.D.C., Vapi,
+  Pardi, Gujarat – 396.195, India. She holds a bachelor’s degree in arts from Kanpur
+  University. Previously, she was on the Board of our Company from July 7, 1992 till
+  February 12, 2017. Subsequent to her resignation as the Director of the Company, she
+  was designated as the Chief Administrator on April 3, 2018, in the Administration
+  Department of our Company for over four years and was responsible until August 30,
+  2022, for heading the administration department.
+  Permanent account number: ADYPB0163G
+  Manjeetsingh Gurbirsingh Sarna, aged 44 years, is a Promoter, and is also the
+  Managing Director of our Company. He is a resident of 311/1, Sarna House Saurabh
+  Soc, Near Gunjan Cinema, GIDC, Vapi, Pardi, Valsad, Gujarat- 396 195, India.
+  Permanent account number: BALPS1873B
+  For the complete profile of Manjeetsingh Gurbirsingh Sarna, along with details of his
+  educational qualifications, professional experience, position/posts held in the past and
+  directorships held, see “Our Management – Board of Directors” on page 216.
+Our Company confirms that the permanent account numbers, bank account numbers, passport numbers, Aadhaar card numbers
+and driving license numbers of our Promoters, to the extent applicable, shall be submitted to the Stock Exchanges at the time
+of filing this Red Herring Prospectus.
+  234
+Other ventures of our Promoters
+Other than as disclosed in “Our Promoters and Promoter Group” and “Our Management” on pages 234 and 216, respectively,
+our Promoters are not involved in any other ventures.
+Change in the management and control of our Company
+Harjindersingh Jaswantsingh Sarna and Narendrakaur H. Sarna are the original promoters of our Company. There has been no
+change in control of our Company in the five years preceding the date of this Red Herring Prospectus. Pursuant to a resolution
+passed by the Board of Directors dated May 26, 2025, Manjeetsingh Gurbirsingh Sarna has been identified as a Promoter of
+our Company, along with Harjindersingh Jaswantsingh Sarna and Narendrakaur H. Sarna. For details in relation to the
+shareholding of our Promoters and Promoter Group, and changes in the shareholding of our Promoters, including in the five
+years preceding the date of this Red Herring Prospectus, see “Capital Structure” on page 75.
+Interests of our Promoters
+Our Promoters are interested in our Company to the extent: (i) that they have promoted our Company; (ii) of their direct and
+indirect shareholding in our Company, the shareholding of their relatives; (iii) of their directorship in our Company; and (iv) of
+their remuneration and employment benefits for being the directors in our Company. For further details, see “Capital Structure
+- Details of Build-up, Contribution and Lock-in of Promoters’ Shareholding and Lock-in of other Equity Shares - Build-up of
+Promoters’ equity shareholding in our Company” on page 80. Additionally, our Promoters may be interested in transactions
+entered into by our Company with them, their relatives or other entities which are controlled by our Promoters.
+Our Promoter, Harjindersingh Jaswantsingh Sarna, has also provided an unsecured loan to our Company. For further details,
+see “Risk Factors – Our Company has unsecured loans which are repayable on demand. Any demand from lenders for
+repayment of such unsecured loans may adversely affect our cash flows” and “Restated Financial Information – Note 36” on
+pages 34 and 285, respectively.
+Our Promoters are not interested as a member of a firm or company and no sum has been paid or agreed to be paid to our
+Promoters or to any such firm or company in cash or shares or otherwise by any person either to induce them to become, or to
+qualify them as, a director, or otherwise, for services rendered by such Promoters or by such firm or company in connection
+with the promotion or formation of our Company.
+Interest in property, land, construction of building and supply of machinery
+Except as disclosed below and as disclosed in “Restated Financial Information – Note 36” on page 285, our Promoters do not
+have an interest in any property acquired by our Company during the three preceding years immediately preceding the date of
+this Red Herring Prospectus or proposed to be acquired by our Company, or in any transaction by our Company for acquisition
+of land, construction of building or supply of machinery:
+Our Company has entered into a deed of assignment dated January 8, 2024, by which our Promoter, Narendrakaur H. Sarna,
+has assigned the leasehold rights of the land on which our Warehouse 1 is situated to our Company. For further details, please
+see “Our Business – Properties” on page 193.
+Payment or benefits to Promoters or Promoter Group
+Except as disclosed herein and as stated in “Restated Financial Information – Note 36” and “Our Management- Terms of
+Appointment of the Executive Directors of our Company” on pages 285 and 219, respectively, there has been no payment or
+benefits by our Company to our Promoters or any of the members of the Promoter Group during the two years preceding the
+date of this Red Herring Prospectus nor is there any intention to pay or give any benefit to our Promoters or Promoter Group
+as on the date of this Red Herring Prospectus.
+Companies or firms with which our Promoters have disassociated in the last three years
+Our Promoters have not dissociated themselves from any companies or firms in the three years preceding the date of this Red
+Herring Prospectus.
+Companies with which our Promoters or Promoter Group have been associated and which has been struck-off by the
+registrar of companies or the Ministry of Corporate Affairs
+Our Promoters or Promoter Group have not been associated with any company that has been struck-off by the registrar of
+companies or the Ministry of Corporate Affairs.
+  235
+Material guarantees
+As on the date of this Red Herring Prospectus, our Promoters have not given any material guarantee to any third party with
+respect to the Equity Shares.
+Confirmations
+Our Promoters and Promoter Group have no conflict of interest with the suppliers of raw materials and third-party service
+providers (crucial for operations of the Company) and the lessors of immovable property of the Company (crucial for operations
+of the Company).
+For further details, see “Other Regulatory and Statutory Disclosures – Prohibition by the SEBI or other governmental
+authorities” on page 354.
+Promoter Group
+In addition to our Promoters, the individuals and entities that form a part of the Promoter Group of our Company in terms of
+Regulation 2(1) (pp) of the SEBI ICDR Regulations are set out below:
+Natural persons who are part of our Promoter Group
+The natural persons who are [...truncated]
+
+===== RISK FACTORS =====
+SECTION II – RISK FACTORS
+An investment in our Equity Shares involves a high degree of risk. You should carefully consider all the information in this Red
+Herring Prospectus, including the risks and uncertainties described below, before making an investment in our Equity Shares.
+If any or some combination of the following risks actually occur, our business, prospects, financial condition and results of
+operations could suffer, the trading price of the Equity Shares could decline and prospective investors may lose all or part of
+their investment. The risks set out in this section may not be exhaustive and additional risks and uncertainties, not currently
+known to us or that we currently do not deem material, may arise or may become material in the future and may also adversely
+affect our business, results of operations, cash flows and financial condition. If any or a combination of the following risks, or
+other risks that are not currently known or are not currently deemed material, actually occur, our business, results of
+operations, cash flows and financial condition could be adversely affected, the trading price of our Equity Shares could decline,
+and investors may lose all or part of their investment. Unless specified or quantified in the relevant risk factors below, we are
+not in a position to quantify the financial implication of any of the risks mentioned below. If any or a combination of the
+following risks, or other risks that are not currently known or are not currently deemed material, actually occur, our business,
+results of operations, cash flows and financial condition could be adversely affected, the trading price of our Equity Shares
+could decline, and investors may lose all or part of their investment. Further, some events may be material collectively rather
+than individually In order to obtain a complete understanding of our Company and our business, prospective investors should
+read this section in conjunction with “Industry Overview”, “Our Business”, “Restated Financial Information” and
+“Management’s Discussion and Analysis of Financial Condition and Results of Operations” on pages 130, 167, 238 and 305,
+respectively, as well as the other financial and statistical information contained in this Red Herring Prospectus. In making an
+investment decision, prospective investors must rely on their own examination of us and our business and the terms of the Issue
+including the merits and risks involved.
+Prospective investors should consult their tax, financial and legal advisors about the particular consequences of investing in
+the Issue. Unless specified or quantified in the relevant risk factors below, we are unable to quantify the financial or other
+impact of any of the risks described in this section. Prospective investors should pay particular attention to the fact that our
+Company is incorporated under the laws of India and is subject to a legal and regulatory environment which may differ in
+certain respects from that of other countries.
+This Red Herring Prospectus also contains certain forward-looking statements that involve risks, assumptions, estimates and
+uncertainties. Our actual results could differ from those anticipated in these forward-looking statements as a result of certain
+factors, including the considerations described below and elsewhere in this Red Herring Prospectus. For further information,
+see “Forward-Looking Statements” on page 17.
+Unless otherwise indicated, the financial information included herein is based on our Restated Financial Information included
+in this Red Herring Prospectus. For further information, see “Restated Financial Information” on page 238. Unless the context
+otherwise requires, in this section, references to “we”, “us”, or “our”, “the Company” or “our Company” refers to Supreet
+Chemicals Limited on a standalone basis. Unless otherwise indicated, industry and market data used in this section has been
+derived from the industry report titled “Industry Report on Global and Indian Chemicals and Specialty Chemicals” dated
+December 7, 2026 (the “F&S Report”) which is exclusively prepared for the purpose of the Issue and issued by Frost &
+Sullivan (“F&S”) and is exclusively commissioned for an agreed fee and paid for by the Company in connection with the Issue.
+F&S was appointed pursuant to an engagement letter dated March 24, 2025, and an updated engagement letter dated August
+25, 2026. F&S is not related in any manner to our Company. F&S is not, and has not in the past, been engaged or interested
+in the formation, or promotion, or management, of our Company. Further, it is an independent agency and neither our
+Company, nor our Directors, Promoters, KMPs, SMPs, and Subsidiary, nor the BRLM are a related party to F&S as per the
+definition of “related party” under the Companies Act, 2013. The data included herein includes excerpts from the F&S Report
+and may have been reordered by us for the purposes of presentation. There are no parts, data or information (which may be
+relevant for the proposed Issue), that has been left out or changed in any manner. Further, the F&S Report was prepared on
+the basis of information as of specific dates and opinions in the F&S Report may be based on estimates, projections, forecasts
+and assumptions that may be as of such dates. F&S has prepared this study in an independent and objective manner, and it has
+taken all reasonable care to ensure its accuracy and completeness. Further, the F&S Report is not a recommendation to invest
+or disinvest in any company covered in the F&S Report. Prospective investors are advised not to unduly rely on the F&S Report.
+Unless otherwise indicated, financial, operational, industry and other related information derived from the F&S Report and
+included herein with respect to any particular year refers to such information for the relevant calendar year. A copy of the F&S
+Report is available on the website of our Company on https://www.supreetchemicals.com/investor/tab/1, from the date of the
+Red Herring Prospectus until the Bid/ Issue Closing Date. For more information and risks in relation to commissioned reports,
+see “Risk Factors – Certain sections of this Red Herring Prospectus contain information from the F&S Report which we
+commissioned and purchased and any reliance on such information for making an investment decision in the Issue is subject
+to inherent risks.” on page 46. Also see, “Certain Conventions, Presentation of Financial, Industry and Market Data-Currency
+and units of Presentation – Industry and Market Data” on page 15.
+  18
+Internal Risk Factors
+1.  Our operations involve certain inherent risks arising from the use, storage, and transportation of hazardous
+  substances, and engagement in complex chemistries and multi-step unit operations and processes, which may
+  expose us to the risk of industrial accidents that could result in personal injury, property damage, environmental
+  harm, regulatory action, and adverse impact on our business, financial condition, results of operations, and
+  prospects.
+  Our manufacturing processes involve the use, storage and transportation of various hazardous substances including,
+  nitric acid, sulfuric acid, hydrochloric acid and hydrogen gas in the manufacture of products which involve complex
+  chemistries and multi-step unit operations and processes. We are required to obtain approvals from various authorities
+  for handling and dealing with hazardous substances. Despite compliance with requisite safety requirements and
+  standards, we are subject to operating risks associated with handling of such hazardous materials and undertaking
+  complex chemistries and hazardous multi-step unit operations, such as possibility for leakages and ruptures from
+  containers, and the discharge or release of toxic or hazardous substances, which in turn may cause personal injury,
+  property damage and environmental contamination. In the event of occurrence of any such accidents, our business
+  operations may be interrupted. Any of these occurrences may result in the shutdown of one or more of our
+  Manufacturing Facilities and expose us to civil liability and / or criminal adjudication which could have an adverse
+  effect on our business, cash flows, financial condition and results of operations. Further, such occurrences may result
+  in the termination of our approvals for handling and dealing with such hazardous substances or penalties thereunder.
+  Moreover, certain environmental laws impose strict liability for accidents and damages resulting from hazardous
+  substances and any failure to comply with such laws may lead to closure, penalties, fines and imprisonment. While
+  there have been no instances of non-compliance with regulatory and safety standards in the three months period ended
+  June 30, 2026, Fiscal 2026, Fiscal 2025, and Fiscal 2024, we cannot assure you that such non-compliances will not
+  occur in the future. Further, any unanticipated regulatory or other developments, future environmental and regulatory
+  related expenditures may vary substantially from those currently anticipated.
+  Further, our manufacturing operations are subject to risks from industrial accidents at our Manufacturing Facilities.
+  Our operations involve dealing with various chemical chemistries and undertaking multi-step unit operations and
+  processes and these activities, at times, can be dangerous and cause serious injury and/or loss, of people and/or
+  property, and this may adversely affect our business and results of operations. For instance, on September 16, 2022, a
+  fire broke out in our Manufacturing Facility 3 in Vapi, Gujarat which resulted in three employee fatalities, as well as
+  significant damage to our property, building, machinery and loss of raw material and products for which we have made
+  an insurance claim of ₹ 186.94 million and we have received ₹137.10 million in April 2026 towards partial settlement
+  of the insurance claim of ₹186.94 million. Pursuant to which the Manufacturing Facility 3 was entirely not operational
+  until October 21, 2022 and partially not operational until April 1, 2024. Further, we have paid a compensation of ₹1.00
+  million to each of the affected families and have also facilitated payments under Employees’ State Insurance
+  Corporation (ESIC) and Provident Fund (PF) benefits. There was no litigation or complaint against our Company in
+  connection with this incident and currently there is no ongoing litigation or complaint in connection with this incident.
+  Any disruption in the operation of our existing Manufacturing Facilities due to any of the foregoing risks could
+  adversely affect our business, financial condition, results of operation and prospects. In addition, many of these
+  operating and other risks may cause personal injury and/or loss of life, severe damage to or destruction of property
+  and equipment, and environmental damage, and may result in suspension of our operations and the imposition of civil
+  liabilities or criminal penalties.
+2.  Our business is dependent on our Manufacturing Facilities for our operations, all of which including our
+  warehouses and our Proposed Greenfield Project are located in Vapi, Gujarat. Any slowdown or shutdown in our
+  Manufacturing Facilities and our inability to expand to new geographies or any significant social, political,
+  economic, or seasonal disruptions, as well as natural calamities or civil disturbances in Vapi, Gujarat could have
+  an adverse effect on our business, results of operations, financial condition and cash flows.
+  We conduct our operations through three Manufacturing Facilities at Vapi, Gujarat with an aggregate capacity of 6,962
+  MT per annum.
+  Our operations at our Manufacturing Facilities are critical and play a key role in our business operations. Any
+  disruptions, breakdown or shutdown of our Manufacturing Facilities, due to, inter alia, (i) breakdown or failure of
+  equipment, (ii) natural disasters and severe weather conditions, (iii) performance below expected levels of efficiency,
+  (iv) obsolescence, (v) labour disputes, (vi) infectious diseases (such as the COVID-19 pandemic), and (vii) political
+  instability, could result in the disruption in our manufacturing abilities, significant delays in the transport of our
+  products and/or otherwise adversely affect our business and operations. For instance, there was an incident of flooding
+  at our Manufacturing Facility 1 in Vapi, Gujarat in 2014 which resulted in damage to office furniture, electronic
+  equipment and certain corporate records. Such disruptions may lead to loss of records, delays in meeting customer
+  19
+  demand, increased production costs, or a reduction in overall output. For further details, see “- Certain documents
+  filed by us with the RoC and certain corporate records and other documents, are not traceable. While we have
+  conducted a search with the RoC, in respect of the unavailability of such forms and other records, we cannot assure
+  you that such forms or records will be available at all or any time in the future.” on page 36.
+  Any significant malfunction or breakdown of our machinery, equipment or any other part of our manufacturing
+  processes or systems (together, our “Manufacturing Assets”) may entail significant repair and maintenance costs and
+  cause delays in our operations. If we are unable to repair our Manufacturing Assets in a timely manner or at all, our
+  operations may need to be suspended until we procure the appropriate Manufacturing Assets to replace them. In
+  addition, we may be required to carry out planned shutdowns of our facilities for maintenance, statutory inspections,
+  customer audits and testing, or may shut down certain facilities for capacity expansion and equipment upgrades.
+  Although we have not experienced any significant slowdown or shutdown at our Manufacturing Facilities in the three
+  months period ended June 30, 2026, Fiscal 2026, Fiscal 2025 and Fiscal 2024, we cannot assure you that there will
+  not be any disruptions in our operations in the future. Our inability to effectively respond to such events and rectify
+  any disruption, in a timely manner and at an acceptable cost, could lead to the slowdown or shutdown of our operations
+  or the under-utilization of our manufacturing facilities, which in turn may have an adverse effect on our business,
+  financial condition and results of operations.
+  Further, the concentration of all of our operations through our Manufacturing Facilities and warehouses in Vapi,
+  Gujarat, heightens our exposure to adverse developments related to regulation, as well as political or economic,
+  demographic and other changes in Gujarat as well as the occurrence of natural and man-made disasters in Gujarat,
+  which may adversely affect business, financial condition and results of operations. Our manufacturing operations
+  require significant labour and are also reliant on government polici [...truncated]
+
+===== MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF =====
+MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF
+  OPERATIONS
+The following discussion of our financial condition and results of operations should be read in conjunction with our Restated
+Financial Information on page 238.
+Our Company’s financial year commences on April 1 and ends on March 31 of the immediately subsequent year, and references
+to a particular fiscal year, are to the 12 months ended March 31 of that particular year. Unless otherwise indicated or the
+context otherwise requires, the financial information for the three months period ended June 30, 2026, Fiscals 2026, 2025 and
+2024, included herein is based on or derived from our Restated Financial Information included in this Red Herring Prospectus.
+For details, please see “Restated Financial Information” beginning on page 238. The Restated Financial Information is based
+on our audited financial statements and is restated in accordance with the Companies Act, 2013, and the SEBI ICDR
+Regulations. Our audited financial statements are prepared in accordance with Indian Accounting Standards, which differs in
+certain material respects with IFRS and U.S. GAAP. For details, see “Risk Factors - Significant differences exist between Ind
+AS used to prepare our financial information and other accounting principles, such as US GAAP and IFRS, which may affect
+investors’ assessments of our Company’s financial condition” on page 51.
+Unless otherwise indicated, industry and market data used in this section has been derived from the report titled “Industry
+Report on Global and Indian Chemicals and Specialty Chemicals” dated December 7, 2026 (the “F&S Report”), prepared
+and issued by Frost & Sullivan (“F&S”), which was exclusively commissioned and paid for by our Company for the Issue, and
+was prepared and released by F&S, who were appointed by us pursuant to the engagement letter dated March 24, 2025 and
+an updated engagement letter dated August 25, 2026. F&S is not, and has not in the past, been engaged or interested in the
+formation, or promotion, or management, of our Company. Further, it is an independent agency and neither our Company, nor
+our Directors, Promoters, KMPs, SMPs, and Subsidiary, nor the BRLM are a related party to F&S as per the definition of
+“related party” under the Companies Act, 2013. The data included herein includes excerpts from the Industry Report which
+may have been re-ordered by us for the purposes of presentation. Further, the F&S Report was prepared on the basis of
+information as of specific dates and opinions in the F&S Report may be based on estimates, projections, forecasts and
+assumptions that may be as of such dates. F&S has prepared this study in an independent and objective manner, and it has
+taken all reasonable care to ensure its accuracy and completeness. A copy of the F&S Report is available on the website of our
+Company on https://www.supreetchemicals.com/investor/tab/1, from the date of the Red Herring Prospectus until the Bid/ Issue
+Closing Date. Further, the F&S Report is not a recommendation to invest or disinvest in any company covered in the F&S
+Report. Prospective investors are advised not to unduly rely on the F&S Report. For more information and risks in relation to
+commissioned reports, please see “Risk Factors - Certain sections of this Red Herring Prospectus contain information from
+the F&S Report which we commissioned and purchased and any reliance on such information for making an investment
+decision in the Issue is subject to inherent risks” on page 46. Also see, “Certain Conventions, Presentation of Financial,
+Industry and Market Data – Industry and Market Data” on page 15.
+This Red Herring Prospectus also contains certain forward-looking statements that involve risks, assumptions, estimates and
+uncertainties. Our actual results could differ from those anticipated in these forward- looking statements as a result of certain
+factors, including the considerations described below and elsewhere in this Red Herring Prospectus. For details, see “Forward-
+Looking Statements” on page 17. For details relating to the defined terms in the section, please see “Definitions and
+Abbreviations” beginning on page 1. Unless the context otherwise requires, in this section, references to “our Company”, “the
+Company”, “we”, “us”, “our” refer to Supreet Chemicals Limited.
+OVERVIEW
+For details in relation to our business overview, competitive strengths, business strategies and business operations, please see
+“Our Business” beginning on page 167.
+SIGNIFICANT FACTORS AFFECTING OUR RESULTS OF OPERATION
+The results of our operations and our financial conditions are affected by numerous factors and uncertainties, many of which
+may be beyond our control, including as discussed in “Our Business” and “Risk Factors”, beginning on pages 167 and 18. Set
+forth below is a discussion of certain factors that we believe may be expected to have a significant effect on our financial
+condition and results of operations:
+Dependence on key customers
+We have historically derived, and will continue to derive, a significant portion of our Revenue from Operations from our top
+customers. The table below sets forth the Revenue from Operations from our top customer, top five and top 10 customers,
+which are also expressed as a percentage of our Revenue from Operations, for the periods indicated:
+  305
+  Customers  Three months period  Fiscal 2026  Fiscal 2025  Fiscal 2024
+  ended June 30, 2026
+  Revenue  As a % of  Revenue  As a % of  Revenue  As a % of  Revenue  As a % of
+  from  Revenue  from  Revenue  from  Revenue  from  Revenue
+  Operations  from  Operations  from  Operations  from  Operations  from
+  (in ₹ million) Operations (in ₹ million) Operations (in ₹ million) Operations (in ₹ million) Operations
+Top customer  68.65  6.46  956.67  23.49  437.86  12.08  195.17  8.14
+Top five customers  307.83  28.97  1,754.41  43.07  1,546.00  42.65  829.63  34.60
+Top 10 customers  481.24  45.29  2,261.61  55.53  2,039.43  56.25  1,296.06  54.06
+Note: While our top 10 customers contributed 45.29%, 55.53%, 56.25% and 54.06% to our Revenue from Operations in the three months period ended June
+30, 2026, Fiscal 2026, Fiscal 2025 and Fiscal 2024 respectively, the contribution from these top 10 customers has varied year-on-year due to sectoral shifts
+and resultant changes in demand.
+We expect that we will continue to be reliant on our major customers for the foreseeable future. Our ability to continue to
+maintain these relationships will be an important factor in our growth and our ability to continue increasing our profitability.
+While we have not lost any of our top 10 customers in the three months period ended June 30, 2026, Fiscal 2026, Fiscal 2025
+and Fiscal 2024 that materially impacted our operations, a loss of any one or more of our key customers for any reason, including
+due to loss of contracts or failure to negotiate acceptable terms in contract renewal negotiations, disputes with customers,
+adverse change in the financial condition of such customers, including due to possible bankruptcy or liquidation or other
+financial hardship, merger or decline in their sales or reduced or delayed customer requirements, could have an adverse effect
+on our business, results of operations and financial condition.
+Accordingly, any failure to retain these customers and/or negotiate and execute contracts on terms that are commercially viable,
+with these select customers, could adversely affect our business, financial condition and results of operations. In addition, any
+defaults or delays in payments by a major customer or the insolvency or financial distress by a major customer may have an
+adverse effect on business, financial condition and results of operations. Our reliance on a select group of customers may also
+constrain our ability to negotiate our arrangements, which may have an impact on our profit margins and financial performance.
+Reliance on end-use industries
+We cater to various industries such as textiles, pharmaceuticals, performance chemicals, personal care, and agro-chemicals.
+Consequently, our Revenue from Operations are dependent on these end-use-industries that use our products as an input. The
+table below provides details of our Revenue from Operations for key end-use industries for the periods indicated.
+  End-use Industries  Three months period ended  Fiscal 2026  Fiscal 2025  Fiscal 2024
+  June 30, 2026
+  Revenue from  As a % of  Revenue  Revenue  Revenue As a % of Revenue As a % of
+  Operations (in Revenue from  from  from  from  Revenue  from  Revenue
+  ₹ million)  Operations Operations Operations Operations  from  Operations  from
+  (in ₹  (in ₹  (in ₹  Operations  (in ₹  Operation
+  million)  million)  million)  million)  s
+Textile  281.90  26.53  1,399.79  34.36  1,287.23  35.51  870.00  36.29
+Pharmaceuticals  235.01  22.12  482.84  11.85  427.99  11.81  456.01  19.02
+Performance  5.65  0.53  259.68  6.38  486.69  13.42  -  0.00
+chemicals
+Personal care  132.30  12.45  819.01  20.11  372.13  10.26  192.54  8.03
+Agro-chemicals  39.07  3.68  47.23  1.16  31.36  0.87  35.07  1.46
+Other  end-use  217.14  20.43  579.84  14.24  596.79  16.45  385.27  16.07
+industries^
+Others*  151.53  14.26  484.51  11.90  423.28  11.68  458.67  19.13
+Total  1,062.60  100.00  4,072.90  100.00  3,625.47  100.00  2,397.56  100.00
+^  Other end-use industries includes optical brighteners, paints and pigments, food colours and electronic chemicals.
+*  Others includes contract manufacturing, trading and duty drawback.
+Any adverse developments affecting these end-use industries, may have a cascading effect on our operations, cash flows,
+financial condition, and results of operations. These factors include, but are not limited to: (a) seasonality in the demand for our
+customers’ products, which may result in underutilisation of our manufacturing capacities during certain periods; (b) our
+customers’ inability to successfully market or competitively position their products; (c) changes in applicable registration or
+regulatory requirements, including non-renewal of registrations or the imposition of bans or trade sanctions, either domestically
+or in export markets; (d) global tariffs or trade barriers impacting end-user industries; (e) loss of market share by our customers,
+leading to reduced or discontinued procurement from us; (f) prevailing economic conditions in our target markets; (g) regulatory
+challenges faced by end-user industries in India or internationally; (h) restrictions or prohibitions on the use of specific
+chemicals or products used by these industries; (i) public health emergencies, such as pandemics or renewed outbreaks of
+COVID-19, and the associated disruptions to our supply chain or customer demand; (j) cyclical downturns or adverse industry
+trends affecting demand; and (k) evolving technologies or shifts in consumer preferences that impact demand for the products
+we supply.
+  306
+Availability and cost of raw materials
+The Raw Material Cost (including cost of materials consumed, purchase of stock in trade and changes in inventories of finished
+goods and work-in-progress) consumed amounts to a large portion of our operating expenses. During the three months period
+ended June 30, 2026, Fiscal 2026, Fiscal 2025 and Fiscal 2024, our Raw Material Cost amounted to ₹ 636.47 million, ₹ 2,517.70
+million, ₹ 2,246.37 million and ₹ 1,465.45 million, respectively, and our Raw Material Cost as a percentage of our Revenue
+from Operations was 59.90%, 61.82%, 61.96% and 61.12%, respectively. The table below sets forth the details of our top
+supplier, top five suppliers and top 10 suppliers for the periods indicated below:
+  Suppliers  Three months period  Fiscal 2026  Fiscal 2025  Fiscal 2024
+  ended June 30, 2026
+  Amount (in As a % of Amount (in As a % of Amount (in As a % of Amount (in As a % of
+  ₹ million)  Raw  ₹ million)  Raw  ₹ million)  Raw  ₹ million)  Raw
+  Material  Material  Material  Material
+  Cost* [...truncated]
+
+===== OUTSTANDING LITIGATION AND MATERIAL DEVELOPMENTS =====
+OUTSTANDING LITIGATION AND MATERIAL DEVELOPMENTS
+As of the date of this Red Herring Prospectus, except as disclosed in this section, there are no outstanding (i) criminal
+proceedings including matters which are at first information report stage, where no/ some cognizance has been taken by any
+court, involving our Company, its Subsidiary, its Directors or Promoters; (ii) actions by any regulatory authorities and
+statutory authorities (including any notices by any judicial, quasi-judicial, administrative authorities or enforcement
+authorities) and any findings/observations of any of the inspections by SEBI or any other regulatory authority and all penalties
+and show cause against our Company, its Subsidiary, Directors or Promoters; (iii) outstanding claims related to direct and
+indirect taxes, giving the number of cases and total amount. Provided that if the amount involved in any such claims exceeds
+the materiality threshold, such matter(s) have been disclosed on an individual basis; and (iv) other pending litigations
+(including civil litigation or arbitration proceedings) involving our Company, Directors, or Promoters or Subsidiary (other
+than proceedings covered under (i) to (iii) above) as determined to be material by our Board pursuant to the policy on
+materiality (“Materiality Policy”) approved by the Board of Directors, in each case involving our Company, Subsidiary,
+Promoters and Directors (“Relevant Parties”).
+All outstanding criminal proceedings including matters which are at first information report stage whether cognizance has
+been taken or not by any court or judicial authority; and (ii) involving Key Managerial Personnel and Senior Management
+Personnel of the Company and actions taken by the regulatory and statutory authorities, including notices by such authorities
+(including any judicial, quasi-judicial, administrative authorities or enforcement authorities) against such Key Managerial
+Personnel and Senior Management Personnel also be disclosed.
+Further, except disclosed in this section, there are no disciplinary actions including penalty imposed by the SEBI or the stock
+exchanges against our Promoters in the last five Fiscals preceding this Red Herring Prospectus including any outstanding
+action.
+For the purpose of identification of material litigation in (iv) above, our Board has considered and adopted the following policy
+on materiality with regard to outstanding litigation in relation to the Relevant Parties to be disclosed in this Red Herring
+Prospectus pursuant to the Board resolution dated December 6, 2026:
+a)  Monetary threshold: pending civil cases involving the Relevant Parties in which the monetary amount of claim by or
+  against the Relevant Parties in any such pending proceeding to the extent quantifiable, is: a) two percent of turnover,
+  for the most recent financial year as per the Restated Financial Information; or (b) two percent of net worth, as at the
+  end of the most recent financial year as per the Restated Financial Information; or (c) five percent of the average of
+  absolute value of profit or loss after tax of the Company on a standalone basis, as per the last three financial years as
+  per the Restated Financial Information, included in this Red Herring Prospectus, whichever is lower (“Monetary
+  Threshold”).
+  Accordingly, five percent of the average of absolute value of profit or loss after tax of the Company, based on the
+  Restated Financial Information disclosed in this Red Herring Prospectus, i.e., ₹20.87 million has been considered as
+  the Materiality Threshold for the Relevant Parties.
+b)  Subjective threshold: under this test, such pending matters which are not quantifiable or do not exceed the monetary
+  threshold, involving the Relevant Parties, whose outcome, in the opinion of the Board, would materially and adversely
+  affect the Company’s business, prospects, performance, operations, financial position, reputation or cash flows or the
+  decision in such a proceeding is likely to affect the decision in similar proceedings, such that the cumulative amount
+  involved in such proceedings exceeds the threshold, even though the amount involved in an individual proceeding does
+  not exceed the threshold, would be considered as material for the Company.
+c)  Additional threshold: there are any findings or observations arising out of any of the inspections by the Securities and
+  Exchange Board of India or by any other regulator in or outside India, which are outstanding
+Pre-litigation notices received by the Relevant Parties from third parties (excluding those notices issued by governmental,
+statutory, regulatory, judicial, quasi-judicial, taxation authorities, first information reports (“FIRs”) (including FIRs where
+no cognizance has been taken by court), police complaints or notices threatening criminal action) shall, in any event, not be
+considered as litigation and evaluated for materiality, until such time that Relevant Parties or group companies are impleaded
+as defendants in litigation proceedings before any judicial/arbitral forum or unless decided otherwise by the Board of Directors
+of our Company.
+For identification of material creditors, creditors of the Company (except banks and financial institutions from whom our
+Company has availed financing facilities) to whom an amount having a monetary value which exceeds 5% of the total trade
+payables of our Company as of the end of the most recent period covered in the Restated Financial Information of the Company
+is outstanding, shall be considered as ‘material’. Accordingly, creditors of our Company to whom our Company owes an
+  343
+amount exceeding ₹ 31.58 million are considered material (“Material Creditor”), including the consolidated number of
+creditors and the aggregate amount involved.
+For outstanding dues to any micro, small or medium enterprise, the disclosure shall be based on information available with
+our Company regarding the status of the creditor as defined under the Micr [...truncated]
+
+===== OFFER STRUCTURE =====
+ISSUE STRUCTURE
+The Issue of up to [●] Equity Shares bearing face value of ₹2 each for cash at a price of ₹[●] per Equity Share (including a
+share premium of ₹[●] per Equity Share) aggregating up to ₹4,000.00 million.
+Our Company, in consultation with the BRLM, has undertaken a Pre-IPO Placement, aggregating up to ₹ 990.00 million. The
+Pre-IPO Placement was made at a price of ₹ 142.00 per Equity Share (including a premium of ₹ 140.00 per Equity Share)
+decided by our Company, in consultation with the BRLM. The amount raised pursuant to the Pre-IPO Placement was reduced
+from the Fresh Issue, subject to compliance with Rule 19(2)(b) of the SCRR. The Pre-IPO Placement did not exceed 20% of
+the original size of the Fresh Issue as disclosed in the Draft Red Herring Prospectus. Our Company has appropriately intimated
+the subscribers to the Pre-IPO Placement, prior to allotment pursuant to the Pre-IPO Placement, that there is no guarantee that
+our Company will proceed with the Issue or the Issue will be successful and will result into listing of the Equity Shares on the
+Stock Exchanges. Further, relevant disclosures in relation to such intimation to the subscribers to the Pre-IPO Placement has
+been appropriately made in the relevant sections of this Red Herring Prospectus and shall be made in the relevant sections of
+the Prospectus.
+The Issue shall constitute [●]% of the post-Issue paid-up Equity Share capital of our Company. The Issue is being made through
+the Book Building Process.
+  Particulars  QIBs(1)  Non-Institutional Bidders  Retail Individual Bidders
+Number of Equity Shares Not more than [●] Equity Shares of Not less than [●] Equity Shares of Not less than [●] Equity Shares of
+available for Allotment/ face value ₹ 2 each  face value ₹ 2 each available for face value ₹ 2 each available for
+allocation(2)  allocation or Issue less allocation to allocation or Issue less allocation to
+  QIB Bidders and Retail Individual QIB Bidders and Non-Institutional
+  Bidders  Bidders
+Percentage of Issue size Not more than 50% of the Issue shall Not less than 15% of the Issue or the Not less than 35% of the Issue or
+available for Allotment/ be available for allocation to QIBs. Issue less allocation to QIBs and Issue less allocation to QIBs and
+allocation  However, 5% of the QIB Portion Retail Individual Bidders will be Non-Institutional Bidders will be
+  (excluding the Anchor Investor available for allocation, out of which: available for allocation
+  Portion) shall be available for (i) one-third of the portion
+  allocation proportionately to Mutual  available to Non-Institutional
+  Funds  only.  Mutual  Funds  Bidders shall be reserved for
+  participating in the Mutual Fund  applicants with an application
+  Portion will also be eligible for  size of more than ₹0.20 million
+  allocation in the remaining balance  and up to ₹1.00 million; and
+  QIB Portion (excluding the Anchor (ii) two-third of the portion
+  Investor Portion). The unsubscribed  available to Non-Institutional
+  portion in the Mutual Fund Portion  Bidders shall be reserved for
+  will be available for allocation to  applicants with application size
+  other QIBs  of more than ₹1.00 million
+  provided that the unsubscribed
+  portion in either of the sub-categories
+  specified above may be allocated to
+  applicants in the other sub-category
+  of Non-Institutional Bidders
+Basis of Allotment/ allocation Proportionate as follows (excluding The allotment of Specified Securities The allotment to each Retail
+if respective category is the Anchor Investor Portion):  to each Non-Institutional Bidder shall Individual Bidder shall not be less
+oversubscribed*  (a) [●] Equity Shares of face value not be less than the minimum than the minimum Bid lot, subject to
+  ₹ 2 each shall be available for application  size,  subject  to availability of Equity Shares in the
+  allocation on a proportionate availability in the Non-Institutional Retail Portion and the remaining
+  basis to Mutual Funds only; and Portion, and the remainder, if any, available Equity Shares if any, shall
+  (b) up to [●] Equity Shares of face shall be allotted on a proportionate be allotted on a proportionate basis.
+  value ₹ 2 each shall be available basis in accordance with the For details, see “Issue Procedure” on
+  for allocation on a proportionate conditions specified in the SEBI page 373.
+  basis to all QIBs, including ICDR Regulations. For details see,
+  Mutual  Funds  receiving “Issue Procedure” on page 373.
+  allocation as per (a) above.
+  Our Company, in consultation with
+  the BRLM, may allocate up to 60% of
+  the QIB Portion (of up to [●] Equity
+  Shares of face value ₹ 2 each) on a
+  discretionary basis to Anchor
+  Investors of which 40% shall be
+  reserved for domestic Mutual Funds,
+  Life Insurance Companies and
+  Pension Funds, in the following
+  manner: (i) 33.33% shall be reserved
+  for domestic Mutual Funds; and (ii)
+  6.67% shall be reserved for Life
+  Insurance Companies and Pension
+  370
+  Particulars  QIBs(1)  Non-Institutional Bidders  Retail Individual Bidders
+  Funds subject to valid Bid received
+  from domestic Mutual Funds, Life
+  Insurance Companies and Pension at
+  or above the Anchor Investor
+  Allocation Price. In the event of
+  under-subscription in the Anchor
+  Investor Portion reserved for Life
+  Insurance Companies and Pension
+  Funds, the balance Equity Shares
+  shall be available for allocation to
+  domestic Mutual Funds
+Minimum Bid  Such number of Equity Shares so that For  Non-Institutional  Bidders [●] Equity Shares of face value ₹ 2
+  the Bid Amount exceeds ₹0.20 applying under (i) one-third of the each
+  million and in multiples of [●] Equity Non-Institutional  Portion  such
+  Shares of face value ₹ 2 each  number of Equity Shares of face
+  value of ₹ 2 each in multiples of [●]
+  Equity Shares such that the Bid
+  Amount exceeds ₹0.20 million
+  For  Non-Institutional  Bidders
+  applying under (ii) two-thirds of the
+  Non-Institutional  Bidders  such
+  number of Equity Shares in multiples
+  of [●] Equity Shares of face value of
+  ₹ 2 each such that
+Maximum Bid  Such number of Equity Shares of face For  Non-Institutional  Bidders Such number of Equity Shares of face
+  value ₹ 2 each in multiples of [●] applying under (i) one-third of the value ₹ 2 each in multiples of [●]
+  Equity Shares so that the Bid does not Non-Institutional Portion (with Equity Shares so that the Bid Amount
+  exceed the size of the Issue application size of more than ₹0.20 does not exceed ₹0.20 million
+  (excluding the Anchor Investor million and up to ₹1.00 million) such
+  Portion), subject to applicable limits number of Equity Shares in multiples
+  of [●] Equity Shares of face value of
+  ₹ 2 each such that the Bid Amount
+  does not exceeds ₹1.00 million
+  For  Non-Institutional  Bidders
+  applying under (ii) two-third of the
+  Non-Institutional Portion (with
+  application size of more than ₹1.00
+  million) such number of Equity
+  Shares in multiples of [●] Equi [...truncated]

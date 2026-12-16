@@ -1,0 +1,22 @@
+{
+ "name": "Krishna Buildspace Limited",
+ "source": "rhp",
+ "analysed": "2026-12-16",
+ "verdict": "neutral",
+ "verdict_text": "Neutral - await price band",
+ "summary": "Ahmedabad-based EPC contractor (since 1995) building institutional, industrial, residential, healthcare and waste-management projects, mostly for government bodies, PSUs and PSU-linked contractors.",
+ "financials": "FY26 revenue ₹255.81 Cr (FY24 ₹172.08 Cr, CAGR 21.93%), PAT ₹25.08 Cr (FY24 ₹11.30 Cr); EBITDA margin 16.55%, D/E 0.95x, order book ₹658.48 Cr (30 Sep 2026); operating cash flow negative.",
+ "quota": "QIB up to 50% · NII at least 15% (sNII 1/3, bNII 2/3) · Retail at least 35% (RHP Offer Structure)",
+ "positives": [
+  "PAT grew from ₹11.30 Cr (FY24) to ₹25.08 Cr (FY26); debt/equity fell from 1.75x to 0.95x",
+  "Order book ₹658.48 Cr at 30 Sep 2026, book-to-bill 2.55x in FY26",
+  "RoNW 30.73% in FY26 vs 9.79%–26.96% for listed peers"
+ ],
+ "red_flags": [
+  "Top customer 55.67% and top 10 were 99.33% of H1 FY27 revenue",
+  "Operating cash flow negative in FY24, FY26 and H1 FY27; ~152 working-capital days; ₹80 Cr of fresh issue goes to working capital",
+  "Promoters hold 94.95% pre-issue and personally guarantee borrowings; price band not announced, valuation unchecked"
+ ],
+ "anchor": "Pending — anchor bidding expected before open",
+ "anchor_grade": "pending"
+}

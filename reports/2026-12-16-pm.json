@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-16",
+ "session": "PM",
+ "headline": "Svatantra & Sillverton on Day 1 — both GMPs falling (₹1 and ₹6); Veritas listed -7.4%, InCred flat; Carlsberg opens 17 Dec, GMP down to ₹90",
+ "ipos": {
+  "svatantra-microfin": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral — weak GMP",
+   "best_category": null,
+   "category_note": "Day 1 (closes 18 Dec). GMP ₹9 → ₹3 → ₹1 since 14 Dec (0.9%), falling — apply only if you'd hold. Anchors ₹631 Cr, strong. Live subscription unavailable (NSE blocked)."
+  },
+  "sillverton-industries": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral",
+   "best_category": null,
+   "category_note": "Day 1 (closes 18 Dec). GMP ₹8 → ₹8 → ₹6 (8.3%), falling. Anchors ₹127.5 Cr, average (small MFs). Live subscription unavailable (NSE blocked)."
+  },
+  "veritas-finance": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid",
+   "best_category": null,
+   "category_note": "Listed 16 Dec at ₹325, 7.4% below ₹351 issue price."
+  },
+  "incred-holdings": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid",
+   "best_category": null,
+   "category_note": "Listed 16 Dec at ₹129.80 (-0.15% vs ₹130); intraday high ₹138.20. Close not yet found."
+  },
+  "carlsberg": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral",
+   "best_category": null,
+   "category_note": "Opens 17 Dec. GMP ₹125 → ₹100 → ₹90 (21%), falling; 100% OFS, ~46x P/E. Wait for anchors."
+  },
+  "appl-containers": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid",
+   "best_category": null,
+   "category_note": "Opens 17 Dec. GMP ₹24 (2.9%) steady; ~71x P/E — thin listing upside."
+  },
+  "anjali-labtech": {
+   "verdict": "pending",
+   "verdict_text": "Analysis pending",
+   "best_category": null,
+   "category_note": "Opens 18 Dec. GMP ₹295 (55%) rising; RHP analysis pending."
+  },
+  "lalbaba-engineering": {
+   "verdict": "listing_gains",
+   "verdict_text": "Listing gains only",
+   "best_category": null,
+   "category_note": "Lists 17 Dec. GMP ₹102 (24%) rising."
+  },
+  "social-worth-technologies": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid",
+   "best_category": null,
+   "category_note": "Lists 17 Dec. GMP ₹1.5 (0.8%) falling — no listing gain."
+  },
+  "atomberg-technologies": {
+   "verdict": "listing_gains",
+   "verdict_text": "Listing gains only",
+   "best_category": null,
+   "category_note": "Allotment today; lists 18 Dec. GMP ₹57 (45%) — loss-making, sell-on-listing play."
+  },
+  "oyo": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid",
+   "best_category": null,
+   "category_note": "Allotment today; lists 18 Dec. GMP ₹0.05 (0.4%) — no upside."
+  },
+  "supreet-chemicals": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral - await price band",
+   "best_category": null,
+   "category_note": "Opens 22 Dec; price band not announced."
+  },
+  "krishna-buildspace": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral - await price band",
+   "best_category": null,
+   "category_note": "Opens 22 Dec; price band not announced. Top customer 56% of H1 FY27 revenue."
+  },
+  "transline-technologies": {
+   "verdict": "pending",
+   "verdict_text": "Analysis pending",
+   "best_category": null,
+   "category_note": "Announced; RHP not filed."
+  }
+ },
+ "notes": [
+  "NSE blocked this run (403): subscription numbers unavailable; Veritas/InCred listing prices from web search (closes not yet found). Sillverton anchors and Transline description from web.",
+  "Listed since last run: Veritas Finance listed -7.4% (GMP said ~+1%; our call: Neutral); InCred Holdings listed -0.15% (GMP said -2%; our call: Avoid)."
+ ]
+}

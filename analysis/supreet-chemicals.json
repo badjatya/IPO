@@ -1,0 +1,22 @@
+{
+ "name": "Supreet Chemicals Limited",
+ "source": "rhp",
+ "analysed": "2026-12-16",
+ "verdict": "neutral",
+ "verdict_text": "Neutral - await price band",
+ "summary": "Vapi (Gujarat) maker of specialty chemical intermediates (amines, sulphonamides, amino phenols) for textile, personal care, pharma and agro customers.",
+ "financials": "FY26 revenue ₹407.29 Cr (+12%), EBITDA ₹92.08 Cr (22.61%), PAT ₹58.22 Cr; FY25 revenue ₹362.55 Cr, PAT ₹51.92 Cr",
+ "quota": "QIB max 50% · NII min 15% (sNII 1/3, bNII 2/3) · Retail min 35%; fresh issue up to ₹400 Cr (RHP Offer Structure); employee reservation not found",
+ "positives": [
+  "Fully fresh issue: ₹272.50 Cr goes to a new plant nearly doubling capacity (6,962 to 12,985 MTPA), ₹65 Cr repays debt",
+  "EBITDA margin 16.82% (FY24) to 22.61% (FY26); ROE 21.91%, ROCE 19.63% in FY26",
+  "168 products and 264 customers in FY26; 21.65% of revenue from exports"
+ ],
+ "red_flags": [
+  "Top customer 23.49% and top 10 customers 55.53% of FY26 revenue",
+  "Operating cash flow trailed profit in FY24/FY25; receivables ₹154.26 Cr by Jun-26; Q1 FY27 profit includes ₹13.71 Cr insurance receipt",
+  "All plants in Vapi; Sep 2022 fire killed three employees; price band and valuation not yet known"
+ ],
+ "anchor": "Pending — anchor bidding expected before open",
+ "anchor_grade": "pending"
+}
