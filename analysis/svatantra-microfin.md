@@ -31,7 +31,7 @@ GNPA 2.00→2.34→1.37→1.12%. H1 FY27 PAT inflated by low credit cost (₹215
 Fresh ₹1,365 Cr: Tier I capital for onward lending (CRAR already comfortable). OFS goes to sellers.
 
 ## Anchor book
-**Pending** — check on 15 Dec 2026. Lock-in 50% for 30 days, 50% for 90 days.
+₹631 Cr raised on 15 Dec 2026 from 38 funds (5.73 crore shares at ₹110). Includes SBI MF, ICICI Prudential MF and IFC. Grade: **Strong**. Lock-in 50% for 30 days, 50% for 90 days. (Source: web; full list not seen.)
 
 ## Red flags
 - 88% unsecured MFI AUM; sector stress cycle FY25–26; write-offs ₹635 Cr in FY26 (3.53% of AUM).

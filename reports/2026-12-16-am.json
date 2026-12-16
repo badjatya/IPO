@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-16",
+ "session": "AM",
+ "headline": "Svatantra Microfin & Sillverton open today — Svatantra GMP collapsed ₹9 → ₹2 (listing-gain case gone); Veritas & InCred list today",
+ "ipos": {
+  "svatantra-microfin": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral — weak GMP",
+   "best_category": null,
+   "category_note": "Opens 16 Dec. GMP falling ₹9 → ₹3 → ₹2 since 14 Dec (1.8%) — little listing upside; apply only if you'd hold. Anchors ₹631 Cr, strong (SBI MF, ICICI Pru, IFC)."
+  },
+  "sillverton-industries": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral",
+   "best_category": null,
+   "category_note": "Opens 16 Dec. GMP ₹10 (13.9%) rising since 14 Dec; Retail likely best if subscribed lightly. Live subscription unavailable (NSE blocked). Anchor allocation not found."
+  },
+  "veritas-finance": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral",
+   "best_category": null,
+   "category_note": "Lists today 16 Dec. GMP steady ~₹3 (<1%) — no listing pop expected."
+  },
+  "incred-holdings": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid",
+   "best_category": null,
+   "category_note": "Lists today 16 Dec. GMP turned negative (₹-3, -2.3%) — expect a flat-to-weak debut."
+  },
+  "carlsberg": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral",
+   "best_category": null,
+   "category_note": "Opens 17 Dec. GMP ₹101 (24%) down from ₹125 on 14 Dec; 100% OFS, ~46x P/E. Wait for anchors."
+  },
+  "appl-containers": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid",
+   "best_category": null,
+   "category_note": "Opens 17 Dec. GMP ₹24 (2.9%) steady; ~71x P/E — thin listing upside."
+  },
+  "anjali-labtech": {
+   "verdict": "pending",
+   "verdict_text": "Analysis pending",
+   "best_category": null,
+   "category_note": "Opens 18 Dec. GMP ₹295 (55%) rising; RHP analysis pending."
+  },
+  "lalbaba-engineering": {
+   "verdict": "listing_gains",
+   "verdict_text": "Listing gains only",
+   "best_category": null,
+   "category_note": "Lists 17 Dec. GMP ₹102 (24%) rising."
+  },
+  "social-worth-technologies": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid",
+   "best_category": null,
+   "category_note": "Lists 17 Dec. GMP ₹1.5 (0.8%) falling — no listing gain."
+  },
+  "atomberg-technologies": {
+   "verdict": "listing_gains",
+   "verdict_text": "Listing gains only",
+   "best_category": null,
+   "category_note": "Allotment today; lists 18 Dec. GMP ₹57 (45%) — loss-making, sell-on-listing play."
+  },
+  "oyo": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid",
+   "best_category": null,
+   "category_note": "Allotment today; lists 18 Dec. GMP ₹0.05 (0.4%) — no upside."
+  }
+ },
+ "notes": [
+  "NSE blocked (HTTP 403): live subscription and odds are missing for open IPOs.",
+  "Listing prices from web: Mehta Hitech ₹270 (+12.5%), Milestone Gears ₹227 (+2.3%), Gujarat Victory Forging ₹152 (flat); day-1 closes not found.",
+  "Svatantra anchor book updated from web (₹631 Cr, 38 funds). Sillverton anchor allocation not found.",
+  "Veritas Finance and InCred list today; listing prices are recorded next run."
+ ]
+}
