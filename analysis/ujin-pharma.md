@@ -28,7 +28,7 @@ FY26 EPS ₹6.64 → ₹153 ≈ 23x. Peers (RHP): Deepak Nitrite 39x, Balaji Ami
 Fresh: ₹61.72 Cr + ₹21.64 Cr into associates Altra Agro-Chem / Altra Pharma-Chem (to make them subsidiaries); ₹32 Cr debt repayment; rest general corporate (≤25%). OFS goes to promoters.
 
 ## Anchor book
-**Pending** — no anchor list found. Lock-in 50% 30 days, 50% 90 days.
+₹87.9 Cr from 4 funds at ₹153 (57.45 lakh shares, 30% of issue), 16 Dec 2026. Leading Light Fund VCC ₹45 Cr, Necta Bloom VCC ₹20 Cr, Viney Growth Fund ₹17.9 Cr, Neomile India Opportunity Fund ₹5 Cr; all small AIFs. Grade: **Weak**. Lock-in 50% 30 days, 50% 90 days.
 
 ## Red flags
 - 96–100% distribution; EBITDA margin 3.3%.

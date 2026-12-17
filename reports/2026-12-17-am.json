@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-17",
+ "session": "AM",
+ "headline": "Carlsberg, APPL, Polo Towers, Ujin open today; Svatantra & Sillverton close tomorrow with falling GMPs — Lalbaba & Social Worth list today",
+ "ipos": {
+  "svatantra-microfin": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral — weak GMP",
+   "best_category": null,
+   "category_note": "Closes 18 Dec. GMP ₹9 → ₹3 → ₹1 → ₹1 since 14 Dec (0.9%), falling — apply only if you'd hold. Live subscription unavailable (NSE blocked)."
+  },
+  "sillverton-industries": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral",
+   "best_category": null,
+   "category_note": "Closes 18 Dec. GMP ₹8 → ₹8 → ₹6 → ₹6 (8.3%), falling. Live subscription unavailable (NSE blocked)."
+  },
+  "carlsberg": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral",
+   "best_category": null,
+   "category_note": "Day 1 (closes 21 Dec). Anchors ₹1,102 Cr from 98 funds, strong. GMP ₹125 → ₹100 → ₹90 → ₹90 (21%), falling; 100% OFS, ~46x P/E — apply only if you'd hold. Recheck subscription 21 Dec."
+  },
+  "appl-containers": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid",
+   "best_category": null,
+   "category_note": "Day 1 (closes 21 Dec). Anchors only ₹92 Cr from 8 small funds, weak. GMP ₹26 (3.2%) steady; ~71x P/E — thin upside."
+  },
+  "hotel-polo-towers": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral — price-dependent",
+   "best_category": null,
+   "category_note": "Day 1 (closes 21 Dec). Anchors ₹125.4 Cr from 14, average. GMP not available; ~72x P/E; 73% revenue from Northeast."
+  },
+  "ujin-pharma": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral",
+   "best_category": null,
+   "category_note": "Day 1 (closes 21 Dec). Anchors ₹87.9 Cr from 4 small AIFs, weak. GMP ₹5 (3.3%) steady — thin listing upside."
+  },
+  "lalbaba-engineering": {
+   "verdict": "listing_gains",
+   "verdict_text": "Listing gains only",
+   "best_category": null,
+   "category_note": "Lists 17 Dec. GMP ₹114 (27%) rising."
+  },
+  "social-worth-technologies": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid",
+   "best_category": null,
+   "category_note": "Lists 17 Dec. GMP ₹3 (1.7%) — little listing gain."
+  },
+  "atomberg-technologies": {
+   "verdict": "listing_gains",
+   "verdict_text": "Listing gains only",
+   "best_category": null,
+   "category_note": "Lists 18 Dec. GMP ₹49 (39%), off ₹58 peak — loss-making, sell-on-listing play."
+  },
+  "oyo": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid",
+   "best_category": null,
+   "category_note": "Lists 18 Dec. GMP ₹0.05 — no upside."
+  },
+  "anjali-labtech": {
+   "verdict": "pending",
+   "verdict_text": "Analysis pending",
+   "best_category": null,
+   "category_note": "Opens 18 Dec. GMP ₹303 (56%) rising; RHP analysis pending."
+  },
+  "sagar-defence-engineering": {
+   "verdict": "pending",
+   "verdict_text": "Analysis pending",
+   "best_category": null,
+   "category_note": "Opens 22 Dec; price band not announced. ~65% OFS."
+  }
+ },
+ "notes": [
+  "NSE blocked this run (403): subscription numbers unavailable; anchor details from web search. Lalbaba and Social Worth list today; listing prices not out yet, to be recorded next run."
+ ]
+}

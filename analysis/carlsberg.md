@@ -30,7 +30,7 @@ FY26 basic EPS ₹9.28 → ~45.8x at ₹425; diluted EPS ₹6.75 → ~63x. Peers
 100% OFS: all money goes to South Asian Breweries; company receives nothing.
 
 ## Anchor book
-**Pending** — anchor bidding expected 16 Dec 2026; no list yet. Lock-in 50% 30 days, 50% 90 days.
+₹1,102 Cr from 98 funds at ₹425 (2.59 Cr shares), allotted 16 Dec 2026. Names: Goldman Sachs, BlackRock, Morgan Stanley, ADIA, Norges (Government Pension Fund Global) and Indian MFs. Grade: **Strong**. Lock-in 50% 30 days, 50% 90 days.
 
 ## Red flags
 - Royalty to parent: contract 5%/4%/3.5% of net sales, side letter suspends to effective 1.8% from Apr 2026; ₹90 Cr in FY26. Renewal terms uncertain.

@@ -30,7 +30,7 @@ FY26 EPS ₹3.40, NAV ₹22.55. Peer P/E (RHP, 20 Nov prices): Indian Hotels 62.
 Fresh ≤₹250 Cr: Dimapur greenfield (125 rooms) ₹54.38 Cr; Lakeside expansion ₹8.50 Cr; upgrades ₹28.41 Cr; subsidiary upgrades ₹21.70 Cr; debt repayment ₹29.30 Cr + ₹12.10 Cr (subsidiary); rest acquisitions/general corporate (capped 35%). OFS money goes to promoters.
 
 ## Anchor book
-**Pending** — anchor bidding expected 16 Dec 2026; no list published yet. Lock-in 50% 30 days, 50% 90 days.
+₹125.4 Cr from 14 anchors at ₹268 (46.79 lakh shares), 16 Dec 2026. Names: ICICI Prudential MF, Baring PE India, Bengal Finance, ITI MF, Groww MF, Societe Generale, Turnaround Opportunities Fund, Cognizant Capital fund. Grade: **Average**. Lock-in 50% 30 days, 50% 90 days.
 
 ## Red flags
 - Rose Valley matter: SFIO/ED/CBI inquiries over the 2011 sale of Chocolate Hotels (₹92 Cr; company got ₹49.84 Cr); ED has frozen two company bank accounts since June 2020.

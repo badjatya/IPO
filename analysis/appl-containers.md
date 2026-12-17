@@ -30,7 +30,7 @@ Revenue -63.9% in FY26 after a single big order completed in FY25 (Customer 1 = 
 Fresh only: working capital ₹55 Cr, debt repayment ₹16 Cr, GCP balance (≤25%). No capacity expansion. OFS ₹206 Cr goes to promoters.
 
 ## Anchor book
-**Pending** — anchor bidding ~16 Dec 2026. Lock-in 50% for 30 days, 50% for 90 days.
+₹92 Cr from 8 funds at ₹819 (~11.2 lakh shares, ~30% of issue), 16 Dec 2026. Biggest: Rajasthan Global Securities ₹35 Cr; no marquee MFs/FIIs. Grade: **Weak**. Lock-in 50% 30 days, 50% 90 days.
 
 ## Red flags
 - Customer concentration: JSW Port Logistics 60.55% of Q1 revenue; top 10 = 90.39%; orders by PO.

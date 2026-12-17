@@ -1,0 +1,23 @@
+{
+ "name": "Sagar Defence Engineering Limited",
+ "source": "web",
+ "analysed": "2026-12-17",
+ "verdict": "pending",
+ "verdict_text": "Analysis pending",
+ "summary": "Maker of unmanned and autonomous maritime systems for defence, security and commercial use; order book ₹890 Cr (Sep 2026).",
+ "financials": "FY26 revenue ₹254.6 Cr (FY25 ₹103.9 Cr), PAT ₹87.9 Cr; operating cash flow negative (-₹31.7 Cr) (per web).",
+ "quota": "not found",
+ "positives": [
+  "Revenue grew ~2.5x in FY26; order book ₹890 Cr",
+  "Pre-IPO placement of ₹300 Cr at ₹97.27/share"
+ ],
+ "red_flags": [
+  "~65% of the ~₹3,410 Cr issue is OFS (₹2,212 Cr; fresh ₹1,200 Cr)",
+  "Negative operating cash flow despite profits; very young earnings base"
+ ],
+ "anchor": "Pending",
+ "anchor_grade": "pending",
+ "ai_model": "claude-sonnet-5-5",
+ "ai_prompt_version": "1",
+ "ai_written_at": "2026-12-17T03:38:25Z"
+}
