@@ -1,4 +1,4 @@
-# IPO numbers – 2026-12-18 (as of 09:07 IST)
+# IPO numbers – 2026-12-18 (as of 19:07 IST)
 
 ## Sillverton Industries — closing today
 - Dates: open 2026-12-16 · close 2026-12-18 · allotment 2026-12-21 · listing 2026-12-23
@@ -81,7 +81,7 @@
 - Dates: open 2026-12-18 · close 2026-12-22 · allotment 2026-12-28 · listing 2026-12-31
 - Price band: ₹145 (upper) · lot 103 shares · size ₹750 Cr · P/E -
 - GMP: - · anchor allocation: unknown (not on NSE yet)
-- Cached call (web, 2026-12-11): Watchlist · anchor pending · Infrastructure investment trust (InvIT) raising about ₹750 Cr; price band not announced. Not a conventional equity IPO.
+- Cached call (web, 2026-12-11): Watchlist · anchor strong · Infrastructure investment trust (InvIT), ₹750 Cr issue at ₹145 per unit (18–22 Dec). Not a conventional equity IPO.
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
 |---|---|---|---|---|---|
@@ -94,7 +94,7 @@
 - Price band: ₹539 (upper) · lot 27 shares · size ₹1100 Cr · P/E 40.25
 - GMP: - · anchor allocation: unknown (not on NSE yet)
 - GMP ₹203 → ₹270 → ₹303 → ₹303 since 14 Dec, rising
-- Cached call (web, 2026-12-11): Watchlist · anchor pending · Mainboard IPO of about ₹1,225 Cr; price band not announced; business details not yet researched.
+- Cached call (web, 2026-12-11): Watchlist · anchor strong · Surat-based lab-grown diamond maker; ₹1,100 Cr issue (₹925 Cr fresh + ₹175 Cr OFS) at ₹512–539 band (per web; RHP not analysed).
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
 |---|---|---|---|---|---|
@@ -144,7 +144,7 @@
 - Dates: open 2026-12-22 · close 2026-12-24 · allotment 2026-12-28 · listing 2026-12-30
 - Price band: ₹98 (upper) · lot 153 shares · size ₹3409.29 Cr · P/E 233.33
 - GMP: - · anchor allocation: unknown (not on NSE yet)
-- Cached call (web, 2026-12-17): Analysis pending · anchor pending · Maker of unmanned and autonomous maritime systems for defence, security and commercial use; order book ₹890 Cr (Sep 2026).
+- Cached call (rhp, 2026-12-18): Neutral · anchor pending · Maker of unmanned and autonomous maritime, aerial and land systems for defence; order book ₹890 Cr (Sep 2026); ~85% of revenue from Government of India.
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
 |---|---|---|---|---|---|
@@ -164,8 +164,8 @@
 | Small HNI (sNII) | 14 lot (1470 sh) | ₹2.09 L | n/a | - | - |
 | Big HNI (bNII) | 68 lot (7140 sh) | ₹10.14 L | n/a | - | - |
 
-## Transline Technologies — announced
-- Dates: open ? · close ? · allotment ? · listing ?
+## Transline Technologies — upcoming
+- Dates: open 2026-12-28 · close 2026-12-30 · allotment 2026-12-31 · listing 2027-01-04
 - Price band: not announced · lot ? shares · size - · P/E -
 - GMP: - · anchor allocation: unknown (not on NSE yet)
 - GMP ₹7 → ₹7 since 16 Dec, steady

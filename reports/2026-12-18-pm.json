@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-18",
+ "session": "PM",
+ "headline": "Atomberg listed +31% (GMP said +39%) and closed ~+40%; Svatantra/Sillverton closed with weak GMPs — no Apply call. NSE blocked, no live subscription",
+ "ipos": {
+  "svatantra-microfin": {"verdict": "avoid", "verdict_text": "Avoid", "best_category": null,
+   "category_note": "Closed today. GMP ₹9 → ₹3 → ₹1 → ₹1, falling — no listing gain. Per web, ~1.7–1.9x overall at close with retail only ~0.65x (unconfirmed)."},
+  "sillverton-industries": {"verdict": "neutral", "verdict_text": "Neutral", "best_category": null,
+   "category_note": "Closed today. GMP ₹8 → ₹8 → ₹6 → ₹6, falling — only worth it if you'd hold. Final subscription unavailable (NSE blocked)."},
+  "carlsberg": {"verdict": "neutral", "verdict_text": "Neutral", "best_category": null,
+   "category_note": "Closes 21 Dec. GMP ₹125 → ₹100 → ₹90 → ₹90, falling; 100% OFS, ~46x P/E — apply only if you'd hold. Recheck subscription on 21 Dec."},
+  "hotel-polo-towers": {"best_category": null, "category_note": "Closes 21 Dec. GMP not available; ~72x P/E. Recheck on 21 Dec."},
+  "ujin-pharma": {"best_category": null, "category_note": "Closes 21 Dec. GMP ₹5 steady — thin upside; weak anchors."},
+  "appl-containers": {"best_category": null, "category_note": "Closes 21 Dec. GMP ₹26 steady; ~71x P/E, weak anchors — thin upside."},
+  "ndr-invit-trust-invit": {"verdict": "neutral", "verdict_text": "Neutral — income play", "best_category": null,
+   "category_note": "Day 1 (closes 22 Dec). InvIT: returns come from distributions, not listing gains."},
+  "anjali-labtech": {"verdict": "pending", "verdict_text": "Analysis pending", "best_category": null,
+   "category_note": "Day 1 (closes 22 Dec). GMP ₹203 → ₹303, rising; RHP not yet analysed (NSE blocked) — ~40x P/E."},
+  "atomberg-technologies": {"verdict": "listing_gains", "verdict_text": "Listing gains only", "best_category": null,
+   "category_note": "Listed 18 Dec at ₹166 (+30.7%), closed ~₹178 (~+40%) per web (sources differ ₹176–178)."},
+  "oyo": {"verdict": "avoid", "verdict_text": "Avoid", "best_category": null,
+   "category_note": "Listed 18 Dec at ₹13.50 (+3.8%), closed ~₹14.47 (+11%) per web (close unconfirmed)."}
+ },
+ "notes": [
+  "NSE blocked by network proxy (403): no live subscription, odds, RHP links. Listing prices and Svatantra subscription from web search (secondary, conflicting sources).",
+  "Anjali Labtech RHP analysis could not be done this run (no RHP URL without NSE); retry when NSE is reachable."
+ ]
+}
