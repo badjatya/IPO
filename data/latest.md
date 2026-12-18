@@ -1,6 +1,6 @@
-# IPO numbers – 2026-12-17 (as of 19:07 IST)
+# IPO numbers – 2026-12-18 (as of 09:07 IST)
 
-## Sillverton Industries — open
+## Sillverton Industries — closing today
 - Dates: open 2026-12-16 · close 2026-12-18 · allotment 2026-12-21 · listing 2026-12-23
 - Price band: ₹72 (upper) · lot 208 shares · size ₹425 Cr · P/E 17.39
 - GMP: - · anchor allocation: unknown (not on NSE yet)
@@ -13,7 +13,7 @@
 | Small HNI (sNII) | 14 lot (2912 sh) | ₹2.10 L | n/a | - | - |
 | Big HNI (bNII) | 67 lot (13936 sh) | ₹10.03 L | n/a | - | - |
 
-## Svatantra Microfin — open
+## Svatantra Microfin — closing today
 - Dates: open 2026-12-16 · close 2026-12-18 · allotment 2026-12-21 · listing 2026-12-23
 - Price band: ₹110 (upper) · lot 136 shares · size ₹2115 Cr · P/E 13.6
 - GMP: - · anchor allocation: unknown (not on NSE yet)
@@ -53,7 +53,7 @@
 
 ## Ujin Pharma — open
 - Dates: open 2026-12-17 · close 2026-12-21 · allotment 2026-12-22 · listing 2026-12-24
-- Price band: ₹153 (upper) · lot 90 shares · size ₹293.02 Cr · P/E 18.64
+- Price band: ₹153 (upper) · lot 90 shares · size ₹293.02 Cr · P/E 21.92
 - GMP: - · anchor allocation: unknown (not on NSE yet)
 - GMP ₹5 → ₹5 → ₹5 → ₹5 since 14 Dec, steady
 - Cached call (rhp, 2026-12-15): Neutral · anchor weak · Mumbai chemical distributor (solvents, acids, specialty and pharma raw materials) with a small recycling subsidiary; FY26 revenue ₹2,194 Cr, PAT ₹45 Cr.
@@ -77,33 +77,7 @@
 | Small HNI (sNII) | 14 lot (252 sh) | ₹2.06 L | n/a | - | - |
 | Big HNI (bNII) | 68 lot (1224 sh) | ₹10.02 L | n/a | - | - |
 
-## Lalbaba Engineering — listing today
-- Dates: open 2026-12-10 · close 2026-12-14 · allotment 2026-12-15 · listing 2026-12-17
-- Price band: ₹422 (upper) · lot 35 shares · size ₹967 Cr · P/E 60.55
-- GMP: - · anchor allocation: unknown (not on NSE yet)
-- GMP ₹72 → … → ₹90 → ₹108 → ₹114 since 10 Dec, rising
-- Cached call (web, 2026-12-07): Watchlist · anchor strong · Maker of seamless steel tubes, precision forgings and rail systems with three plants in West Bengal; DRHP size ~₹1,000 Cr (₹630 Cr fresh, mainly debt repayment, plus OFS), FY25 revenue ₹771.6 Cr and PAT ₹42.4 Cr (per web).
-
-| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
-|---|---|---|---|---|---|
-| Retail | 1 lot (35 sh) | ₹14,770 | n/a | - | - |
-| Small HNI (sNII) | 14 lot (490 sh) | ₹2.07 L | n/a | - | - |
-| Big HNI (bNII) | 68 lot (2380 sh) | ₹10.04 L | n/a | - | - |
-
-## Social Worth Technologies — listing today
-- Dates: open 2026-12-10 · close 2026-12-14 · allotment 2026-12-15 · listing 2026-12-17
-- Price band: ₹179 (upper) · lot 83 shares · size ₹1418.39 Cr · P/E 23.49
-- GMP: - · anchor allocation: unknown (not on NSE yet)
-- GMP ₹2 → … → ₹2.25 → ₹2 → ₹3 since 10 Dec, steady
-- Cached call (rhp, 2026-12-08): Listing gains only · anchor average · Fibe, a digital consumer lender (76% personal loans, 24% embedded purpose-driven finance), raises ~₹1,418 Cr (₹750 Cr fresh + ~₹668 Cr OFS) at ~2.3x book.
-
-| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
-|---|---|---|---|---|---|
-| Retail | 1 lot (83 sh) | ₹14,857 | n/a | - | - |
-| Small HNI (sNII) | 14 lot (1162 sh) | ₹2.08 L | n/a | - | - |
-| Big HNI (bNII) | 68 lot (5644 sh) | ₹10.10 L | n/a | - | - |
-
-## NDR InvIT Trust InvIT — upcoming
+## NDR InvIT Trust InvIT — open
 - Dates: open 2026-12-18 · close 2026-12-22 · allotment 2026-12-28 · listing 2026-12-31
 - Price band: ₹145 (upper) · lot 103 shares · size ₹750 Cr · P/E -
 - GMP: - · anchor allocation: unknown (not on NSE yet)
@@ -115,7 +89,7 @@
 | Small HNI (sNII) | 14 lot (1442 sh) | ₹2.09 L | n/a | - | - |
 | Big HNI (bNII) | 67 lot (6901 sh) | ₹10.01 L | n/a | - | - |
 
-## Anjali Labtech — upcoming
+## Anjali Labtech — open
 - Dates: open 2026-12-18 · close 2026-12-22 · allotment 2026-12-23 · listing 2026-12-28
 - Price band: ₹539 (upper) · lot 27 shares · size ₹1100 Cr · P/E 40.25
 - GMP: - · anchor allocation: unknown (not on NSE yet)
@@ -127,6 +101,32 @@
 | Retail | 1 lot (27 sh) | ₹14,553 | n/a | - | - |
 | Small HNI (sNII) | 14 lot (378 sh) | ₹2.04 L | n/a | - | - |
 | Big HNI (bNII) | 69 lot (1863 sh) | ₹10.04 L | n/a | - | - |
+
+## Atomberg Technologies — listing today
+- Dates: open 2026-12-11 · close 2026-12-15 · allotment 2026-12-16 · listing 2026-12-18
+- Price band: ₹127 (upper) · lot 118 shares · size ₹1329.36 Cr · P/E -43.94
+- GMP: - · anchor allocation: unknown (not on NSE yet)
+- GMP ₹36 → … → ₹47 → ₹47 → ₹49 since 10 Dec, falling (peak ₹58)
+- Cached call (rhp, 2026-12-07): Neutral (price band awaited) · anchor strong · IIT-Bombay-born BLDC fan and appliance maker (₹1,294 Cr FY26 revenue), still loss-making; ₹425 Cr fresh issue plus a 7.12 crore-share OFS by PE/VC holders.
+
+| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
+|---|---|---|---|---|---|
+| Retail | 1 lot (118 sh) | ₹14,986 | n/a | - | - |
+| Small HNI (sNII) | 14 lot (1652 sh) | ₹2.10 L | n/a | - | - |
+| Big HNI (bNII) | 67 lot (7906 sh) | ₹10.04 L | n/a | - | - |
+
+## OYO — listing today
+- Dates: open 2026-12-11 · close 2026-12-15 · allotment 2026-12-16 · listing 2026-12-18
+- Price band: ₹13 (upper) · lot 1153 shares · size ₹3350 Cr · P/E 19.7
+- GMP: - · anchor allocation: unknown (not on NSE yet)
+- GMP ₹0.35 → … → ₹0.25 → ₹0.05 → ₹0.05 since 9 Dec, falling (peak ₹0.7)
+- Cached call (web, 2026-12-07): Analysis pending · anchor strong · Parent of the OYO hotel and homes chain (rebranded from Oravel Stays in Sept 2025); ₹3,350 Cr 100% fresh issue, band ₹12–13, ~₹22,957 Cr market cap at the upper band (per web).
+
+| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
+|---|---|---|---|---|---|
+| Retail | 1 lot (1153 sh) | ₹14,989 | n/a | - | - |
+| Small HNI (sNII) | 14 lot (16142 sh) | ₹2.10 L | n/a | - | - |
+| Big HNI (bNII) | 67 lot (77251 sh) | ₹10.04 L | n/a | - | - |
 
 ## Krishna Buildspace — upcoming
 - Dates: open 2026-12-22 · close 2026-12-24 · allotment 2026-12-28 · listing 2026-12-30
@@ -163,32 +163,6 @@
 | Retail | 1 lot (105 sh) | ₹14,910 | n/a | - | - |
 | Small HNI (sNII) | 14 lot (1470 sh) | ₹2.09 L | n/a | - | - |
 | Big HNI (bNII) | 68 lot (7140 sh) | ₹10.14 L | n/a | - | - |
-
-## Atomberg Technologies — awaiting listing
-- Dates: open 2026-12-11 · close 2026-12-15 · allotment 2026-12-16 · listing 2026-12-18
-- Price band: ₹127 (upper) · lot 118 shares · size ₹1329.36 Cr · P/E -43.94
-- GMP: - · anchor allocation: unknown (not on NSE yet)
-- GMP ₹36 → … → ₹47 → ₹47 → ₹49 since 10 Dec, falling (peak ₹58)
-- Cached call (rhp, 2026-12-07): Neutral (price band awaited) · anchor strong · IIT-Bombay-born BLDC fan and appliance maker (₹1,294 Cr FY26 revenue), still loss-making; ₹425 Cr fresh issue plus a 7.12 crore-share OFS by PE/VC holders.
-
-| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
-|---|---|---|---|---|---|
-| Retail | 1 lot (118 sh) | ₹14,986 | n/a | - | - |
-| Small HNI (sNII) | 14 lot (1652 sh) | ₹2.10 L | n/a | - | - |
-| Big HNI (bNII) | 67 lot (7906 sh) | ₹10.04 L | n/a | - | - |
-
-## OYO — awaiting listing
-- Dates: open 2026-12-11 · close 2026-12-15 · allotment 2026-12-16 · listing 2026-12-18
-- Price band: ₹13 (upper) · lot 1153 shares · size ₹3350 Cr · P/E 19.7
-- GMP: - · anchor allocation: unknown (not on NSE yet)
-- GMP ₹0.35 → … → ₹0.25 → ₹0.05 → ₹0.05 since 9 Dec, falling (peak ₹0.7)
-- Cached call (web, 2026-12-07): Analysis pending · anchor strong · Parent of the OYO hotel and homes chain (rebranded from Oravel Stays in Sept 2025); ₹3,350 Cr 100% fresh issue, band ₹12–13, ~₹22,957 Cr market cap at the upper band (per web).
-
-| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
-|---|---|---|---|---|---|
-| Retail | 1 lot (1153 sh) | ₹14,989 | n/a | - | - |
-| Small HNI (sNII) | 14 lot (16142 sh) | ₹2.10 L | n/a | - | - |
-| Big HNI (bNII) | 67 lot (77251 sh) | ₹10.04 L | n/a | - | - |
 
 ## Transline Technologies — announced
 - Dates: open ? · close ? · allotment ? · listing ?

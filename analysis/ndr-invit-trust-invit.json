@@ -4,16 +4,16 @@
  "analysed": "2026-12-11",
  "verdict": "pending",
  "verdict_text": "Watchlist",
- "summary": "Infrastructure investment trust (InvIT) raising about ₹750 Cr; price band not announced. Not a conventional equity IPO.",
+ "summary": "Infrastructure investment trust (InvIT), ₹750 Cr issue at ₹145 per unit (18–22 Dec). Not a conventional equity IPO.",
  "financials": "Not found",
  "quota": "Not yet analysed from the RHP.",
  "positives": [],
  "red_flags": [
   "InvIT: returns come from distributions, not listing gains"
  ],
- "anchor": "Pending — anchor bidding not yet held",
- "anchor_grade": "pending",
+ "anchor": "₹337.5 Cr from 15 anchors at ₹145 (17 Dec), led by Kotak MF ₹65 Cr; Sundaram, WhiteOak, DSP, HDFC MFs, Axis REIT, insurers (per web)",
+ "anchor_grade": "strong",
  "ai_model": "claude-sonnet-5-5",
  "ai_prompt_version": "1",
- "ai_written_at": "2026-12-11T14:00:00Z"
+ "ai_written_at": "2026-12-18T03:50:00Z"
 }

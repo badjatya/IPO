@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-18",
+ "session": "AM",
+ "headline": "Svatantra & Sillverton close today with GMPs fading (₹1 / ₹6) — no Apply call; NSE blocked, no live subscription",
+ "ipos": {
+  "svatantra-microfin": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid",
+   "best_category": null,
+   "category_note": "Closes today. GMP ₹9 → ₹3 → ₹1 → ₹1 since 14 Dec, falling — essentially no listing gain. Live subscription unavailable (NSE blocked)."
+  },
+  "sillverton-industries": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral",
+   "best_category": null,
+   "category_note": "Closes today. GMP ₹8 → ₹8 → ₹6 → ₹6 (8%), falling — apply only if you'd hold. Live subscription unavailable (NSE blocked)."
+  },
+  "carlsberg": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral",
+   "best_category": null,
+   "category_note": "Day 2 (closes 21 Dec). GMP ₹125 → ₹100 → ₹90 → ₹90, falling; 100% OFS, ~46x P/E — apply only if you'd hold."
+  },
+  "hotel-polo-towers": {
+   "best_category": null,
+   "category_note": "Day 2 (closes 21 Dec). GMP not available; ~72x P/E."
+  },
+  "ujin-pharma": {
+   "best_category": null,
+   "category_note": "Day 2 (closes 21 Dec). GMP ₹5 steady — thin listing upside; weak anchors."
+  },
+  "appl-containers": {
+   "best_category": null,
+   "category_note": "Day 2 (closes 21 Dec). GMP ₹26 steady; ~71x P/E, weak anchors — thin upside."
+  },
+  "ndr-invit-trust-invit": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral — income play",
+   "best_category": null,
+   "category_note": "Opens 18 Dec, closes 22 Dec. InvIT at ₹145: returns come from distributions, not listing gains. Anchors ₹337.5 Cr from 15 (Kotak MF ₹65 Cr), per web."
+  },
+  "anjali-labtech": {
+   "verdict": "pending",
+   "verdict_text": "Analysis pending",
+   "best_category": null,
+   "category_note": "Opens 18 Dec, closes 22 Dec. GMP ₹203 → ₹303, rising (56%); anchors ₹330 Cr from 35 incl. Goldman, ADIA, Blackstone (per web). RHP not yet analysed — high P/E (~40x)."
+  },
+  "sagar-defence-engineering": {
+   "best_category": null,
+   "category_note": "Opens 22 Dec. ~200x diluted FY26 EPS, 65% OFS, negative operating cash flow; GMP not available. Recheck after 21 Dec anchors."
+  },
+  "lalbaba-engineering": {
+   "verdict": "listing_gains",
+   "verdict_text": "Listing gains only",
+   "best_category": null,
+   "category_note": "Listed 17 Dec at ₹530.05 (+25.6%), closed ₹539.75 (+27.9%) per web."
+  },
+  "social-worth-technologies": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid",
+   "best_category": null,
+   "category_note": "Listed 17 Dec at ₹177.95 (-0.6% vs ₹179); close not found."
+  },
+  "atomberg-technologies": {
+   "verdict": "listing_gains",
+   "verdict_text": "Listing gains only",
+   "best_category": null,
+   "category_note": "Lists today. GMP ₹49 (39%), off ₹58 peak — loss-making, sell-on-listing play."
+  },
+  "oyo": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid",
+   "best_category": null,
+   "category_note": "Lists today. GMP ₹0.05 — no upside."
+  }
+ },
+ "notes": [
+  "NSE blocked by network proxy: no live subscription, odds or listing prices from NSE. Lalbaba/Social Worth listing prices, NDR/Anjali anchors from web search (secondary sources).",
+  "Sagar Defence analysed from RHP; price band/lot not in RHP. Atomberg and OYO listing prices not yet recorded; retry next run."
+ ]
+}
