@@ -1,129 +1,7 @@
 {
- "generated_at": "2026-12-21T09:07+05:30",
+ "generated_at": "2026-12-21T19:07+05:30",
  "date": "2026-12-21",
  "ipos": [
-  {
-   "key": "carlsberg",
-   "name": "Carlsberg India",
-   "open": "2026-12-17",
-   "close": "2026-12-21",
-   "allotment": "2026-12-22",
-   "listing": "2026-12-24",
-   "price": 425.0,
-   "lot": 35,
-   "size_cr": 3672.8,
-   "gmp": null,
-   "gmp_pct": 20.71,
-   "gmp_low": null,
-   "gmp_high": null,
-   "pe": 45.8,
-   "gmp_updated": "21-Dec 8:02",
-   "url": "https://www.investorgain.com/gmp/carlsberg-india-ipo/2343/",
-   "nse": null,
-   "rhp_url": null,
-   "rhp_source": null,
-   "phase": "closing_today",
-   "price_high": 425.0,
-   "subscription": null,
-   "anchor_done": null,
-   "categories": [
-    {
-     "category": "retail",
-     "label": "Retail",
-     "min_lots": 1,
-     "min_shares": 35,
-     "min_amount": 14875,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": null,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    },
-    {
-     "category": "snii",
-     "label": "Small HNI (sNII)",
-     "min_lots": 14,
-     "min_shares": 490,
-     "min_amount": 208250,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": null,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    },
-    {
-     "category": "bnii",
-     "label": "Big HNI (bNII)",
-     "min_lots": 68,
-     "min_shares": 2380,
-     "min_amount": 1011500,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": null,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    }
-   ],
-   "best_category": null,
-   "analysis_file": "analysis/carlsberg.md",
-   "needs_analysis": false,
-   "card_file": "analysis/carlsberg.json",
-   "needs_card": false,
-   "card": {
-    "name": "Carlsberg India Limited",
-    "verdict": "neutral",
-    "verdict_text": "Neutral",
-    "summary": "Pure-play beer maker (Carlsberg, Tuborg, 1664 Blanc) with 7 owned breweries and 8 co-manufacturers across 21 markets; 100% offer for sale by the Danish parent's Singapore arm.",
-    "financials": "FY26 net revenue ₹3,892 Cr (+13%), PAT ₹535 Cr (+22%), EBITDA margin 20.9%; no borrowings, ~₹1,766 Cr cash (Sep 2026).",
-    "quota": "QIB ≤50% · NII ≥15% (sNII 1/3, bNII 2/3) · Retail ≥35%",
-    "positives": [
-     "Net revenue CAGR 14.6% (FY24–26) vs industry 9.5%; adjusted ROCE ~62%",
-     "Debt-free with ~₹1,766 Cr cash; premium mix rising to 27.6%",
-     "Listed beer/spirits peers trade at 60–104x P/E"
-    ],
-    "red_flags": [
-     "100% OFS by foreign parent — nothing to the company; ₹628 Cr dividend taken in FY26",
-     "Royalty to parent suspended at 1.8% vs contract up to 5%; H1 FY27 EBITDA margin fell to 18.2% from 22.1%",
-     "Some corporate records untraceable; no beer sales in one of its 21 markets"
-    ],
-    "anchor": "₹1,102 Cr from 98 funds at ₹425 (2.59 Cr shares), allotted 16 Dec 2026. Names: Goldman Sachs, BlackRock, Morgan Stanley, ADIA, Norges (Government Pension Fund Global) and Indian MFs.",
-    "anchor_grade": "strong",
-    "source": "rhp",
-    "analysed": "2026-12-15",
-    "ai_model": "claude-sonnet-5-5",
-    "ai_prompt_version": "1",
-    "ai_written_at": "2026-12-15T14:20:00Z"
-   },
-   "needs_anchor_update": false,
-   "trend": {
-    "gmp": {
-     "points": [
-      {
-       "date": "2026-12-14",
-       "gmp": 125.0
-      },
-      {
-       "date": "2026-12-15",
-       "gmp": 100.0
-      },
-      {
-       "date": "2026-12-16",
-       "gmp": 90.0
-      },
-      {
-       "date": "2026-12-17",
-       "gmp": 90.0
-      }
-     ],
-     "direction": "down",
-     "text": "GMP ₹125 → ₹100 → ₹90 → ₹90 since 14 Dec, falling"
-    },
-    "subscription": null
-   }
-  },
   {
    "key": "hotel-polo-towers",
    "name": "Hotel Polo Towers",
@@ -139,7 +17,7 @@
    "gmp_low": null,
    "gmp_high": null,
    "pe": 71.66,
-   "gmp_updated": "21-Dec 8:00",
+   "gmp_updated": "21-Dec 18:01",
    "url": "https://www.investorgain.com/gmp/hotel-polo-towers-ipo/1918/",
    "nse": null,
    "rhp_url": null,
@@ -226,128 +104,6 @@
    }
   },
   {
-   "key": "ujin-pharma",
-   "name": "Ujin Pharma",
-   "open": "2026-12-17",
-   "close": "2026-12-21",
-   "allotment": "2026-12-22",
-   "listing": "2026-12-24",
-   "price": 153.0,
-   "lot": 90,
-   "size_cr": 293.02,
-   "gmp": null,
-   "gmp_pct": 3.92,
-   "gmp_low": null,
-   "gmp_high": null,
-   "pe": 21.92,
-   "gmp_updated": "21-Dec 8:02",
-   "url": "https://www.investorgain.com/gmp/ujin-pharma-ipo/2308/",
-   "nse": null,
-   "rhp_url": null,
-   "rhp_source": null,
-   "phase": "closing_today",
-   "price_high": 153.0,
-   "subscription": null,
-   "anchor_done": null,
-   "categories": [
-    {
-     "category": "retail",
-     "label": "Retail",
-     "min_lots": 1,
-     "min_shares": 90,
-     "min_amount": 13770,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": null,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    },
-    {
-     "category": "snii",
-     "label": "Small HNI (sNII)",
-     "min_lots": 15,
-     "min_shares": 1350,
-     "min_amount": 206550,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": null,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    },
-    {
-     "category": "bnii",
-     "label": "Big HNI (bNII)",
-     "min_lots": 73,
-     "min_shares": 6570,
-     "min_amount": 1005210,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": null,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    }
-   ],
-   "best_category": null,
-   "analysis_file": "analysis/ujin-pharma.md",
-   "needs_analysis": false,
-   "card_file": "analysis/ujin-pharma.json",
-   "needs_card": false,
-   "card": {
-    "name": "Ujin Pharma Limited",
-    "verdict": "neutral",
-    "verdict_text": "Neutral",
-    "summary": "Mumbai chemical distributor (solvents, acids, specialty and pharma raw materials) with a small recycling subsidiary; FY26 revenue ₹2,194 Cr, PAT ₹45 Cr.",
-    "financials": "Revenue ₹1,491 / 1,629 / 2,194 Cr (FY24/25/26); PAT ₹16.0 / 14.3 / 45.2 Cr; FY26 EBITDA margin 3.3%, RoNW 29%.",
-    "quota": "QIB ≤50% · NII ≥15% (sNII 1/3, bNII 2/3) · Retail ≥35%",
-    "positives": [
-     "Revenue +47% FY24–FY26; PAT roughly tripled in FY26",
-     "3,116 customers, 100+ products, 22-state reach",
-     "Promoters keep ~70%+ after the offer; no full exit"
-    ],
-    "red_flags": [
-     "96–100% of sales from distribution at a 3.3% EBITDA margin",
-     "₹83 Cr of fresh proceeds to associate companies vs ₹32 Cr debt repayment; FY26 finance cost ₹32 Cr",
-     "OFS ~38% of offer; promoters sold shares at ₹116 in May 2026"
-    ],
-    "anchor": "₹87.9 Cr from 4 funds at ₹153 (57.45 lakh shares, 30% of issue), 16 Dec 2026. Leading Light Fund VCC ₹45 Cr, Necta Bloom VCC ₹20 Cr, Viney Growth Fund ₹17.9 Cr, Neomile India Opportunity Fund ₹5 Cr; all small AIFs.",
-    "anchor_grade": "weak",
-    "source": "rhp",
-    "analysed": "2026-12-15",
-    "ai_model": "claude-sonnet-5-5",
-    "ai_prompt_version": "1",
-    "ai_written_at": "2026-12-15T14:10:00Z"
-   },
-   "needs_anchor_update": false,
-   "trend": {
-    "gmp": {
-     "points": [
-      {
-       "date": "2026-12-14",
-       "gmp": 5.0
-      },
-      {
-       "date": "2026-12-15",
-       "gmp": 5.0
-      },
-      {
-       "date": "2026-12-16",
-       "gmp": 5.0
-      },
-      {
-       "date": "2026-12-17",
-       "gmp": 5.0
-      }
-     ],
-     "direction": "flat",
-     "text": "GMP ₹5 → ₹5 → ₹5 → ₹5 since 14 Dec, steady"
-    },
-    "subscription": null
-   }
-  },
-  {
    "key": "appl-containers",
    "name": "Appl Containers",
    "open": "2026-12-17",
@@ -358,11 +114,11 @@
    "lot": 18,
    "size_cr": 306.72,
    "gmp": null,
-   "gmp_pct": 3.66,
+   "gmp_pct": 3.05,
    "gmp_low": null,
    "gmp_high": null,
    "pe": 71.47,
-   "gmp_updated": "21-Dec 8:02",
+   "gmp_updated": "21-Dec 18:02",
    "url": "https://www.investorgain.com/gmp/appl-containers-ipo/1913/",
    "nse": null,
    "rhp_url": null,
@@ -470,6 +226,250 @@
    }
   },
   {
+   "key": "carlsberg",
+   "name": "Carlsberg India",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "allotment": "2026-12-22",
+   "listing": "2026-12-24",
+   "price": 425.0,
+   "lot": 35,
+   "size_cr": 3672.8,
+   "gmp": null,
+   "gmp_pct": 24.24,
+   "gmp_low": null,
+   "gmp_high": null,
+   "pe": 45.8,
+   "gmp_updated": "21-Dec 18:02",
+   "url": "https://www.investorgain.com/gmp/carlsberg-india-ipo/2343/",
+   "nse": null,
+   "rhp_url": null,
+   "rhp_source": null,
+   "phase": "closing_today",
+   "price_high": 425.0,
+   "subscription": null,
+   "anchor_done": null,
+   "categories": [
+    {
+     "category": "retail",
+     "label": "Retail",
+     "min_lots": 1,
+     "min_shares": 35,
+     "min_amount": 14875,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": null,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "snii",
+     "label": "Small HNI (sNII)",
+     "min_lots": 14,
+     "min_shares": 490,
+     "min_amount": 208250,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": null,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "bnii",
+     "label": "Big HNI (bNII)",
+     "min_lots": 68,
+     "min_shares": 2380,
+     "min_amount": 1011500,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": null,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    }
+   ],
+   "best_category": null,
+   "analysis_file": "analysis/carlsberg.md",
+   "needs_analysis": false,
+   "card_file": "analysis/carlsberg.json",
+   "needs_card": false,
+   "card": {
+    "name": "Carlsberg India Limited",
+    "verdict": "neutral",
+    "verdict_text": "Neutral",
+    "summary": "Pure-play beer maker (Carlsberg, Tuborg, 1664 Blanc) with 7 owned breweries and 8 co-manufacturers across 21 markets; 100% offer for sale by the Danish parent's Singapore arm.",
+    "financials": "FY26 net revenue ₹3,892 Cr (+13%), PAT ₹535 Cr (+22%), EBITDA margin 20.9%; no borrowings, ~₹1,766 Cr cash (Sep 2026).",
+    "quota": "QIB ≤50% · NII ≥15% (sNII 1/3, bNII 2/3) · Retail ≥35%",
+    "positives": [
+     "Net revenue CAGR 14.6% (FY24–26) vs industry 9.5%; adjusted ROCE ~62%",
+     "Debt-free with ~₹1,766 Cr cash; premium mix rising to 27.6%",
+     "Listed beer/spirits peers trade at 60–104x P/E"
+    ],
+    "red_flags": [
+     "100% OFS by foreign parent — nothing to the company; ₹628 Cr dividend taken in FY26",
+     "Royalty to parent suspended at 1.8% vs contract up to 5%; H1 FY27 EBITDA margin fell to 18.2% from 22.1%",
+     "Some corporate records untraceable; no beer sales in one of its 21 markets"
+    ],
+    "anchor": "₹1,102 Cr from 98 funds at ₹425 (2.59 Cr shares), allotted 16 Dec 2026. Names: Goldman Sachs, BlackRock, Morgan Stanley, ADIA, Norges (Government Pension Fund Global) and Indian MFs.",
+    "anchor_grade": "strong",
+    "source": "rhp",
+    "analysed": "2026-12-15",
+    "ai_model": "claude-sonnet-5-5",
+    "ai_prompt_version": "1",
+    "ai_written_at": "2026-12-15T14:20:00Z"
+   },
+   "needs_anchor_update": false,
+   "trend": {
+    "gmp": {
+     "points": [
+      {
+       "date": "2026-12-14",
+       "gmp": 125.0
+      },
+      {
+       "date": "2026-12-15",
+       "gmp": 100.0
+      },
+      {
+       "date": "2026-12-16",
+       "gmp": 90.0
+      },
+      {
+       "date": "2026-12-17",
+       "gmp": 90.0
+      }
+     ],
+     "direction": "down",
+     "text": "GMP ₹125 → ₹100 → ₹90 → ₹90 since 14 Dec, falling"
+    },
+    "subscription": null
+   }
+  },
+  {
+   "key": "ujin-pharma",
+   "name": "Ujin Pharma",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "allotment": "2026-12-22",
+   "listing": "2026-12-24",
+   "price": 153.0,
+   "lot": 90,
+   "size_cr": 293.02,
+   "gmp": null,
+   "gmp_pct": 4.58,
+   "gmp_low": null,
+   "gmp_high": null,
+   "pe": 21.92,
+   "gmp_updated": "21-Dec 18:02",
+   "url": "https://www.investorgain.com/gmp/ujin-pharma-ipo/2308/",
+   "nse": null,
+   "rhp_url": null,
+   "rhp_source": null,
+   "phase": "closing_today",
+   "price_high": 153.0,
+   "subscription": null,
+   "anchor_done": null,
+   "categories": [
+    {
+     "category": "retail",
+     "label": "Retail",
+     "min_lots": 1,
+     "min_shares": 90,
+     "min_amount": 13770,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": null,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "snii",
+     "label": "Small HNI (sNII)",
+     "min_lots": 15,
+     "min_shares": 1350,
+     "min_amount": 206550,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": null,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "bnii",
+     "label": "Big HNI (bNII)",
+     "min_lots": 73,
+     "min_shares": 6570,
+     "min_amount": 1005210,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": null,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    }
+   ],
+   "best_category": null,
+   "analysis_file": "analysis/ujin-pharma.md",
+   "needs_analysis": false,
+   "card_file": "analysis/ujin-pharma.json",
+   "needs_card": false,
+   "card": {
+    "name": "Ujin Pharma Limited",
+    "verdict": "neutral",
+    "verdict_text": "Neutral",
+    "summary": "Mumbai chemical distributor (solvents, acids, specialty and pharma raw materials) with a small recycling subsidiary; FY26 revenue ₹2,194 Cr, PAT ₹45 Cr.",
+    "financials": "Revenue ₹1,491 / 1,629 / 2,194 Cr (FY24/25/26); PAT ₹16.0 / 14.3 / 45.2 Cr; FY26 EBITDA margin 3.3%, RoNW 29%.",
+    "quota": "QIB ≤50% · NII ≥15% (sNII 1/3, bNII 2/3) · Retail ≥35%",
+    "positives": [
+     "Revenue +47% FY24–FY26; PAT roughly tripled in FY26",
+     "3,116 customers, 100+ products, 22-state reach",
+     "Promoters keep ~70%+ after the offer; no full exit"
+    ],
+    "red_flags": [
+     "96–100% of sales from distribution at a 3.3% EBITDA margin",
+     "₹83 Cr of fresh proceeds to associate companies vs ₹32 Cr debt repayment; FY26 finance cost ₹32 Cr",
+     "OFS ~38% of offer; promoters sold shares at ₹116 in May 2026"
+    ],
+    "anchor": "₹87.9 Cr from 4 funds at ₹153 (57.45 lakh shares, 30% of issue), 16 Dec 2026. Leading Light Fund VCC ₹45 Cr, Necta Bloom VCC ₹20 Cr, Viney Growth Fund ₹17.9 Cr, Neomile India Opportunity Fund ₹5 Cr; all small AIFs.",
+    "anchor_grade": "weak",
+    "source": "rhp",
+    "analysed": "2026-12-15",
+    "ai_model": "claude-sonnet-5-5",
+    "ai_prompt_version": "1",
+    "ai_written_at": "2026-12-15T14:10:00Z"
+   },
+   "needs_anchor_update": false,
+   "trend": {
+    "gmp": {
+     "points": [
+      {
+       "date": "2026-12-14",
+       "gmp": 5.0
+      },
+      {
+       "date": "2026-12-15",
+       "gmp": 5.0
+      },
+      {
+       "date": "2026-12-16",
+       "gmp": 5.0
+      },
+      {
+       "date": "2026-12-17",
+       "gmp": 5.0
+      }
+     ],
+     "direction": "flat",
+     "text": "GMP ₹5 → ₹5 → ₹5 → ₹5 since 14 Dec, steady"
+    },
+    "subscription": null
+   }
+  },
+  {
    "key": "ndr-invit-trust-invit",
    "name": "NDR InvIT Trust InvIT",
    "open": "2026-12-18",
@@ -484,7 +484,7 @@
    "gmp_low": null,
    "gmp_high": null,
    "pe": null,
-   "gmp_updated": "21-Dec 8:01",
+   "gmp_updated": "21-Dec 17:55",
    "url": "https://www.investorgain.com/gmp/ndr-invit-trust-invit/2390/",
    "nse": null,
    "rhp_url": null,
@@ -575,11 +575,11 @@
    "lot": 27,
    "size_cr": 1100.0,
    "gmp": null,
-   "gmp_pct": 49.35,
+   "gmp_pct": 46.38,
    "gmp_low": null,
    "gmp_high": null,
    "pe": 40.25,
-   "gmp_updated": "21-Dec 8:02",
+   "gmp_updated": "21-Dec 18:02",
    "url": "https://www.investorgain.com/gmp/anjali-labtech-ipo/2040/",
    "nse": null,
    "rhp_url": null,
@@ -693,7 +693,7 @@
    "gmp_low": null,
    "gmp_high": null,
    "pe": 16.5,
-   "gmp_updated": "21-Dec 8:02",
+   "gmp_updated": "21-Dec 18:02",
    "url": "https://www.investorgain.com/gmp/krishna-buildspace-ipo/2091/",
    "nse": null,
    "rhp_url": null,
@@ -777,6 +777,104 @@
    }
   },
   {
+   "key": "supreet-chemicals",
+   "name": "Supreet Chemicals",
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "allotment": "2026-12-28",
+   "listing": "2026-12-30",
+   "price": 142.0,
+   "lot": 105,
+   "size_cr": 400.0,
+   "gmp": null,
+   "gmp_pct": 8.45,
+   "gmp_low": null,
+   "gmp_high": null,
+   "pe": 17.19,
+   "gmp_updated": "21-Dec 18:02",
+   "url": "https://www.investorgain.com/gmp/supreet-chemicals-ipo/1882/",
+   "nse": null,
+   "rhp_url": null,
+   "rhp_source": null,
+   "phase": "upcoming",
+   "price_high": 142.0,
+   "subscription": null,
+   "anchor_done": null,
+   "categories": [
+    {
+     "category": "retail",
+     "label": "Retail",
+     "min_lots": 1,
+     "min_shares": 105,
+     "min_amount": 14910,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": null,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "snii",
+     "label": "Small HNI (sNII)",
+     "min_lots": 14,
+     "min_shares": 1470,
+     "min_amount": 208740,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": null,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "bnii",
+     "label": "Big HNI (bNII)",
+     "min_lots": 68,
+     "min_shares": 7140,
+     "min_amount": 1013880,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": null,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    }
+   ],
+   "best_category": null,
+   "analysis_file": "analysis/supreet-chemicals.md",
+   "needs_analysis": false,
+   "card_file": "analysis/supreet-chemicals.json",
+   "needs_card": false,
+   "card": {
+    "name": "Supreet Chemicals Limited",
+    "source": "rhp",
+    "analysed": "2026-12-16",
+    "verdict": "neutral",
+    "verdict_text": "Neutral - await price band",
+    "summary": "Vapi (Gujarat) maker of specialty chemical intermediates (amines, sulphonamides, amino phenols) for textile, personal care, pharma and agro customers.",
+    "financials": "FY26 revenue ₹407.29 Cr (+12%), EBITDA ₹92.08 Cr (22.61%), PAT ₹58.22 Cr; FY25 revenue ₹362.55 Cr, PAT ₹51.92 Cr",
+    "quota": "QIB max 50% · NII min 15% (sNII 1/3, bNII 2/3) · Retail min 35%; fresh issue up to ₹400 Cr (RHP Offer Structure); employee reservation not found",
+    "positives": [
+     "Fully fresh issue: ₹272.50 Cr goes to a new plant nearly doubling capacity (6,962 to 12,985 MTPA), ₹65 Cr repays debt",
+     "EBITDA margin 16.82% (FY24) to 22.61% (FY26); ROE 21.91%, ROCE 19.63% in FY26",
+     "168 products and 264 customers in FY26; 21.65% of revenue from exports"
+    ],
+    "red_flags": [
+     "Top customer 23.49% and top 10 customers 55.53% of FY26 revenue",
+     "Operating cash flow trailed profit in FY24/FY25; receivables ₹154.26 Cr by Jun-26; Q1 FY27 profit includes ₹13.71 Cr insurance receipt",
+     "All plants in Vapi; Sep 2022 fire killed three employees; price band and valuation not yet known"
+    ],
+    "anchor": "Pending — anchor bidding expected before open",
+    "anchor_grade": "pending"
+   },
+   "needs_anchor_update": false,
+   "trend": {
+    "gmp": null,
+    "subscription": null
+   }
+  },
+  {
    "key": "sagar-defence-engineering",
    "name": "Sagar Defence Engineering",
    "open": "2026-12-22",
@@ -787,11 +885,11 @@
    "lot": 153,
    "size_cr": 3409.29,
    "gmp": null,
-   "gmp_pct": 4.08,
+   "gmp_pct": 3.83,
    "gmp_low": null,
    "gmp_high": null,
    "pe": 233.33,
-   "gmp_updated": "21-Dec 8:02",
+   "gmp_updated": "21-Dec 18:02",
    "url": "https://www.investorgain.com/gmp/sagar-defence-engineering-ipo/2387/",
    "nse": null,
    "rhp_url": null,
@@ -878,104 +976,6 @@
    }
   },
   {
-   "key": "supreet-chemicals",
-   "name": "Supreet Chemicals",
-   "open": "2026-12-22",
-   "close": "2026-12-24",
-   "allotment": "2026-12-28",
-   "listing": "2026-12-30",
-   "price": 142.0,
-   "lot": 105,
-   "size_cr": 400.0,
-   "gmp": null,
-   "gmp_pct": 7.04,
-   "gmp_low": null,
-   "gmp_high": null,
-   "pe": 17.19,
-   "gmp_updated": "21-Dec 8:02",
-   "url": "https://www.investorgain.com/gmp/supreet-chemicals-ipo/1882/",
-   "nse": null,
-   "rhp_url": null,
-   "rhp_source": null,
-   "phase": "upcoming",
-   "price_high": 142.0,
-   "subscription": null,
-   "anchor_done": null,
-   "categories": [
-    {
-     "category": "retail",
-     "label": "Retail",
-     "min_lots": 1,
-     "min_shares": 105,
-     "min_amount": 14910,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": null,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    },
-    {
-     "category": "snii",
-     "label": "Small HNI (sNII)",
-     "min_lots": 14,
-     "min_shares": 1470,
-     "min_amount": 208740,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": null,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    },
-    {
-     "category": "bnii",
-     "label": "Big HNI (bNII)",
-     "min_lots": 68,
-     "min_shares": 7140,
-     "min_amount": 1013880,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": null,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    }
-   ],
-   "best_category": null,
-   "analysis_file": "analysis/supreet-chemicals.md",
-   "needs_analysis": false,
-   "card_file": "analysis/supreet-chemicals.json",
-   "needs_card": false,
-   "card": {
-    "name": "Supreet Chemicals Limited",
-    "source": "rhp",
-    "analysed": "2026-12-16",
-    "verdict": "neutral",
-    "verdict_text": "Neutral - await price band",
-    "summary": "Vapi (Gujarat) maker of specialty chemical intermediates (amines, sulphonamides, amino phenols) for textile, personal care, pharma and agro customers.",
-    "financials": "FY26 revenue ₹407.29 Cr (+12%), EBITDA ₹92.08 Cr (22.61%), PAT ₹58.22 Cr; FY25 revenue ₹362.55 Cr, PAT ₹51.92 Cr",
-    "quota": "QIB max 50% · NII min 15% (sNII 1/3, bNII 2/3) · Retail min 35%; fresh issue up to ₹400 Cr (RHP Offer Structure); employee reservation not found",
-    "positives": [
-     "Fully fresh issue: ₹272.50 Cr goes to a new plant nearly doubling capacity (6,962 to 12,985 MTPA), ₹65 Cr repays debt",
-     "EBITDA margin 16.82% (FY24) to 22.61% (FY26); ROE 21.91%, ROCE 19.63% in FY26",
-     "168 products and 264 customers in FY26; 21.65% of revenue from exports"
-    ],
-    "red_flags": [
-     "Top customer 23.49% and top 10 customers 55.53% of FY26 revenue",
-     "Operating cash flow trailed profit in FY24/FY25; receivables ₹154.26 Cr by Jun-26; Q1 FY27 profit includes ₹13.71 Cr insurance receipt",
-     "All plants in Vapi; Sep 2022 fire killed three employees; price band and valuation not yet known"
-    ],
-    "anchor": "Pending — anchor bidding expected before open",
-    "anchor_grade": "pending"
-   },
-   "needs_anchor_update": false,
-   "trend": {
-    "gmp": null,
-    "subscription": null
-   }
-  },
-  {
    "key": "transline-technologies",
    "name": "Transline Technologies",
    "open": "2026-12-28",
@@ -990,7 +990,7 @@
    "gmp_low": null,
    "gmp_high": null,
    "pe": 33.8,
-   "gmp_updated": "21-Dec 8:02",
+   "gmp_updated": "21-Dec 18:02",
    "url": "https://www.investorgain.com/gmp/transline-technologies-ipo/1863/",
    "nse": null,
    "rhp_url": null,
@@ -1078,128 +1078,6 @@
    }
   },
   {
-   "key": "sillverton-industries",
-   "name": "Sillverton Industries",
-   "open": "2026-12-16",
-   "close": "2026-12-18",
-   "allotment": "2026-12-21",
-   "listing": "2026-12-23",
-   "price": 72.0,
-   "lot": 208,
-   "size_cr": 425.0,
-   "gmp": null,
-   "gmp_pct": 2.78,
-   "gmp_low": null,
-   "gmp_high": null,
-   "pe": 17.39,
-   "gmp_updated": "21-Dec 8:02",
-   "url": "https://www.investorgain.com/gmp/sillverton-industries-ipo/1814/",
-   "nse": null,
-   "rhp_url": null,
-   "rhp_source": null,
-   "phase": "awaiting_listing",
-   "price_high": 72.0,
-   "subscription": null,
-   "anchor_done": null,
-   "categories": [
-    {
-     "category": "retail",
-     "label": "Retail",
-     "min_lots": 1,
-     "min_shares": 208,
-     "min_amount": 14976,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": null,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    },
-    {
-     "category": "snii",
-     "label": "Small HNI (sNII)",
-     "min_lots": 14,
-     "min_shares": 2912,
-     "min_amount": 209664,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": null,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    },
-    {
-     "category": "bnii",
-     "label": "Big HNI (bNII)",
-     "min_lots": 67,
-     "min_shares": 13936,
-     "min_amount": 1003392,
-     "subscription_x": null,
-     "odds": null,
-     "odds_text": "n/a",
-     "gain_if_allotted": null,
-     "expected_gain": null,
-     "return_on_blocked_pct": null
-    }
-   ],
-   "best_category": null,
-   "analysis_file": "analysis/sillverton-industries.md",
-   "needs_analysis": false,
-   "card_file": "analysis/sillverton-industries.json",
-   "needs_card": false,
-   "card": {
-    "name": "Sillverton Industries Limited",
-    "verdict": "neutral",
-    "verdict_text": "Neutral",
-    "summary": "Muzaffarnagar (UP) maker of eco-friendly speciality paper (writing, kraft, cupstock, flexible packaging) with 3.6 lakh MTPA capacity.",
-    "financials": "FY26 revenue ₹1,036 Cr (+3.8%), EBITDA ₹167 Cr, PAT ₹101.6 Cr (-2.2%); debt ₹501 Cr, ROE 18.9%.",
-    "quota": "QIB ≤50% · NII ≥15% (sNII 1/3, bNII 2/3) · Retail ≥35%",
-    "positives": [
-     "ROE 18.9% highest in peer set; H1 FY27 EBITDA margin 20.4%",
-     "P/E ~17.4x vs peer average 20.8x",
-     "Mix shifting to speciality/flexible packaging grades"
-    ],
-    "red_flags": [
-     "CCI search and summons; penalty up to 10% of turnover possible",
-     "Flat FY26 profit, weak cash conversion (inventory 120 days), debt doubled",
-     "~40% OFS by promoter family; P/B ~3.3x vs peers ~1x"
-    ],
-    "anchor": "₹127.5 Cr from 9–12 anchors at ₹72 (15 Dec): Authum Investment, ITI MF, Taurus MF, Bank of India MF, Sunrise Investment Trust, UNICO Global, UNI Growth",
-    "anchor_grade": "average",
-    "source": "rhp",
-    "analysed": "2026-12-14",
-    "ai_model": "claude-sonnet-5-5",
-    "ai_prompt_version": "1",
-    "ai_written_at": "2026-12-14T04:00:00Z"
-   },
-   "needs_anchor_update": false,
-   "trend": {
-    "gmp": {
-     "points": [
-      {
-       "date": "2026-12-14",
-       "gmp": 8.0
-      },
-      {
-       "date": "2026-12-15",
-       "gmp": 8.0
-      },
-      {
-       "date": "2026-12-16",
-       "gmp": 6.0
-      },
-      {
-       "date": "2026-12-17",
-       "gmp": 6.0
-      }
-     ],
-     "direction": "down",
-     "text": "GMP ₹8 → ₹8 → ₹6 → ₹6 since 14 Dec, falling"
-    },
-    "subscription": null
-   }
-  },
-  {
    "key": "svatantra-microfin",
    "name": "Svatantra Microfin",
    "open": "2026-12-16",
@@ -1214,7 +1092,7 @@
    "gmp_low": null,
    "gmp_high": null,
    "pe": 13.6,
-   "gmp_updated": "21-Dec 8:02",
+   "gmp_updated": "21-Dec 18:02",
    "url": "https://www.investorgain.com/gmp/svatantra-microfin-ipo/2374/",
    "nse": null,
    "rhp_url": null,
@@ -1317,6 +1195,128 @@
      ],
      "direction": "down",
      "text": "GMP ₹9 → ₹3 → ₹1 → ₹1 since 14 Dec, falling"
+    },
+    "subscription": null
+   }
+  },
+  {
+   "key": "sillverton-industries",
+   "name": "Sillverton Industries",
+   "open": "2026-12-16",
+   "close": "2026-12-18",
+   "allotment": "2026-12-21",
+   "listing": "2026-12-23",
+   "price": 72.0,
+   "lot": 208,
+   "size_cr": 425.0,
+   "gmp": null,
+   "gmp_pct": 2.78,
+   "gmp_low": null,
+   "gmp_high": null,
+   "pe": 17.39,
+   "gmp_updated": "21-Dec 18:02",
+   "url": "https://www.investorgain.com/gmp/sillverton-industries-ipo/1814/",
+   "nse": null,
+   "rhp_url": null,
+   "rhp_source": null,
+   "phase": "awaiting_listing",
+   "price_high": 72.0,
+   "subscription": null,
+   "anchor_done": null,
+   "categories": [
+    {
+     "category": "retail",
+     "label": "Retail",
+     "min_lots": 1,
+     "min_shares": 208,
+     "min_amount": 14976,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": null,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "snii",
+     "label": "Small HNI (sNII)",
+     "min_lots": 14,
+     "min_shares": 2912,
+     "min_amount": 209664,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": null,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    },
+    {
+     "category": "bnii",
+     "label": "Big HNI (bNII)",
+     "min_lots": 67,
+     "min_shares": 13936,
+     "min_amount": 1003392,
+     "subscription_x": null,
+     "odds": null,
+     "odds_text": "n/a",
+     "gain_if_allotted": null,
+     "expected_gain": null,
+     "return_on_blocked_pct": null
+    }
+   ],
+   "best_category": null,
+   "analysis_file": "analysis/sillverton-industries.md",
+   "needs_analysis": false,
+   "card_file": "analysis/sillverton-industries.json",
+   "needs_card": false,
+   "card": {
+    "name": "Sillverton Industries Limited",
+    "verdict": "neutral",
+    "verdict_text": "Neutral",
+    "summary": "Muzaffarnagar (UP) maker of eco-friendly speciality paper (writing, kraft, cupstock, flexible packaging) with 3.6 lakh MTPA capacity.",
+    "financials": "FY26 revenue ₹1,036 Cr (+3.8%), EBITDA ₹167 Cr, PAT ₹101.6 Cr (-2.2%); debt ₹501 Cr, ROE 18.9%.",
+    "quota": "QIB ≤50% · NII ≥15% (sNII 1/3, bNII 2/3) · Retail ≥35%",
+    "positives": [
+     "ROE 18.9% highest in peer set; H1 FY27 EBITDA margin 20.4%",
+     "P/E ~17.4x vs peer average 20.8x",
+     "Mix shifting to speciality/flexible packaging grades"
+    ],
+    "red_flags": [
+     "CCI search and summons; penalty up to 10% of turnover possible",
+     "Flat FY26 profit, weak cash conversion (inventory 120 days), debt doubled",
+     "~40% OFS by promoter family; P/B ~3.3x vs peers ~1x"
+    ],
+    "anchor": "₹127.5 Cr from 9–12 anchors at ₹72 (15 Dec): Authum Investment, ITI MF, Taurus MF, Bank of India MF, Sunrise Investment Trust, UNICO Global, UNI Growth",
+    "anchor_grade": "average",
+    "source": "rhp",
+    "analysed": "2026-12-14",
+    "ai_model": "claude-sonnet-5-5",
+    "ai_prompt_version": "1",
+    "ai_written_at": "2026-12-14T04:00:00Z"
+   },
+   "needs_anchor_update": false,
+   "trend": {
+    "gmp": {
+     "points": [
+      {
+       "date": "2026-12-14",
+       "gmp": 8.0
+      },
+      {
+       "date": "2026-12-15",
+       "gmp": 8.0
+      },
+      {
+       "date": "2026-12-16",
+       "gmp": 6.0
+      },
+      {
+       "date": "2026-12-17",
+       "gmp": 6.0
+      }
+     ],
+     "direction": "down",
+     "text": "GMP ₹8 → ₹8 → ₹6 → ₹6 since 14 Dec, falling"
     },
     "subscription": null
    }
