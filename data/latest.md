@@ -1,32 +1,6 @@
-# IPO numbers – 2026-12-18 (as of 19:07 IST)
+# IPO numbers – 2026-12-21 (as of 09:07 IST)
 
-## Sillverton Industries — closing today
-- Dates: open 2026-12-16 · close 2026-12-18 · allotment 2026-12-21 · listing 2026-12-23
-- Price band: ₹72 (upper) · lot 208 shares · size ₹425 Cr · P/E 17.39
-- GMP: - · anchor allocation: unknown (not on NSE yet)
-- GMP ₹8 → ₹8 → ₹6 → ₹6 since 14 Dec, falling
-- Cached call (rhp, 2026-12-14): Neutral · anchor average · Muzaffarnagar (UP) maker of eco-friendly speciality paper (writing, kraft, cupstock, flexible packaging) with 3.6 lakh MTPA capacity.
-
-| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
-|---|---|---|---|---|---|
-| Retail | 1 lot (208 sh) | ₹14,976 | n/a | - | - |
-| Small HNI (sNII) | 14 lot (2912 sh) | ₹2.10 L | n/a | - | - |
-| Big HNI (bNII) | 67 lot (13936 sh) | ₹10.03 L | n/a | - | - |
-
-## Svatantra Microfin — closing today
-- Dates: open 2026-12-16 · close 2026-12-18 · allotment 2026-12-21 · listing 2026-12-23
-- Price band: ₹110 (upper) · lot 136 shares · size ₹2115 Cr · P/E 13.6
-- GMP: - · anchor allocation: unknown (not on NSE yet)
-- GMP ₹9 → ₹3 → ₹1 → ₹1 since 14 Dec, falling
-- Cached call (rhp, 2026-12-14): Listing gains only · anchor strong · Ananya Birla-promoted NBFC-MFI, second-largest by microfinance AUM; ₹25,933 Cr AUM, 4.4 M borrowers, 2,267 branches in 20 states.
-
-| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
-|---|---|---|---|---|---|
-| Retail | 1 lot (136 sh) | ₹14,960 | n/a | - | - |
-| Small HNI (sNII) | 14 lot (1904 sh) | ₹2.09 L | n/a | - | - |
-| Big HNI (bNII) | 67 lot (9112 sh) | ₹10.02 L | n/a | - | - |
-
-## Carlsberg India — open
+## Carlsberg India — closing today
 - Dates: open 2026-12-17 · close 2026-12-21 · allotment 2026-12-22 · listing 2026-12-24
 - Price band: ₹425 (upper) · lot 35 shares · size ₹3672.8 Cr · P/E 45.8
 - GMP: - · anchor allocation: unknown (not on NSE yet)
@@ -39,7 +13,7 @@
 | Small HNI (sNII) | 14 lot (490 sh) | ₹2.08 L | n/a | - | - |
 | Big HNI (bNII) | 68 lot (2380 sh) | ₹10.12 L | n/a | - | - |
 
-## Hotel Polo Towers — open
+## Hotel Polo Towers — closing today
 - Dates: open 2026-12-17 · close 2026-12-21 · allotment 2026-12-22 · listing 2026-12-24
 - Price band: ₹268 (upper) · lot 55 shares · size ₹418 Cr · P/E 71.66
 - GMP: - · anchor allocation: unknown (not on NSE yet)
@@ -51,7 +25,7 @@
 | Small HNI (sNII) | 14 lot (770 sh) | ₹2.06 L | n/a | - | - |
 | Big HNI (bNII) | 68 lot (3740 sh) | ₹10.02 L | n/a | - | - |
 
-## Ujin Pharma — open
+## Ujin Pharma — closing today
 - Dates: open 2026-12-17 · close 2026-12-21 · allotment 2026-12-22 · listing 2026-12-24
 - Price band: ₹153 (upper) · lot 90 shares · size ₹293.02 Cr · P/E 21.92
 - GMP: - · anchor allocation: unknown (not on NSE yet)
@@ -64,7 +38,7 @@
 | Small HNI (sNII) | 15 lot (1350 sh) | ₹2.07 L | n/a | - | - |
 | Big HNI (bNII) | 73 lot (6570 sh) | ₹10.05 L | n/a | - | - |
 
-## Appl Containers — open
+## Appl Containers — closing today
 - Dates: open 2026-12-17 · close 2026-12-21 · allotment 2026-12-22 · listing 2026-12-24
 - Price band: ₹819 (upper) · lot 18 shares · size ₹306.72 Cr · P/E 71.47
 - GMP: - · anchor allocation: unknown (not on NSE yet)
@@ -101,32 +75,6 @@
 | Retail | 1 lot (27 sh) | ₹14,553 | n/a | - | - |
 | Small HNI (sNII) | 14 lot (378 sh) | ₹2.04 L | n/a | - | - |
 | Big HNI (bNII) | 69 lot (1863 sh) | ₹10.04 L | n/a | - | - |
-
-## Atomberg Technologies — listing today
-- Dates: open 2026-12-11 · close 2026-12-15 · allotment 2026-12-16 · listing 2026-12-18
-- Price band: ₹127 (upper) · lot 118 shares · size ₹1329.36 Cr · P/E -43.94
-- GMP: - · anchor allocation: unknown (not on NSE yet)
-- GMP ₹36 → … → ₹47 → ₹47 → ₹49 since 10 Dec, falling (peak ₹58)
-- Cached call (rhp, 2026-12-07): Neutral (price band awaited) · anchor strong · IIT-Bombay-born BLDC fan and appliance maker (₹1,294 Cr FY26 revenue), still loss-making; ₹425 Cr fresh issue plus a 7.12 crore-share OFS by PE/VC holders.
-
-| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
-|---|---|---|---|---|---|
-| Retail | 1 lot (118 sh) | ₹14,986 | n/a | - | - |
-| Small HNI (sNII) | 14 lot (1652 sh) | ₹2.10 L | n/a | - | - |
-| Big HNI (bNII) | 67 lot (7906 sh) | ₹10.04 L | n/a | - | - |
-
-## OYO — listing today
-- Dates: open 2026-12-11 · close 2026-12-15 · allotment 2026-12-16 · listing 2026-12-18
-- Price band: ₹13 (upper) · lot 1153 shares · size ₹3350 Cr · P/E 19.7
-- GMP: - · anchor allocation: unknown (not on NSE yet)
-- GMP ₹0.35 → … → ₹0.25 → ₹0.05 → ₹0.05 since 9 Dec, falling (peak ₹0.7)
-- Cached call (web, 2026-12-07): Analysis pending · anchor strong · Parent of the OYO hotel and homes chain (rebranded from Oravel Stays in Sept 2025); ₹3,350 Cr 100% fresh issue, band ₹12–13, ~₹22,957 Cr market cap at the upper band (per web).
-
-| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
-|---|---|---|---|---|---|
-| Retail | 1 lot (1153 sh) | ₹14,989 | n/a | - | - |
-| Small HNI (sNII) | 14 lot (16142 sh) | ₹2.10 L | n/a | - | - |
-| Big HNI (bNII) | 67 lot (77251 sh) | ₹10.04 L | n/a | - | - |
 
 ## Krishna Buildspace — upcoming
 - Dates: open 2026-12-22 · close 2026-12-24 · allotment 2026-12-28 · listing 2026-12-30
@@ -166,10 +114,42 @@
 
 ## Transline Technologies — upcoming
 - Dates: open 2026-12-28 · close 2026-12-30 · allotment 2026-12-31 · listing 2027-01-04
-- Price band: not announced · lot ? shares · size - · P/E -
+- Price band: ₹265 (upper) · lot 56 shares · size ₹429.07 Cr · P/E 33.8
 - GMP: - · anchor allocation: unknown (not on NSE yet)
 - GMP ₹7 → ₹7 since 16 Dec, steady
 - Cached call (web, 2026-12-16): Analysis pending · anchor pending · New Delhi-based security and surveillance systems integrator (video surveillance, biometrics, IT infrastructure, tech-enabled services); ~66% of FY25 revenue from government bodies and PSUs; IPO is a pure offer for sale.
+
+| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
+|---|---|---|---|---|---|
+| Retail | 1 lot (56 sh) | ₹14,840 | n/a | - | - |
+| Small HNI (sNII) | 14 lot (784 sh) | ₹2.08 L | n/a | - | - |
+| Big HNI (bNII) | 68 lot (3808 sh) | ₹10.09 L | n/a | - | - |
+
+## Sillverton Industries — awaiting listing
+- Dates: open 2026-12-16 · close 2026-12-18 · allotment 2026-12-21 · listing 2026-12-23
+- Price band: ₹72 (upper) · lot 208 shares · size ₹425 Cr · P/E 17.39
+- GMP: - · anchor allocation: unknown (not on NSE yet)
+- GMP ₹8 → ₹8 → ₹6 → ₹6 since 14 Dec, falling
+- Cached call (rhp, 2026-12-14): Neutral · anchor average · Muzaffarnagar (UP) maker of eco-friendly speciality paper (writing, kraft, cupstock, flexible packaging) with 3.6 lakh MTPA capacity.
+
+| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
+|---|---|---|---|---|---|
+| Retail | 1 lot (208 sh) | ₹14,976 | n/a | - | - |
+| Small HNI (sNII) | 14 lot (2912 sh) | ₹2.10 L | n/a | - | - |
+| Big HNI (bNII) | 67 lot (13936 sh) | ₹10.03 L | n/a | - | - |
+
+## Svatantra Microfin — awaiting listing
+- Dates: open 2026-12-16 · close 2026-12-18 · allotment 2026-12-21 · listing 2026-12-23
+- Price band: ₹110 (upper) · lot 136 shares · size ₹2115 Cr · P/E 13.6
+- GMP: - · anchor allocation: unknown (not on NSE yet)
+- GMP ₹9 → ₹3 → ₹1 → ₹1 since 14 Dec, falling
+- Cached call (rhp, 2026-12-14): Listing gains only · anchor strong · Ananya Birla-promoted NBFC-MFI, second-largest by microfinance AUM; ₹25,933 Cr AUM, 4.4 M borrowers, 2,267 branches in 20 states.
+
+| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
+|---|---|---|---|---|---|
+| Retail | 1 lot (136 sh) | ₹14,960 | n/a | - | - |
+| Small HNI (sNII) | 14 lot (1904 sh) | ₹2.09 L | n/a | - | - |
+| Big HNI (bNII) | 67 lot (9112 sh) | ₹10.02 L | n/a | - | - |
 
 ## Source errors
 - nse.current: URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))

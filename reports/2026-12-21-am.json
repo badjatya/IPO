@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-21",
+ "session": "AM",
+ "headline": "Carlsberg, Hotel Polo Towers, Ujin and Appl close today — no Apply call: GMPs are thin or falling (Carlsberg ₹90, down from ₹125). NSE blocked, no live subscription",
+ "ipos": {
+  "carlsberg": {"verdict": "neutral", "verdict_text": "Neutral", "best_category": null,
+   "category_note": "Closes today. GMP ₹125 → ₹100 → ₹90 → ₹90, falling; 100% OFS, ~46x P/E — apply only if you'd hold. Day-2 close ~2.3x per web (unconfirmed)."},
+  "hotel-polo-towers": {"best_category": null,
+   "category_note": "Closes today. GMP not available; ~72x P/E — apply only if you'd hold."},
+  "ujin-pharma": {"best_category": null,
+   "category_note": "Closes today. GMP ₹5 steady (~3%) — thin upside; weak anchors."},
+  "appl-containers": {"best_category": null,
+   "category_note": "Closes today. GMP ₹26 steady (~3%); ~71x P/E, weak anchors — thin upside."},
+  "ndr-invit-trust-invit": {"verdict": "neutral", "verdict_text": "Neutral — income play", "best_category": null,
+   "category_note": "Closes 22 Dec. InvIT: returns come from distributions, not listing gains."},
+  "anjali-labtech": {"verdict": "pending", "verdict_text": "Analysis pending", "best_category": null,
+   "category_note": "Closes 22 Dec. GMP ₹203 → ₹270 → ₹303, rising (~56%); RHP not yet analysed (NSE blocked) — ~40x P/E, recheck 22 Dec."},
+  "svatantra-microfin": {"verdict": "avoid", "verdict_text": "Avoid", "best_category": null,
+   "category_note": "Allotment today, lists 23 Dec. GMP ₹9 → ₹3 → ₹1 → ₹1, falling — no listing gain expected."},
+  "sillverton-industries": {"verdict": "neutral", "verdict_text": "Neutral", "best_category": null,
+   "category_note": "Allotment today, lists 23 Dec. GMP ₹8 → ₹8 → ₹6 → ₹6, falling — only worth holding for the long term."}
+ },
+ "notes": [
+  "NSE blocked by network proxy (403): no live subscription, odds or RHP links. Carlsberg day-2 figure is from web search (secondary, conflicting sources).",
+  "Anjali Labtech RHP analysis could not be done this run (no RHP URL without NSE); retry when NSE is reachable."
+ ]
+}
