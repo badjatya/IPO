@@ -1,0 +1,16 @@
+{
+ "name": "Shriram Food Industry Limited",
+ "source": "web",
+ "analysed": "2026-12-22",
+ "verdict": "pending",
+ "verdict_text": "Analysis pending",
+ "summary": "Greta Group rice exporter (B2B, 19 countries in FY25); IPO proceeds earmarked for debt reduction and general corporate purposes.",
+ "financials": "FY25 revenue ~₹1,359 Cr, PAT ~₹42.8 Cr; borrowings ~₹222 Cr, D/E ~1.5 (per web, unverified against RHP)",
+ "positives": [],
+ "red_flags": [],
+ "anchor": "Pending",
+ "anchor_grade": "pending",
+ "ai_model": "claude-sonnet-5-5",
+ "ai_prompt_version": "1",
+ "ai_written_at": "2026-12-22T13:45:00Z"
+}

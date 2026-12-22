@@ -1,0 +1,16 @@
+{
+ "name": "Oswal Cables Limited",
+ "source": "web",
+ "analysed": "2026-12-22",
+ "verdict": "pending",
+ "verdict_text": "Analysis pending",
+ "summary": "Jaipur-based maker of high-voltage cables and conductors (up to 765 kV) for power transmission, renewables, railways and industry; ~35% of FY25 revenue from exports; top 10 customers ~51%.",
+ "financials": "FY25 revenue ~₹635 Cr (+29%), PAT ~₹29.8 Cr (per web, unverified against RHP)",
+ "positives": [],
+ "red_flags": [],
+ "anchor": "Pending",
+ "anchor_grade": "pending",
+ "ai_model": "claude-sonnet-5-5",
+ "ai_prompt_version": "1",
+ "ai_written_at": "2026-12-22T13:45:00Z"
+}

@@ -1,16 +1,4 @@
-# IPO numbers – 2026-12-22 (as of 09:07 IST)
-
-## NDR InvIT Trust InvIT — closing today
-- Dates: open 2026-12-18 · close 2026-12-22 · allotment 2026-12-28 · listing 2026-12-31
-- Price band: ₹145 (upper) · lot 103 shares · size ₹750 Cr · P/E -
-- GMP: - · anchor allocation: unknown (not on NSE yet)
-- Cached call (web, 2026-12-11): Watchlist · anchor strong · Infrastructure investment trust (InvIT), ₹750 Cr issue at ₹145 per unit (18–22 Dec). Not a conventional equity IPO.
-
-| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
-|---|---|---|---|---|---|
-| Retail | 1 lot (103 sh) | ₹14,935 | n/a | - | - |
-| Small HNI (sNII) | 14 lot (1442 sh) | ₹2.09 L | n/a | - | - |
-| Big HNI (bNII) | 67 lot (6901 sh) | ₹10.01 L | n/a | - | - |
+# IPO numbers – 2026-12-22 (as of 19:07 IST)
 
 ## Anjali Labtech — closing today
 - Dates: open 2026-12-18 · close 2026-12-22 · allotment 2026-12-23 · listing 2026-12-28
@@ -25,17 +13,17 @@
 | Small HNI (sNII) | 14 lot (378 sh) | ₹2.04 L | n/a | - | - |
 | Big HNI (bNII) | 69 lot (1863 sh) | ₹10.04 L | n/a | - | - |
 
-## Krishna Buildspace — open
-- Dates: open 2026-12-22 · close 2026-12-24 · allotment 2026-12-28 · listing 2026-12-30
-- Price band: ₹136 (upper) · lot 110 shares · size ₹134.64 Cr · P/E 16.5
+## NDR InvIT Trust InvIT — closing today
+- Dates: open 2026-12-18 · close 2026-12-22 · allotment 2026-12-28 · listing 2026-12-31
+- Price band: ₹145 (upper) · lot 103 shares · size ₹750 Cr · P/E -
 - GMP: - · anchor allocation: unknown (not on NSE yet)
-- Cached call (rhp, 2026-12-16): Neutral - await price band · anchor pending · Ahmedabad-based EPC contractor (since 1995) building institutional, industrial, residential, healthcare and waste-management projects, mostly for government bodies, PSUs and PSU-linked contractors.
+- Cached call (web, 2026-12-11): Watchlist · anchor strong · Infrastructure investment trust (InvIT), ₹750 Cr issue at ₹145 per unit (18–22 Dec). Not a conventional equity IPO.
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
 |---|---|---|---|---|---|
-| Retail | 1 lot (110 sh) | ₹14,960 | n/a | - | - |
-| Small HNI (sNII) | 14 lot (1540 sh) | ₹2.09 L | n/a | - | - |
-| Big HNI (bNII) | 67 lot (7370 sh) | ₹10.02 L | n/a | - | - |
+| Retail | 1 lot (103 sh) | ₹14,935 | n/a | - | - |
+| Small HNI (sNII) | 14 lot (1442 sh) | ₹2.09 L | n/a | - | - |
+| Big HNI (bNII) | 67 lot (6901 sh) | ₹10.01 L | n/a | - | - |
 
 ## Supreet Chemicals — open
 - Dates: open 2026-12-22 · close 2026-12-24 · allotment 2026-12-28 · listing 2026-12-30
@@ -49,6 +37,18 @@
 | Small HNI (sNII) | 14 lot (1470 sh) | ₹2.09 L | n/a | - | - |
 | Big HNI (bNII) | 68 lot (7140 sh) | ₹10.14 L | n/a | - | - |
 
+## Krishna Buildspace — open
+- Dates: open 2026-12-22 · close 2026-12-24 · allotment 2026-12-28 · listing 2026-12-30
+- Price band: ₹136 (upper) · lot 110 shares · size ₹134.64 Cr · P/E 16.5
+- GMP: - · anchor allocation: unknown (not on NSE yet)
+- Cached call (rhp, 2026-12-16): Neutral - await price band · anchor pending · Ahmedabad-based EPC contractor (since 1995) building institutional, industrial, residential, healthcare and waste-management projects, mostly for government bodies, PSUs and PSU-linked contractors.
+
+| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
+|---|---|---|---|---|---|
+| Retail | 1 lot (110 sh) | ₹14,960 | n/a | - | - |
+| Small HNI (sNII) | 14 lot (1540 sh) | ₹2.09 L | n/a | - | - |
+| Big HNI (bNII) | 67 lot (7370 sh) | ₹10.02 L | n/a | - | - |
+
 ## Sagar Defence Engineering — open
 - Dates: open 2026-12-22 · close 2026-12-24 · allotment 2026-12-28 · listing 2026-12-30
 - Price band: ₹98 (upper) · lot 153 shares · size ₹3409.29 Cr · P/E 233.33
@@ -60,6 +60,18 @@
 | Retail | 1 lot (153 sh) | ₹14,994 | n/a | - | - |
 | Small HNI (sNII) | 14 lot (2142 sh) | ₹2.10 L | n/a | - | - |
 | Big HNI (bNII) | 67 lot (10251 sh) | ₹10.05 L | n/a | - | - |
+
+## Oswal Cables — upcoming
+- Dates: open 2026-12-28 · close 2026-12-30 · allotment 2026-12-31 · listing 2027-01-04
+- Price band: ₹106 (upper) · lot 141 shares · size ₹435 Cr · P/E 69.28
+- GMP: - · anchor allocation: unknown (not on NSE yet)
+- Cached call: none — write the card
+
+| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
+|---|---|---|---|---|---|
+| Retail | 1 lot (141 sh) | ₹14,946 | n/a | - | - |
+| Small HNI (sNII) | 14 lot (1974 sh) | ₹2.09 L | n/a | - | - |
+| Big HNI (bNII) | 67 lot (9447 sh) | ₹10.01 L | n/a | - | - |
 
 ## Transline Technologies — upcoming
 - Dates: open 2026-12-28 · close 2026-12-30 · allotment 2026-12-31 · listing 2027-01-04
@@ -73,6 +85,18 @@
 | Retail | 1 lot (56 sh) | ₹14,840 | n/a | - | - |
 | Small HNI (sNII) | 14 lot (784 sh) | ₹2.08 L | n/a | - | - |
 | Big HNI (bNII) | 68 lot (3808 sh) | ₹10.09 L | n/a | - | - |
+
+## Shriram Food Industry — upcoming
+- Dates: open 2026-12-28 · close 2026-12-30 · allotment 2026-12-31 · listing 2027-01-04
+- Price band: ₹57 (upper) · lot 260 shares · size ₹150.43 Cr · P/E 14.81
+- GMP: - · anchor allocation: unknown (not on NSE yet)
+- Cached call: none — write the card
+
+| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
+|---|---|---|---|---|---|
+| Retail | 1 lot (260 sh) | ₹14,820 | n/a | - | - |
+| Small HNI (sNII) | 14 lot (3640 sh) | ₹2.07 L | n/a | - | - |
+| Big HNI (bNII) | 68 lot (17680 sh) | ₹10.08 L | n/a | - | - |
 
 ## Svatantra Microfin — awaiting listing
 - Dates: open 2026-12-16 · close 2026-12-18 · allotment 2026-12-21 · listing 2026-12-23
@@ -100,18 +124,6 @@
 | Small HNI (sNII) | 14 lot (2912 sh) | ₹2.10 L | n/a | - | - |
 | Big HNI (bNII) | 67 lot (13936 sh) | ₹10.03 L | n/a | - | - |
 
-## Hotel Polo Towers — awaiting listing
-- Dates: open 2026-12-17 · close 2026-12-21 · allotment 2026-12-22 · listing 2026-12-24
-- Price band: ₹268 (upper) · lot 55 shares · size ₹418 Cr · P/E 71.66
-- GMP: - · anchor allocation: unknown (not on NSE yet)
-- Cached call (rhp, 2026-12-15): Neutral — price-dependent · anchor average · Northeast India hotel group (Polo and Max brands): 8 hotels, 459 keys, F&B ~40% of revenue; fresh issue up to ₹250 Cr plus promoter OFS of 62.7 lakh shares.
-
-| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
-|---|---|---|---|---|---|
-| Retail | 1 lot (55 sh) | ₹14,740 | n/a | - | - |
-| Small HNI (sNII) | 14 lot (770 sh) | ₹2.06 L | n/a | - | - |
-| Big HNI (bNII) | 68 lot (3740 sh) | ₹10.02 L | n/a | - | - |
-
 ## Appl Containers — awaiting listing
 - Dates: open 2026-12-17 · close 2026-12-21 · allotment 2026-12-22 · listing 2026-12-24
 - Price band: ₹819 (upper) · lot 18 shares · size ₹306.72 Cr · P/E 71.47
@@ -137,6 +149,18 @@
 | Retail | 1 lot (35 sh) | ₹14,875 | n/a | - | - |
 | Small HNI (sNII) | 14 lot (490 sh) | ₹2.08 L | n/a | - | - |
 | Big HNI (bNII) | 68 lot (2380 sh) | ₹10.12 L | n/a | - | - |
+
+## Hotel Polo Towers — awaiting listing
+- Dates: open 2026-12-17 · close 2026-12-21 · allotment 2026-12-22 · listing 2026-12-24
+- Price band: ₹268 (upper) · lot 55 shares · size ₹418 Cr · P/E 71.66
+- GMP: - · anchor allocation: unknown (not on NSE yet)
+- Cached call (rhp, 2026-12-15): Neutral — price-dependent · anchor average · Northeast India hotel group (Polo and Max brands): 8 hotels, 459 keys, F&B ~40% of revenue; fresh issue up to ₹250 Cr plus promoter OFS of 62.7 lakh shares.
+
+| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
+|---|---|---|---|---|---|
+| Retail | 1 lot (55 sh) | ₹14,740 | n/a | - | - |
+| Small HNI (sNII) | 14 lot (770 sh) | ₹2.06 L | n/a | - | - |
+| Big HNI (bNII) | 68 lot (3740 sh) | ₹10.02 L | n/a | - | - |
 
 ## Ujin Pharma — awaiting listing
 - Dates: open 2026-12-17 · close 2026-12-21 · allotment 2026-12-22 · listing 2026-12-24
