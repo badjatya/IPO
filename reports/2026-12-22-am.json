@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-22",
+ "session": "AM",
+ "headline": "Anjali Labtech and NDR InvIT close today; Krishna, Supreet, Sagar Defence open — no Apply call yet: NSE blocked, no live subscription",
+ "ipos": {
+  "ndr-invit-trust-invit": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral — income play",
+   "best_category": null,
+   "category_note": "Closes 22 Dec. InvIT: returns come from distributions, not listing gains."
+  },
+  "anjali-labtech": {
+   "verdict": "pending",
+   "verdict_text": "Analysis pending",
+   "best_category": null,
+   "category_note": "Closes 22 Dec. GMP ₹203 → ₹270 → ₹303 → ₹303 (~56%), rising; RHP not analysed (NSE blocked) — ~40x P/E, recheck subscription after close."
+  },
+  "krishna-buildspace": {
+   "best_category": null,
+   "category_note": "Open 22–24 Dec; anchor book not found. Band ₹136 upper, P/E 16.5; no GMP yet. Top customer 55.7% of revenue, negative operating cash flow."
+  },
+  "supreet-chemicals": {
+   "best_category": null,
+   "category_note": "Open 22–24 Dec; anchor book not found. Band ₹142 upper, P/E 17.2; no GMP yet."
+  },
+  "sagar-defence-engineering": {
+   "best_category": null,
+   "category_note": "Open 22–24 Dec; anchor book not found. ~₹3,409 Cr issue at P/E ~233x; unconfirmed web GMP ~₹27 (~27%, 17 Dec) — expensive, apply only if you'd hold."
+  },
+  "carlsberg": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral",
+   "best_category": null,
+   "category_note": "Bids closed 21 Dec. GMP ₹125 → ₹100 → ₹90 → ₹90, falling; 100% OFS, ~46x P/E — apply only if you'd hold. Final-day subscription figures conflict across web sources (0.6x–64x), unconfirmed."
+  },
+  "hotel-polo-towers": {
+   "best_category": null,
+   "category_note": "Bids closed 21 Dec; allotment 22 Dec, lists 24 Dec. GMP not available; ~72x P/E — apply only if you'd hold."
+  },
+  "ujin-pharma": {
+   "best_category": null,
+   "category_note": "Bids closed 21 Dec; allotment 22 Dec, lists 24 Dec. GMP ₹5 steady (~3%) — thin upside; weak anchors."
+  },
+  "appl-containers": {
+   "best_category": null,
+   "category_note": "Bids closed 21 Dec; allotment 22 Dec, lists 24 Dec. GMP ₹26 steady (~3%); ~71x P/E, weak anchors — thin upside."
+  },
+  "svatantra-microfin": {
+   "verdict": "avoid",
+   "verdict_text": "Avoid",
+   "best_category": null,
+   "category_note": "Allotment today, lists 23 Dec. GMP ₹9 → ₹3 → ₹1 → ₹1, falling — no listing gain expected."
+  },
+  "sillverton-industries": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral",
+   "best_category": null,
+   "category_note": "Allotment today, lists 23 Dec. GMP ₹8 → ₹8 → ₹6 → ₹6, falling — only worth holding for the long term."
+  }
+ },
+ "notes": [
+  "NSE blocked by the proxy (nse.current, nse.upcoming): no live subscription or RHP links this run; web search found no day-5 Anjali figures or anchor books for Krishna, Supreet, Sagar Defence."
+ ]
+}
