@@ -1,4 +1,4 @@
-# IPO numbers – 2026-12-23 (as of 09:07 IST)
+# IPO numbers – 2026-12-23 (as of 19:07 IST)
 
 ## Supreet Chemicals — open
 - Dates: open 2026-12-22 · close 2026-12-24 · allotment 2026-12-28 · listing 2026-12-30
@@ -62,18 +62,6 @@
 | Small HNI (sNII) | 14 lot (2912 sh) | ₹2.10 L | n/a | - | - |
 | Big HNI (bNII) | 67 lot (13936 sh) | ₹10.03 L | n/a | - | - |
 
-## Oswal Cables — upcoming
-- Dates: open 2026-12-28 · close 2026-12-30 · allotment 2026-12-31 · listing 2027-01-04
-- Price band: ₹106 (upper) · lot 141 shares · size ₹435 Cr · P/E 69.28
-- GMP: - · anchor allocation: unknown (not on NSE yet)
-- Cached call (web, 2026-12-22): Analysis pending · anchor pending · Jaipur-based maker of high-voltage cables and conductors (up to 765 kV) for power transmission, renewables, railways and industry; ~35% of FY25 revenue from exports; top 10 customers ~51%.
-
-| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
-|---|---|---|---|---|---|
-| Retail | 1 lot (141 sh) | ₹14,946 | n/a | - | - |
-| Small HNI (sNII) | 14 lot (1974 sh) | ₹2.09 L | n/a | - | - |
-| Big HNI (bNII) | 67 lot (9447 sh) | ₹10.01 L | n/a | - | - |
-
 ## Transline Technologies — upcoming
 - Dates: open 2026-12-28 · close 2026-12-30 · allotment 2026-12-31 · listing 2027-01-04
 - Price band: ₹265 (upper) · lot 56 shares · size ₹429.07 Cr · P/E 33.8
@@ -86,6 +74,18 @@
 | Retail | 1 lot (56 sh) | ₹14,840 | n/a | - | - |
 | Small HNI (sNII) | 14 lot (784 sh) | ₹2.08 L | n/a | - | - |
 | Big HNI (bNII) | 68 lot (3808 sh) | ₹10.09 L | n/a | - | - |
+
+## Oswal Cables — upcoming
+- Dates: open 2026-12-28 · close 2026-12-30 · allotment 2026-12-31 · listing 2027-01-04
+- Price band: ₹106 (upper) · lot 141 shares · size ₹435 Cr · P/E 69.28
+- GMP: - · anchor allocation: unknown (not on NSE yet)
+- Cached call (web, 2026-12-22): Analysis pending · anchor pending · Jaipur-based maker of high-voltage cables and conductors (up to 765 kV) for power transmission, renewables, railways and industry; ~35% of FY25 revenue from exports; top 10 customers ~51%.
+
+| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
+|---|---|---|---|---|---|
+| Retail | 1 lot (141 sh) | ₹14,946 | n/a | - | - |
+| Small HNI (sNII) | 14 lot (1974 sh) | ₹2.09 L | n/a | - | - |
+| Big HNI (bNII) | 67 lot (9447 sh) | ₹10.01 L | n/a | - | - |
 
 ## Shriram Food Industry — upcoming
 - Dates: open 2026-12-28 · close 2026-12-30 · allotment 2026-12-31 · listing 2027-01-04
@@ -112,6 +112,18 @@
 | Small HNI (sNII) | 14 lot (252 sh) | ₹2.06 L | n/a | - | - |
 | Big HNI (bNII) | 68 lot (1224 sh) | ₹10.02 L | n/a | - | - |
 
+## Hotel Polo Towers — awaiting listing
+- Dates: open 2026-12-17 · close 2026-12-21 · allotment 2026-12-22 · listing 2026-12-24
+- Price band: ₹268 (upper) · lot 55 shares · size ₹418 Cr · P/E 71.66
+- GMP: - · anchor allocation: unknown (not on NSE yet)
+- Cached call (rhp, 2026-12-15): Neutral — price-dependent · anchor average · Northeast India hotel group (Polo and Max brands): 8 hotels, 459 keys, F&B ~40% of revenue; fresh issue up to ₹250 Cr plus promoter OFS of 62.7 lakh shares.
+
+| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
+|---|---|---|---|---|---|
+| Retail | 1 lot (55 sh) | ₹14,740 | n/a | - | - |
+| Small HNI (sNII) | 14 lot (770 sh) | ₹2.06 L | n/a | - | - |
+| Big HNI (bNII) | 68 lot (3740 sh) | ₹10.02 L | n/a | - | - |
+
 ## Carlsberg India — awaiting listing
 - Dates: open 2026-12-17 · close 2026-12-21 · allotment 2026-12-22 · listing 2026-12-24
 - Price band: ₹425 (upper) · lot 35 shares · size ₹3672.8 Cr · P/E 45.8
@@ -124,18 +136,6 @@
 | Retail | 1 lot (35 sh) | ₹14,875 | n/a | - | - |
 | Small HNI (sNII) | 14 lot (490 sh) | ₹2.08 L | n/a | - | - |
 | Big HNI (bNII) | 68 lot (2380 sh) | ₹10.12 L | n/a | - | - |
-
-## Hotel Polo Towers — awaiting listing
-- Dates: open 2026-12-17 · close 2026-12-21 · allotment 2026-12-22 · listing 2026-12-24
-- Price band: ₹268 (upper) · lot 55 shares · size ₹418 Cr · P/E 71.66
-- GMP: - · anchor allocation: unknown (not on NSE yet)
-- Cached call (rhp, 2026-12-15): Neutral — price-dependent · anchor average · Northeast India hotel group (Polo and Max brands): 8 hotels, 459 keys, F&B ~40% of revenue; fresh issue up to ₹250 Cr plus promoter OFS of 62.7 lakh shares.
-
-| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
-|---|---|---|---|---|---|
-| Retail | 1 lot (55 sh) | ₹14,740 | n/a | - | - |
-| Small HNI (sNII) | 14 lot (770 sh) | ₹2.06 L | n/a | - | - |
-| Big HNI (bNII) | 68 lot (3740 sh) | ₹10.02 L | n/a | - | - |
 
 ## Ujin Pharma — awaiting listing
 - Dates: open 2026-12-17 · close 2026-12-21 · allotment 2026-12-22 · listing 2026-12-24
@@ -150,6 +150,18 @@
 | Small HNI (sNII) | 15 lot (1350 sh) | ₹2.07 L | n/a | - | - |
 | Big HNI (bNII) | 73 lot (6570 sh) | ₹10.05 L | n/a | - | - |
 
+## NDR InvIT Trust InvIT — awaiting listing
+- Dates: open 2026-12-18 · close 2026-12-22 · allotment 2026-12-28 · listing 2026-12-31
+- Price band: ₹145 (upper) · lot 103 shares · size ₹750 Cr · P/E -
+- GMP: - · anchor allocation: unknown (not on NSE yet)
+- Cached call (web, 2026-12-11): Watchlist · anchor strong · Infrastructure investment trust (InvIT), ₹750 Cr issue at ₹145 per unit (18–22 Dec). Not a conventional equity IPO.
+
+| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
+|---|---|---|---|---|---|
+| Retail | 1 lot (103 sh) | ₹14,935 | n/a | - | - |
+| Small HNI (sNII) | 14 lot (1442 sh) | ₹2.09 L | n/a | - | - |
+| Big HNI (bNII) | 67 lot (6901 sh) | ₹10.01 L | n/a | - | - |
+
 ## Anjali Labtech — awaiting listing
 - Dates: open 2026-12-18 · close 2026-12-22 · allotment 2026-12-23 · listing 2026-12-28
 - Price band: ₹539 (upper) · lot 27 shares · size ₹1100 Cr · P/E 40.25
@@ -162,18 +174,6 @@
 | Retail | 1 lot (27 sh) | ₹14,553 | n/a | - | - |
 | Small HNI (sNII) | 14 lot (378 sh) | ₹2.04 L | n/a | - | - |
 | Big HNI (bNII) | 69 lot (1863 sh) | ₹10.04 L | n/a | - | - |
-
-## NDR InvIT Trust InvIT — awaiting listing
-- Dates: open 2026-12-18 · close 2026-12-22 · allotment 2026-12-28 · listing 2026-12-31
-- Price band: ₹145 (upper) · lot 103 shares · size ₹750 Cr · P/E -
-- GMP: - · anchor allocation: unknown (not on NSE yet)
-- Cached call (web, 2026-12-11): Watchlist · anchor strong · Infrastructure investment trust (InvIT), ₹750 Cr issue at ₹145 per unit (18–22 Dec). Not a conventional equity IPO.
-
-| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
-|---|---|---|---|---|---|
-| Retail | 1 lot (103 sh) | ₹14,935 | n/a | - | - |
-| Small HNI (sNII) | 14 lot (1442 sh) | ₹2.09 L | n/a | - | - |
-| Big HNI (bNII) | 67 lot (6901 sh) | ₹10.01 L | n/a | - | - |
 
 ## Source errors
 - nse.current: URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))
