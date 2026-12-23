@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-23",
+ "session": "AM",
+ "headline": "Krishna, Supreet and Sagar Defence close 24 Dec — NSE blocked, no live subscription or GMP found, so no Apply call; Svatantra and Sillverton list today",
+ "ipos": {
+  "krishna-buildspace": {"verdict": "neutral", "verdict_text": "Neutral", "best_category": null,
+   "category_note": "Open till 24 Dec; no GMP, subscription or anchor book found. P/E 16.5, negative operating cash flow — recheck subscription on 24 Dec."},
+  "supreet-chemicals": {"verdict": "neutral", "verdict_text": "Neutral", "best_category": null,
+   "category_note": "Open till 24 Dec; no GMP, subscription or anchor book found. P/E 17.2, ~22% EBITDA margin — recheck subscription on 24 Dec."},
+  "sagar-defence-engineering": {"verdict": "neutral", "verdict_text": "Neutral", "best_category": null,
+   "category_note": "Open till 24 Dec; GMP reportedly fell from ₹27 to ~₹8 before opening (web, unverified). P/E ~233x, ₹3,409 Cr issue — apply only if you'd hold."},
+  "svatantra-microfin": {"verdict": "avoid", "verdict_text": "Avoid", "best_category": null,
+   "category_note": "Lists today. GMP ₹9 → ₹3 → ₹1 → ₹1, falling — no listing gain expected."},
+  "sillverton-industries": {"verdict": "neutral", "verdict_text": "Neutral", "best_category": null,
+   "category_note": "Lists today. GMP ₹8 → ₹8 → ₹6 → ₹6, falling — only for the long term."},
+  "anjali-labtech": {"verdict": "pending", "verdict_text": "Analysis pending", "best_category": null,
+   "category_note": "Allotment today, lists 28 Dec. GMP ₹203 → ₹270 → ₹303 → ₹303, rising; RHP not analysed, ~40x P/E."}
+ },
+ "notes": [
+  "NSE blocked by the proxy (nse.current, nse.upcoming): no live subscription, anchor or RHP data; web search found no day-2 subscription, GMP or anchor books for Krishna, Supreet, Sagar Defence.",
+  "Listing prices for Svatantra Microfin and Sillverton are not out yet; outcomes will be recorded once published."
+ ]
+}

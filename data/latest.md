@@ -1,29 +1,4 @@
-# IPO numbers – 2026-12-22 (as of 19:07 IST)
-
-## Anjali Labtech — closing today
-- Dates: open 2026-12-18 · close 2026-12-22 · allotment 2026-12-23 · listing 2026-12-28
-- Price band: ₹539 (upper) · lot 27 shares · size ₹1100 Cr · P/E 40.25
-- GMP: - · anchor allocation: unknown (not on NSE yet)
-- GMP ₹203 → ₹270 → ₹303 → ₹303 since 14 Dec, rising
-- Cached call (web, 2026-12-11): Watchlist · anchor strong · Surat-based lab-grown diamond maker; ₹1,100 Cr issue (₹925 Cr fresh + ₹175 Cr OFS) at ₹512–539 band (per web; RHP not analysed).
-
-| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
-|---|---|---|---|---|---|
-| Retail | 1 lot (27 sh) | ₹14,553 | n/a | - | - |
-| Small HNI (sNII) | 14 lot (378 sh) | ₹2.04 L | n/a | - | - |
-| Big HNI (bNII) | 69 lot (1863 sh) | ₹10.04 L | n/a | - | - |
-
-## NDR InvIT Trust InvIT — closing today
-- Dates: open 2026-12-18 · close 2026-12-22 · allotment 2026-12-28 · listing 2026-12-31
-- Price band: ₹145 (upper) · lot 103 shares · size ₹750 Cr · P/E -
-- GMP: - · anchor allocation: unknown (not on NSE yet)
-- Cached call (web, 2026-12-11): Watchlist · anchor strong · Infrastructure investment trust (InvIT), ₹750 Cr issue at ₹145 per unit (18–22 Dec). Not a conventional equity IPO.
-
-| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
-|---|---|---|---|---|---|
-| Retail | 1 lot (103 sh) | ₹14,935 | n/a | - | - |
-| Small HNI (sNII) | 14 lot (1442 sh) | ₹2.09 L | n/a | - | - |
-| Big HNI (bNII) | 67 lot (6901 sh) | ₹10.01 L | n/a | - | - |
+# IPO numbers – 2026-12-23 (as of 09:07 IST)
 
 ## Supreet Chemicals — open
 - Dates: open 2026-12-22 · close 2026-12-24 · allotment 2026-12-28 · listing 2026-12-30
@@ -61,11 +36,37 @@
 | Small HNI (sNII) | 14 lot (2142 sh) | ₹2.10 L | n/a | - | - |
 | Big HNI (bNII) | 67 lot (10251 sh) | ₹10.05 L | n/a | - | - |
 
+## Svatantra Microfin — listing today
+- Dates: open 2026-12-16 · close 2026-12-18 · allotment 2026-12-21 · listing 2026-12-23
+- Price band: ₹110 (upper) · lot 136 shares · size ₹2115 Cr · P/E 13.6
+- GMP: - · anchor allocation: unknown (not on NSE yet)
+- GMP ₹9 → ₹3 → ₹1 → ₹1 since 14 Dec, falling
+- Cached call (rhp, 2026-12-14): Listing gains only · anchor strong · Ananya Birla-promoted NBFC-MFI, second-largest by microfinance AUM; ₹25,933 Cr AUM, 4.4 M borrowers, 2,267 branches in 20 states.
+
+| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
+|---|---|---|---|---|---|
+| Retail | 1 lot (136 sh) | ₹14,960 | n/a | - | - |
+| Small HNI (sNII) | 14 lot (1904 sh) | ₹2.09 L | n/a | - | - |
+| Big HNI (bNII) | 67 lot (9112 sh) | ₹10.02 L | n/a | - | - |
+
+## Sillverton Industries — listing today
+- Dates: open 2026-12-16 · close 2026-12-18 · allotment 2026-12-21 · listing 2026-12-23
+- Price band: ₹72 (upper) · lot 208 shares · size ₹425 Cr · P/E 17.39
+- GMP: - · anchor allocation: unknown (not on NSE yet)
+- GMP ₹8 → ₹8 → ₹6 → ₹6 since 14 Dec, falling
+- Cached call (rhp, 2026-12-14): Neutral · anchor average · Muzaffarnagar (UP) maker of eco-friendly speciality paper (writing, kraft, cupstock, flexible packaging) with 3.6 lakh MTPA capacity.
+
+| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
+|---|---|---|---|---|---|
+| Retail | 1 lot (208 sh) | ₹14,976 | n/a | - | - |
+| Small HNI (sNII) | 14 lot (2912 sh) | ₹2.10 L | n/a | - | - |
+| Big HNI (bNII) | 67 lot (13936 sh) | ₹10.03 L | n/a | - | - |
+
 ## Oswal Cables — upcoming
 - Dates: open 2026-12-28 · close 2026-12-30 · allotment 2026-12-31 · listing 2027-01-04
 - Price band: ₹106 (upper) · lot 141 shares · size ₹435 Cr · P/E 69.28
 - GMP: - · anchor allocation: unknown (not on NSE yet)
-- Cached call: none — write the card
+- Cached call (web, 2026-12-22): Analysis pending · anchor pending · Jaipur-based maker of high-voltage cables and conductors (up to 765 kV) for power transmission, renewables, railways and industry; ~35% of FY25 revenue from exports; top 10 customers ~51%.
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
 |---|---|---|---|---|---|
@@ -90,39 +91,13 @@
 - Dates: open 2026-12-28 · close 2026-12-30 · allotment 2026-12-31 · listing 2027-01-04
 - Price band: ₹57 (upper) · lot 260 shares · size ₹150.43 Cr · P/E 14.81
 - GMP: - · anchor allocation: unknown (not on NSE yet)
-- Cached call: none — write the card
+- Cached call (web, 2026-12-22): Analysis pending · anchor pending · Greta Group rice exporter (B2B, 19 countries in FY25); IPO proceeds earmarked for debt reduction and general corporate purposes.
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
 |---|---|---|---|---|---|
 | Retail | 1 lot (260 sh) | ₹14,820 | n/a | - | - |
 | Small HNI (sNII) | 14 lot (3640 sh) | ₹2.07 L | n/a | - | - |
 | Big HNI (bNII) | 68 lot (17680 sh) | ₹10.08 L | n/a | - | - |
-
-## Svatantra Microfin — awaiting listing
-- Dates: open 2026-12-16 · close 2026-12-18 · allotment 2026-12-21 · listing 2026-12-23
-- Price band: ₹110 (upper) · lot 136 shares · size ₹2115 Cr · P/E 13.6
-- GMP: - · anchor allocation: unknown (not on NSE yet)
-- GMP ₹9 → ₹3 → ₹1 → ₹1 since 14 Dec, falling
-- Cached call (rhp, 2026-12-14): Listing gains only · anchor strong · Ananya Birla-promoted NBFC-MFI, second-largest by microfinance AUM; ₹25,933 Cr AUM, 4.4 M borrowers, 2,267 branches in 20 states.
-
-| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
-|---|---|---|---|---|---|
-| Retail | 1 lot (136 sh) | ₹14,960 | n/a | - | - |
-| Small HNI (sNII) | 14 lot (1904 sh) | ₹2.09 L | n/a | - | - |
-| Big HNI (bNII) | 67 lot (9112 sh) | ₹10.02 L | n/a | - | - |
-
-## Sillverton Industries — awaiting listing
-- Dates: open 2026-12-16 · close 2026-12-18 · allotment 2026-12-21 · listing 2026-12-23
-- Price band: ₹72 (upper) · lot 208 shares · size ₹425 Cr · P/E 17.39
-- GMP: - · anchor allocation: unknown (not on NSE yet)
-- GMP ₹8 → ₹8 → ₹6 → ₹6 since 14 Dec, falling
-- Cached call (rhp, 2026-12-14): Neutral · anchor average · Muzaffarnagar (UP) maker of eco-friendly speciality paper (writing, kraft, cupstock, flexible packaging) with 3.6 lakh MTPA capacity.
-
-| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
-|---|---|---|---|---|---|
-| Retail | 1 lot (208 sh) | ₹14,976 | n/a | - | - |
-| Small HNI (sNII) | 14 lot (2912 sh) | ₹2.10 L | n/a | - | - |
-| Big HNI (bNII) | 67 lot (13936 sh) | ₹10.03 L | n/a | - | - |
 
 ## Appl Containers — awaiting listing
 - Dates: open 2026-12-17 · close 2026-12-21 · allotment 2026-12-22 · listing 2026-12-24
@@ -174,6 +149,31 @@
 | Retail | 1 lot (90 sh) | ₹13,770 | n/a | - | - |
 | Small HNI (sNII) | 15 lot (1350 sh) | ₹2.07 L | n/a | - | - |
 | Big HNI (bNII) | 73 lot (6570 sh) | ₹10.05 L | n/a | - | - |
+
+## Anjali Labtech — awaiting listing
+- Dates: open 2026-12-18 · close 2026-12-22 · allotment 2026-12-23 · listing 2026-12-28
+- Price band: ₹539 (upper) · lot 27 shares · size ₹1100 Cr · P/E 40.25
+- GMP: - · anchor allocation: unknown (not on NSE yet)
+- GMP ₹203 → ₹270 → ₹303 → ₹303 since 14 Dec, rising
+- Cached call (web, 2026-12-11): Watchlist · anchor strong · Surat-based lab-grown diamond maker; ₹1,100 Cr issue (₹925 Cr fresh + ₹175 Cr OFS) at ₹512–539 band (per web; RHP not analysed).
+
+| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
+|---|---|---|---|---|---|
+| Retail | 1 lot (27 sh) | ₹14,553 | n/a | - | - |
+| Small HNI (sNII) | 14 lot (378 sh) | ₹2.04 L | n/a | - | - |
+| Big HNI (bNII) | 69 lot (1863 sh) | ₹10.04 L | n/a | - | - |
+
+## NDR InvIT Trust InvIT — awaiting listing
+- Dates: open 2026-12-18 · close 2026-12-22 · allotment 2026-12-28 · listing 2026-12-31
+- Price band: ₹145 (upper) · lot 103 shares · size ₹750 Cr · P/E -
+- GMP: - · anchor allocation: unknown (not on NSE yet)
+- Cached call (web, 2026-12-11): Watchlist · anchor strong · Infrastructure investment trust (InvIT), ₹750 Cr issue at ₹145 per unit (18–22 Dec). Not a conventional equity IPO.
+
+| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
+|---|---|---|---|---|---|
+| Retail | 1 lot (103 sh) | ₹14,935 | n/a | - | - |
+| Small HNI (sNII) | 14 lot (1442 sh) | ₹2.09 L | n/a | - | - |
+| Big HNI (bNII) | 67 lot (6901 sh) | ₹10.01 L | n/a | - | - |
 
 ## Source errors
 - nse.current: URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))
