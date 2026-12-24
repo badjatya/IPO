@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-24",
+ "session": "AM",
+ "headline": "Krishna, Supreet and Sagar Defence close today (24 Dec) — NSE blocked, no live subscription/GMP found; no Apply call",
+ "ipos": {
+  "krishna-buildspace": {"verdict": "neutral", "verdict_text": "Neutral", "best_category": null,
+   "category_note": "Closes today; no GMP, subscription or anchor book found. P/E 16.5, negative operating cash flow — apply only if you'd hold."},
+  "supreet-chemicals": {"verdict": "neutral", "verdict_text": "Neutral", "best_category": null,
+   "category_note": "Closes today; no GMP, subscription or anchor book found. P/E 17.2, ~22% EBITDA margin — apply only if you'd hold."},
+  "sagar-defence-engineering": {"verdict": "neutral", "verdict_text": "Neutral", "best_category": null,
+   "category_note": "Closes today; GMP reportedly fell from ₹27 to ~₹9 (web, unverified). P/E ~233x, ₹3,409 Cr issue — apply only if you'd hold."},
+  "carlsberg": {"verdict": "neutral", "verdict_text": "Neutral", "best_category": null,
+   "category_note": "Lists today. GMP ₹125 → ₹90, falling since 14 Dec; web reports ~4x final subscription."},
+  "appl-containers": {"verdict": "avoid", "verdict_text": "Avoid", "best_category": null, "category_note": "Lists today. GMP ₹26, steady."},
+  "hotel-polo-towers": {"verdict": "neutral", "verdict_text": "Neutral", "best_category": null, "category_note": "Lists today. No GMP found."},
+  "ujin-pharma": {"verdict": "neutral", "verdict_text": "Neutral", "best_category": null, "category_note": "Lists today. GMP ₹5, steady."},
+  "shriram-food-industry": {"verdict": "pending", "verdict_text": "Analysis pending", "best_category": null,
+   "category_note": "Opens 28 Dec; RHP download failed again (proxy cut-off) — deep analysis pending"}
+ },
+ "notes": [
+  "NSE blocked by the proxy (nse.current, nse.upcoming): no live subscription, anchor data; web search found none for Krishna, Supreet, Sagar Defence.",
+  "Listing prices for Svatantra, Sillverton, Appl, Hotel Polo, Carlsberg, Ujin not found (NSE blocked; today's listings not out yet) — outcomes not recorded.",
+  "Shriram Food RHP (SEBI PDF) download cut off by the proxy; analysis still pending."
+ ]
+}
