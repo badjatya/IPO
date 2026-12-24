@@ -1,4 +1,4 @@
-# IPO numbers – 2026-12-24 (as of 09:07 IST)
+# IPO numbers – 2026-12-24 (as of 19:07 IST)
 
 ## Supreet Chemicals — closing today
 - Dates: open 2026-12-22 · close 2026-12-24 · allotment 2026-12-28 · listing 2026-12-30

@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-24",
+ "session": "PM",
+ "headline": "Krishna, Supreet and Sagar Defence closed today (24 Dec) — final subscription not available (NSE blocked); no Apply call",
+ "ipos": {
+  "krishna-buildspace": {"verdict": "neutral", "verdict_text": "Neutral", "best_category": null,
+   "category_note": "Bids closed 24 Dec; only Day 1 subscription found (~0.5x, web). No GMP or anchor book found. Apply only if you'd hold."},
+  "supreet-chemicals": {"verdict": "neutral", "verdict_text": "Neutral", "best_category": null,
+   "category_note": "Bids closed 24 Dec; only Day 1 subscription found (~0.7-0.8x, web). No GMP or anchor book found. Apply only if you'd hold."},
+  "sagar-defence-engineering": {"verdict": "neutral", "verdict_text": "Neutral", "best_category": null,
+   "category_note": "Bids closed 24 Dec; Day 1 ~0.1x, GMP reportedly collapsed to ~₹3 (web, unverified). P/E ~233x — skip unless you'd hold."},
+  "carlsberg": {"verdict": "neutral", "verdict_text": "Neutral", "best_category": null,
+   "category_note": "Listed 24 Dec; listing price not found. GMP ₹125 → ₹90, falling since 14 Dec; final subscription ~65x (web)."},
+  "appl-containers": {"verdict": "avoid", "verdict_text": "Avoid", "best_category": null, "category_note": "Listed 24 Dec; listing price not found. GMP ₹26, steady."},
+  "hotel-polo-towers": {"verdict": "neutral", "verdict_text": "Neutral", "best_category": null, "category_note": "Listed 24 Dec; listing price not found."},
+  "ujin-pharma": {"verdict": "neutral", "verdict_text": "Neutral", "best_category": null, "category_note": "Listed 24 Dec; listing price not found. GMP ₹5, steady."},
+  "shriram-food-industry": {"verdict": "pending", "verdict_text": "Analysis pending", "best_category": null,
+   "category_note": "Opens 28 Dec; RHP analysis still pending (earlier download failed)"}
+ },
+ "notes": [
+  "NSE blocked by the proxy (nse.current, nse.upcoming): no live subscription/anchor data; web search gave only Day 1 figures for Krishna, Supreet, Sagar Defence.",
+  "Listing prices for Svatantra, Sillverton, Appl, Hotel Polo, Carlsberg, Ujin not found — outcomes not recorded; retry next run.",
+  "Shriram Food deep analysis not done this run."
+ ]
+}
