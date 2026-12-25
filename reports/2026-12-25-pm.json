@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-25",
+ "session": "PM",
+ "headline": "No IPO open today — Anjali Labtech lists 28 Dec (GMP ₹303, ~56% over band, rising); Transline, Oswal, Shriram Food open 28 Dec",
+ "ipos": {
+  "shriram-food-industry": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral",
+   "best_category": null,
+   "category_note": "Opens 28 Dec. RHP analysed: ~14.8x P/E vs peers ~10.9x, China export suspension — listing gains only if GMP/anchors (26 Dec) are strong"
+  },
+  "krishna-buildspace": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral",
+   "best_category": null,
+   "category_note": "Bids closed 24 Dec; final subscription not found. Small anchor book (₹40 Cr, 4 anchors) — weak. Listing 30 Dec."
+  },
+  "supreet-chemicals": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral",
+   "best_category": null,
+   "category_note": "Bids closed 24 Dec; final subscription not found. Anchors ₹120 Cr (~10). Listing 30 Dec."
+  },
+  "sagar-defence-engineering": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral",
+   "best_category": null,
+   "category_note": "Bids closed 24 Dec; final subscription not found, Day 1 only ~0.1x. Anchors ₹1,508 Cr (strong) but P/E ~233x. Listing 30 Dec."
+  },
+  "anjali-labtech": {
+   "verdict": "listing_gains",
+   "verdict_text": "Listing gains only",
+   "best_category": null,
+   "category_note": "Lists 28 Dec. GMP ₹203 → ₹303 since 14 Dec, rising; RHP not analysed — final subscription not found"
+  }
+ },
+ "notes": [
+  "NSE blocked by the proxy (nse.current, nse.upcoming): no live subscription; GMP from Investorgain only.",
+  "Listing prices for Svatantra, Sillverton, Appl, Hotel Polo, Carlsberg, Ujin still not found — outcomes not recorded.",
+  "Anchor names for Supreet and Krishna not found."
+ ]
+}

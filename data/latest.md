@@ -1,4 +1,16 @@
-# IPO numbers – 2026-12-25 (as of 09:07 IST)
+# IPO numbers – 2026-12-25 (as of 19:07 IST)
+
+## Oswal Cables — upcoming
+- Dates: open 2026-12-28 · close 2026-12-30 · allotment 2026-12-31 · listing 2027-01-04
+- Price band: ₹106 (upper) · lot 141 shares · size ₹435 Cr · P/E 69.28
+- GMP: - · anchor allocation: unknown (not on NSE yet)
+- Cached call (web, 2026-12-22): Analysis pending · anchor pending · Jaipur-based maker of high-voltage cables and conductors (up to 765 kV) for power transmission, renewables, railways and industry; ~35% of FY25 revenue from exports; top 10 customers ~51%.
+
+| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
+|---|---|---|---|---|---|
+| Retail | 1 lot (141 sh) | ₹14,946 | n/a | - | - |
+| Small HNI (sNII) | 14 lot (1974 sh) | ₹2.09 L | n/a | - | - |
+| Big HNI (bNII) | 67 lot (9447 sh) | ₹10.01 L | n/a | - | - |
 
 ## Transline Technologies — upcoming
 - Dates: open 2026-12-28 · close 2026-12-30 · allotment 2026-12-31 · listing 2027-01-04
@@ -13,41 +25,17 @@
 | Small HNI (sNII) | 14 lot (784 sh) | ₹2.08 L | n/a | - | - |
 | Big HNI (bNII) | 68 lot (3808 sh) | ₹10.09 L | n/a | - | - |
 
-## Oswal Cables — upcoming
-- Dates: open 2026-12-28 · close 2026-12-30 · allotment 2026-12-31 · listing 2027-01-04
-- Price band: ₹106 (upper) · lot 141 shares · size ₹435 Cr · P/E 69.28
-- GMP: - · anchor allocation: unknown (not on NSE yet)
-- Cached call (web, 2026-12-22): Analysis pending · anchor pending · Jaipur-based maker of high-voltage cables and conductors (up to 765 kV) for power transmission, renewables, railways and industry; ~35% of FY25 revenue from exports; top 10 customers ~51%.
-
-| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
-|---|---|---|---|---|---|
-| Retail | 1 lot (141 sh) | ₹14,946 | n/a | - | - |
-| Small HNI (sNII) | 14 lot (1974 sh) | ₹2.09 L | n/a | - | - |
-| Big HNI (bNII) | 67 lot (9447 sh) | ₹10.01 L | n/a | - | - |
-
 ## Shriram Food Industry — upcoming
 - Dates: open 2026-12-28 · close 2026-12-30 · allotment 2026-12-31 · listing 2027-01-04
 - Price band: ₹57 (upper) · lot 260 shares · size ₹150.43 Cr · P/E 14.81
 - GMP: - · anchor allocation: unknown (not on NSE yet)
-- Cached call (web, 2026-12-22): Analysis pending · anchor pending · Greta Group rice exporter (B2B, 19 countries in FY25); IPO proceeds earmarked for debt reduction and general corporate purposes.
+- Cached call (rhp, None): Neutral · anchor pending · Greta Group B2B rice exporter (parboiled, white, broken rice); ~83% of revenue is trading, ~87% exports to 21 countries.
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
 |---|---|---|---|---|---|
 | Retail | 1 lot (260 sh) | ₹14,820 | n/a | - | - |
 | Small HNI (sNII) | 14 lot (3640 sh) | ₹2.07 L | n/a | - | - |
 | Big HNI (bNII) | 68 lot (17680 sh) | ₹10.08 L | n/a | - | - |
-
-## NDR InvIT Trust InvIT — awaiting listing
-- Dates: open 2026-12-18 · close 2026-12-22 · allotment 2026-12-28 · listing 2026-12-31
-- Price band: ₹145 (upper) · lot 103 shares · size ₹750 Cr · P/E -
-- GMP: - · anchor allocation: unknown (not on NSE yet)
-- Cached call (web, 2026-12-11): Watchlist · anchor strong · Infrastructure investment trust (InvIT), ₹750 Cr issue at ₹145 per unit (18–22 Dec). Not a conventional equity IPO.
-
-| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
-|---|---|---|---|---|---|
-| Retail | 1 lot (103 sh) | ₹14,935 | n/a | - | - |
-| Small HNI (sNII) | 14 lot (1442 sh) | ₹2.09 L | n/a | - | - |
-| Big HNI (bNII) | 67 lot (6901 sh) | ₹10.01 L | n/a | - | - |
 
 ## Anjali Labtech — awaiting listing
 - Dates: open 2026-12-18 · close 2026-12-22 · allotment 2026-12-23 · listing 2026-12-28
@@ -62,11 +50,23 @@
 | Small HNI (sNII) | 14 lot (378 sh) | ₹2.04 L | n/a | - | - |
 | Big HNI (bNII) | 69 lot (1863 sh) | ₹10.04 L | n/a | - | - |
 
+## NDR InvIT Trust InvIT — awaiting listing
+- Dates: open 2026-12-18 · close 2026-12-22 · allotment 2026-12-28 · listing 2026-12-31
+- Price band: ₹145 (upper) · lot 103 shares · size ₹750 Cr · P/E -
+- GMP: - · anchor allocation: unknown (not on NSE yet)
+- Cached call (web, 2026-12-11): Watchlist · anchor strong · Infrastructure investment trust (InvIT), ₹750 Cr issue at ₹145 per unit (18–22 Dec). Not a conventional equity IPO.
+
+| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
+|---|---|---|---|---|---|
+| Retail | 1 lot (103 sh) | ₹14,935 | n/a | - | - |
+| Small HNI (sNII) | 14 lot (1442 sh) | ₹2.09 L | n/a | - | - |
+| Big HNI (bNII) | 67 lot (6901 sh) | ₹10.01 L | n/a | - | - |
+
 ## Supreet Chemicals — awaiting listing
 - Dates: open 2026-12-22 · close 2026-12-24 · allotment 2026-12-28 · listing 2026-12-30
 - Price band: ₹142 (upper) · lot 105 shares · size ₹400 Cr · P/E 17.19
 - GMP: - · anchor allocation: unknown (not on NSE yet)
-- Cached call (rhp, 2026-12-16): Neutral - await price band · anchor pending · Vapi (Gujarat) maker of specialty chemical intermediates (amines, sulphonamides, amino phenols) for textile, personal care, pharma and agro customers.
+- Cached call (rhp, 2026-12-16): Neutral - await price band · anchor average · Vapi (Gujarat) maker of specialty chemical intermediates (amines, sulphonamides, amino phenols) for textile, personal care, pharma and agro customers.
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
 |---|---|---|---|---|---|
@@ -78,7 +78,7 @@
 - Dates: open 2026-12-22 · close 2026-12-24 · allotment 2026-12-28 · listing 2026-12-30
 - Price band: ₹136 (upper) · lot 110 shares · size ₹134.64 Cr · P/E 16.5
 - GMP: - · anchor allocation: unknown (not on NSE yet)
-- Cached call (rhp, 2026-12-16): Neutral - await price band · anchor pending · Ahmedabad-based EPC contractor (since 1995) building institutional, industrial, residential, healthcare and waste-management projects, mostly for government bodies, PSUs and PSU-linked contractors.
+- Cached call (rhp, 2026-12-16): Neutral - await price band · anchor weak · Ahmedabad-based EPC contractor (since 1995) building institutional, industrial, residential, healthcare and waste-management projects, mostly for government bodies, PSUs and PSU-linked contractors.
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
 |---|---|---|---|---|---|
@@ -90,7 +90,7 @@
 - Dates: open 2026-12-22 · close 2026-12-24 · allotment 2026-12-28 · listing 2026-12-30
 - Price band: ₹98 (upper) · lot 153 shares · size ₹3409.29 Cr · P/E 233.33
 - GMP: - · anchor allocation: unknown (not on NSE yet)
-- Cached call (rhp, 2026-12-18): Neutral · anchor pending · Maker of unmanned and autonomous maritime, aerial and land systems for defence; order book ₹890 Cr (Sep 2026); ~85% of revenue from Government of India.
+- Cached call (rhp, 2026-12-18): Neutral · anchor strong · Maker of unmanned and autonomous maritime, aerial and land systems for defence; order book ₹890 Cr (Sep 2026); ~85% of revenue from Government of India.
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
 |---|---|---|---|---|---|
