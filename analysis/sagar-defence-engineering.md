@@ -30,7 +30,7 @@ About 161x basic / 200x diluted FY26 EPS, ~31x book. Peer P/E: Data Patterns 99,
 ₹724.78 Cr Nellore campus (not started) · ₹82.72 Cr Chakan machinery · ₹170 Cr R&D · rest acquisitions/general corporate. OFS money goes to sellers.
 
 ## Anchor book
-**Pending** — anchor bidding expected 21 Dec 2026. Lock-in 50% 30 days, 50% 90 days.
+₹1,508 Cr from 70 anchors at ₹98 (21 Dec 2026); named: Nippon India MF, ADIA, Natixis. Grade: **Strong**. Lock-in 50% 30 days, 50% 90 days.
 
 ## Red flags
 GoI ≈ 85–97% of revenue, top-5 customers 99.99% · negative operating cash flow, receivables ₹437.76 Cr · 65% OFS · ~200x earnings, pre-IPO placed only ~0.75% below cap · campus execution risk.
