@@ -1,6 +1,6 @@
-# IPO numbers – 2026-12-25 (as of 19:07 IST)
+# IPO numbers – 2026-12-28 (as of 09:07 IST)
 
-## Oswal Cables — upcoming
+## Oswal Cables — open
 - Dates: open 2026-12-28 · close 2026-12-30 · allotment 2026-12-31 · listing 2027-01-04
 - Price band: ₹106 (upper) · lot 141 shares · size ₹435 Cr · P/E 69.28
 - GMP: - · anchor allocation: unknown (not on NSE yet)
@@ -12,7 +12,7 @@
 | Small HNI (sNII) | 14 lot (1974 sh) | ₹2.09 L | n/a | - | - |
 | Big HNI (bNII) | 67 lot (9447 sh) | ₹10.01 L | n/a | - | - |
 
-## Transline Technologies — upcoming
+## Transline Technologies — open
 - Dates: open 2026-12-28 · close 2026-12-30 · allotment 2026-12-31 · listing 2027-01-04
 - Price band: ₹265 (upper) · lot 56 shares · size ₹429.07 Cr · P/E 33.8
 - GMP: - · anchor allocation: unknown (not on NSE yet)
@@ -25,7 +25,7 @@
 | Small HNI (sNII) | 14 lot (784 sh) | ₹2.08 L | n/a | - | - |
 | Big HNI (bNII) | 68 lot (3808 sh) | ₹10.09 L | n/a | - | - |
 
-## Shriram Food Industry — upcoming
+## Shriram Food Industry — open
 - Dates: open 2026-12-28 · close 2026-12-30 · allotment 2026-12-31 · listing 2027-01-04
 - Price band: ₹57 (upper) · lot 260 shares · size ₹150.43 Cr · P/E 14.81
 - GMP: - · anchor allocation: unknown (not on NSE yet)
@@ -37,7 +37,7 @@
 | Small HNI (sNII) | 14 lot (3640 sh) | ₹2.07 L | n/a | - | - |
 | Big HNI (bNII) | 68 lot (17680 sh) | ₹10.08 L | n/a | - | - |
 
-## Anjali Labtech — awaiting listing
+## Anjali Labtech — listing today
 - Dates: open 2026-12-18 · close 2026-12-22 · allotment 2026-12-23 · listing 2026-12-28
 - Price band: ₹539 (upper) · lot 27 shares · size ₹1100 Cr · P/E 40.25
 - GMP: - · anchor allocation: unknown (not on NSE yet)
