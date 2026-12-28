@@ -1,4 +1,4 @@
-# IPO numbers – 2026-12-28 (as of 09:07 IST)
+# IPO numbers – 2026-12-28 (as of 19:07 IST)
 
 ## Oswal Cables — open
 - Dates: open 2026-12-28 · close 2026-12-30 · allotment 2026-12-31 · listing 2027-01-04
@@ -17,7 +17,7 @@
 - Price band: ₹265 (upper) · lot 56 shares · size ₹429.07 Cr · P/E 33.8
 - GMP: - · anchor allocation: unknown (not on NSE yet)
 - GMP ₹7 → ₹7 since 16 Dec, steady
-- Cached call (web, 2026-12-16): Analysis pending · anchor pending · New Delhi-based security and surveillance systems integrator (video surveillance, biometrics, IT infrastructure, tech-enabled services); ~66% of FY25 revenue from government bodies and PSUs; IPO is a pure offer for sale.
+- Cached call (web, 2026-12-16): Analysis pending · anchor average · New Delhi-based security and surveillance systems integrator (video surveillance, biometrics, IT infrastructure, tech-enabled services); ~66% of FY25 revenue from government bodies and PSUs; IPO is a pure offer for sale.
 
 | Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
 |---|---|---|---|---|---|
@@ -88,7 +88,7 @@
 
 ## Sagar Defence Engineering — awaiting listing
 - Dates: open 2026-12-22 · close 2026-12-24 · allotment 2026-12-28 · listing 2026-12-30
-- Price band: ₹98 (upper) · lot 153 shares · size ₹3409.29 Cr · P/E 233.33
+- Price band: ₹98 (upper) · lot 153 shares · size ₹3409.5 Cr · P/E 233.33
 - GMP: - · anchor allocation: unknown (not on NSE yet)
 - Cached call (rhp, 2026-12-18): Neutral · anchor strong · Maker of unmanned and autonomous maritime, aerial and land systems for defence; order book ₹890 Cr (Sep 2026); ~85% of revenue from Government of India.
 

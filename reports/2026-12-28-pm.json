@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-28",
+ "session": "PM",
+ "headline": "Oswal Cables, Transline, Shriram Food open (close 30 Dec) — no live subscription (NSE blocked), nothing to apply on yet; Anjali Labtech listed today",
+ "ipos": {
+  "oswal-cables": {
+   "verdict": "pending",
+   "verdict_text": "Analysis pending",
+   "best_category": null,
+   "category_note": "Opens 28 Dec, closes 30 Dec. GMP ~₹0 (22 Dec); anchor allotment not found. Retail needs 1 lot ₹14,946 — wait for subscription/GMP before applying"
+  },
+  "transline-technologies": {
+   "verdict": "pending",
+   "verdict_text": "Analysis pending",
+   "best_category": null,
+   "category_note": "Opens 28 Dec, closes 30 Dec. GMP ₹7-18 (steady, small). Pure OFS; ~66% revenue from govt/PSUs. Anchors ₹128.7 Cr (10, Samsung India top) — average. Recheck subscription 30 Dec"
+  },
+  "shriram-food-industry": {
+   "verdict": "neutral",
+   "verdict_text": "Neutral",
+   "best_category": null,
+   "category_note": "Opens 28 Dec, closes 30 Dec. GMP ~₹0, anchor book not found; export-trading model, China export suspension risk — skip unless GMP turns positive"
+  },
+  "anjali-labtech": {
+   "verdict": "listing_gains",
+   "verdict_text": "Listing gains only",
+   "best_category": null,
+   "category_note": "Listed 28 Dec; GMP had risen ₹203 → ₹303 since 14 Dec. Listing price not retrieved"
+  }
+ },
+ "notes": [
+  "NSE blocked by the proxy (nse.current, nse.upcoming): no live subscription, odds or RHP links.",
+  "Oswal Cables RHP (SEBI link) yielded no extractable sections; analysis not done. Transline RHP link missing.",
+  "Anchor allotments for Oswal Cables and Shriram Food not found; listing prices for 7 earlier IPOs still unrecorded."
+ ]
+}
