@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-29",
+ "session": "PM",
+ "ai_model": "claude-sonnet-5-5",
+ "ai_prompt_version": "1",
+ "headline": "Oswal Cables, Transline, Shriram Food close tomorrow (30 Dec) — Day 2 web figures: Transline 3.3x, Shriram ~5x (GMP ~0), Oswal 1.4x; no new calls",
+ "ipos": {
+  "oswal-cables": {
+   "verdict": "pending",
+   "verdict_text": "Analysis pending",
+   "best_category": null,
+   "category_note": "Day 2 (web, 5 PM): 1.40x — Retail 1.75x, NII 1.83x, QIB 0.46x; GMP ~₹2 unreliable. RHP not readable, recheck 30 Dec"
+  },
+  "transline-technologies": {
+   "verdict": "pending",
+   "verdict_text": "Analysis pending",
+   "best_category": null,
+   "category_note": "Day 2 (web, 5 PM): 3.30x — Retail 2.24x, NII 9.12x, QIB 0.79x; Retail is least subscribed. No reliable GMP; recheck 30 Dec"
+  },
+  "shriram-food-industry": {
+   "best_category": null,
+   "category_note": "Day 2 (web): ~5x overall, Retail only ~0.85x at midday; GMP fell to ~₹0 from ₹4.5 — apply only if you'd hold; SBI Sec and Swastika say avoid"
+  }
+ },
+ "notes": [
+  "NSE and SEBI blocked by proxy (403): live subscription/GMP from web search (timestamps vary); Oswal Cables RHP analysis still pending.",
+  "Listing scorecard for 7 older listings not recorded (no NSE symbol)."
+ ]
+}
