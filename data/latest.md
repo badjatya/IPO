@@ -1,4 +1,4 @@
-# IPO numbers – 2026-12-28 (as of 19:07 IST)
+# IPO numbers – 2026-12-29 (as of 09:07 IST)
 
 ## Oswal Cables — open
 - Dates: open 2026-12-28 · close 2026-12-30 · allotment 2026-12-31 · listing 2027-01-04
@@ -36,19 +36,6 @@
 | Retail | 1 lot (260 sh) | ₹14,820 | n/a | - | - |
 | Small HNI (sNII) | 14 lot (3640 sh) | ₹2.07 L | n/a | - | - |
 | Big HNI (bNII) | 68 lot (17680 sh) | ₹10.08 L | n/a | - | - |
-
-## Anjali Labtech — listing today
-- Dates: open 2026-12-18 · close 2026-12-22 · allotment 2026-12-23 · listing 2026-12-28
-- Price band: ₹539 (upper) · lot 27 shares · size ₹1100 Cr · P/E 40.25
-- GMP: - · anchor allocation: unknown (not on NSE yet)
-- GMP ₹203 → ₹270 → ₹303 → ₹303 since 14 Dec, rising
-- Cached call (web, 2026-12-11): Watchlist · anchor strong · Surat-based lab-grown diamond maker; ₹1,100 Cr issue (₹925 Cr fresh + ₹175 Cr OFS) at ₹512–539 band (per web; RHP not analysed).
-
-| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
-|---|---|---|---|---|---|
-| Retail | 1 lot (27 sh) | ₹14,553 | n/a | - | - |
-| Small HNI (sNII) | 14 lot (378 sh) | ₹2.04 L | n/a | - | - |
-| Big HNI (bNII) | 69 lot (1863 sh) | ₹10.04 L | n/a | - | - |
 
 ## NDR InvIT Trust InvIT — awaiting listing
 - Dates: open 2026-12-18 · close 2026-12-22 · allotment 2026-12-28 · listing 2026-12-31
