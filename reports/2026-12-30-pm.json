@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-30",
+ "session": "PM",
+ "ai_model": "claude-sonnet-5-5",
+ "ai_prompt_version": "1",
+ "headline": "Oswal Cables, Transline, Shriram Food closed today (30 Dec) — no live data (NSE blocked); last known figures below, no new calls",
+ "ipos": {
+  "oswal-cables": {
+   "verdict": "pending", "verdict_text": "Analysis pending", "best_category": null,
+   "category_note": "Bids closed 30 Dec. Last known (29 Dec): 1.40x, Retail 1.75x, QIB 0.46x; GMP ~₹2 unreliable. RHP unreadable, so no analysis. Allotment 31 Dec."
+  },
+  "transline-technologies": {
+   "verdict": "pending", "verdict_text": "Analysis pending", "best_category": null,
+   "category_note": "Bids closed 30 Dec. Last known (29 Dec): 3.30x, Retail 2.24x (least subscribed), NII 9.12x, QIB 0.79x; GMP ~₹7 steady. Allotment 31 Dec."
+  },
+  "shriram-food-industry": {
+   "best_category": null,
+   "category_note": "Bids closed 30 Dec. Last known (29 Dec): ~5x overall, Retail ~0.85x midday; GMP ~₹0 — apply only if you'd hold. Allotment 31 Dec."
+  }
+ },
+ "notes": [
+  "NSE blocked by proxy (403) and web search returned no 30 Dec figures: subscription/GMP shown are from the 29 Dec run.",
+  "Listings today (NDR InvIT, Supreet Chemicals, Krishna Buildspace, Sagar Defence) not scored: listing prices not found.",
+  "Listing scorecard for recent listings not recorded (no NSE symbol)."
+ ]
+}

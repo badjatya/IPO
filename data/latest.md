@@ -1,4 +1,4 @@
-# IPO numbers – 2026-12-30 (as of 09:07 IST)
+# IPO numbers – 2026-12-30 (as of 19:07 IST)
 
 ## Oswal Cables — closing today
 - Dates: open 2026-12-28 · close 2026-12-30 · allotment 2026-12-31 · listing 2027-01-04
@@ -37,6 +37,18 @@
 | Small HNI (sNII) | 14 lot (3640 sh) | ₹2.07 L | n/a | - | - |
 | Big HNI (bNII) | 68 lot (17680 sh) | ₹10.08 L | n/a | - | - |
 
+## NDR InvIT Trust InvIT — listing today
+- Dates: open 2026-12-18 · close 2026-12-22 · allotment 2026-12-28 · listing 2026-12-30
+- Price band: ₹145 (upper) · lot 103 shares · size ₹750 Cr · P/E -
+- GMP: - · anchor allocation: unknown (not on NSE yet)
+- Cached call (web, 2026-12-11): Watchlist · anchor strong · Infrastructure investment trust (InvIT), ₹750 Cr issue at ₹145 per unit (18–22 Dec). Not a conventional equity IPO.
+
+| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
+|---|---|---|---|---|---|
+| Retail | 1 lot (103 sh) | ₹14,935 | n/a | - | - |
+| Small HNI (sNII) | 14 lot (1442 sh) | ₹2.09 L | n/a | - | - |
+| Big HNI (bNII) | 67 lot (6901 sh) | ₹10.01 L | n/a | - | - |
+
 ## Supreet Chemicals — listing today
 - Dates: open 2026-12-22 · close 2026-12-24 · allotment 2026-12-28 · listing 2026-12-30
 - Price band: ₹142 (upper) · lot 105 shares · size ₹400 Cr · P/E 17.19
@@ -72,18 +84,6 @@
 | Retail | 1 lot (153 sh) | ₹14,994 | n/a | - | - |
 | Small HNI (sNII) | 14 lot (2142 sh) | ₹2.10 L | n/a | - | - |
 | Big HNI (bNII) | 67 lot (10251 sh) | ₹10.05 L | n/a | - | - |
-
-## NDR InvIT Trust InvIT — awaiting listing
-- Dates: open 2026-12-18 · close 2026-12-22 · allotment 2026-12-28 · listing 2026-12-31
-- Price band: ₹145 (upper) · lot 103 shares · size ₹750 Cr · P/E -
-- GMP: - · anchor allocation: unknown (not on NSE yet)
-- Cached call (web, 2026-12-11): Watchlist · anchor strong · Infrastructure investment trust (InvIT), ₹750 Cr issue at ₹145 per unit (18–22 Dec). Not a conventional equity IPO.
-
-| Category | Min application | Capital | Odds | Exp. gain | Return on blocked |
-|---|---|---|---|---|---|
-| Retail | 1 lot (103 sh) | ₹14,935 | n/a | - | - |
-| Small HNI (sNII) | 14 lot (1442 sh) | ₹2.09 L | n/a | - | - |
-| Big HNI (bNII) | 67 lot (6901 sh) | ₹10.01 L | n/a | - | - |
 
 ## Source errors
 - nse.current: URLError(OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))
