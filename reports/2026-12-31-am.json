@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-31",
+ "session": "AM",
+ "ai_model": "claude-sonnet-5-5",
+ "ai_prompt_version": "1",
+ "headline": "Allotment day for Oswal Cables, Transline, Shriram Food (listing 4 Jan) — no live data (NSE blocked); no new calls",
+ "ipos": {
+  "oswal-cables": {"verdict": "pending", "verdict_text": "Analysis pending", "best_category": null,
+   "category_note": "Bids closed 30 Dec. Last known (29 Dec): 1.40x, Retail 1.75x; GMP ~₹0-2 unreliable. RHP unreadable, no analysis. Allotment 31 Dec, listing 4 Jan."},
+  "transline-technologies": {"verdict": "pending", "verdict_text": "Analysis pending", "best_category": null,
+   "category_note": "Bids closed 30 Dec. Last known (29 Dec): 3.30x, Retail 2.24x; GMP ~₹7 steady. Allotment 31 Dec, listing 4 Jan."},
+  "shriram-food-industry": {"best_category": null,
+   "category_note": "Bids closed 30 Dec. Last known (29 Dec): ~5x overall, Retail ~0.85x midday; GMP ~₹0 — apply only if you'd hold. Allotment 31 Dec, listing 4 Jan."}
+ },
+ "notes": [
+  "NSE blocked by proxy (403) and web search found no final 30 Dec figures: subscription/GMP are from the 29 Dec run.",
+  "NDR InvIT listed 30 Dec; listing price not found, not scored. Older listings have no NSE symbol, so scorecard not recorded.",
+  "Oswal Cables RHP (SEBI) extracts to empty text, so no deep analysis."
+ ]
+}
