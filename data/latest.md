@@ -1,4 +1,4 @@
-# IPO numbers – 2026-12-31 (as of 09:07 IST)
+# IPO numbers – 2026-12-31 (as of 19:07 IST)
 
 ## Transline Technologies — awaiting listing
 - Dates: open 2026-12-28 · close 2026-12-30 · allotment 2026-12-31 · listing 2027-01-04
