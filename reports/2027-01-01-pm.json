@@ -1,0 +1,31 @@
+{
+ "date": "2027-01-01",
+ "session": "PM",
+ "ai_model": "claude-sonnet-5-5",
+ "ai_prompt_version": "1",
+ "headline": "Oswal Cables, Transline, Shriram Food list Mon 4 Jan \u2014 no live data (NSE blocked); calls unchanged",
+ "ipos": {
+  "oswal-cables": {
+   "verdict": "pending",
+   "verdict_text": "Analysis pending",
+   "best_category": null,
+   "category_note": "Bids closed 30 Dec. Last known (29 Dec): 1.40x, Retail 1.75x; GMP ~\u20b90-2 unreliable. RHP unreadable, no analysis. Check allotment on the MUFG Intime/NSE site; listing 4 Jan."
+  },
+  "transline-technologies": {
+   "verdict": "pending",
+   "verdict_text": "Analysis pending",
+   "best_category": null,
+   "category_note": "Bids closed 30 Dec. Last known (29 Dec): 3.30x, Retail 2.24x; GMP ~\u20b97 steady. Check allotment; listing 4 Jan."
+  },
+  "shriram-food-industry": {
+   "best_category": null,
+   "category_note": "Bids closed 30 Dec. Last known (29 Dec): ~5x overall, Retail ~0.85x midday; GMP ~\u20b90 \u2014 hold only if you'd keep it. Listing 4 Jan."
+  }
+ },
+ "notes": [
+  "NSE blocked by proxy (403), so GMP and final subscription could not be refreshed; figures are from the 29 Dec run.",
+  "Older listings have no NSE symbol, so the scorecard was not recorded.",
+  "Oswal Cables RHP (SEBI) extracts to empty text, so no deep analysis; bids have closed.",
+  "PM run: NSE still blocked by proxy (403); calls carried forward from AM."
+ ]
+}
